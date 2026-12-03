@@ -85,11 +85,16 @@ def main():
     except Exception: vistos = {}
     agora = time.time(); vistos = {k: v for k, v in vistos.items() if agora - v < 10 * 86400}
     with ThreadPoolExecutor(8) as ex: res = list(ex.map(coleta, FONTES))
-    erros = [e for _, e in res if e]; novos = []
+    erros = [e for _, e in res if e]; novos = []; ja = set()
     for itens, _ in res:
         for i in itens:
-            if not i['link'] or i['link'] in vistos: continue
-            vistos[i['link']] = agora
+            if not i['link'] or i['link'] in ja: continue
+            ja.add(i['link'])
+            # mantém na lista por 6 h desde a 1ª vez que apareceu (rodada que adia um fato não o perde)
+            if i['link'] in vistos and agora - vistos[i['link']] > 6 * 3600: continue
+            i['novo'] = i['link'] not in vistos
+            vistos.setdefault(i['link'], agora)
+            i['visto_ha_min'] = round((agora - vistos[i['link']]) / 60)
             i['pontos'] = pontua(i)
             if i['pontos'] >= 0: novos.append(i)
     # junta o mesmo fato em fontes diferentes (títulos parecidos) e dá bônus
