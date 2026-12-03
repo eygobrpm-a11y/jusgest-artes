@@ -1,0 +1,123 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#000D27;font-family:'IBM Plex Sans',sans-serif}
+canvas{position:absolute;inset:0}
+.grad{position:absolute;left:0;right:0;top:0;height:780px;background:linear-gradient(#000D27 0%,rgba(0,13,39,.92) 45%,rgba(0,13,39,0) 100%)}
+.gradb{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(0,13,39,0),rgba(0,13,39,.9))}
+.t{position:absolute;left:70px;right:70px;color:#F2EEE6;opacity:0;text-shadow:0 4px 24px rgba(0,13,39,.85)}
+.top{top:190px}.bot{bottom:300px}
+.k{font-family:'IBM Plex Mono';font-weight:500;font-size:34px;letter-spacing:.14em;text-transform:uppercase;color:#D4AB67}
+.h{font-weight:700;font-size:104px;line-height:1.02;letter-spacing:-.02em;margin-top:14px}
+.h b{color:#D4AB67}
+.s{font-weight:500;font-size:46px;line-height:1.25;margin-top:18px;color:#E6E9EE}
+.brand{position:absolute;left:0;right:0;bottom:120px;text-align:center;font-weight:700;font-size:40px;color:#F2EEE6;opacity:.9}
+.brand i{font-style:normal;color:#D4AB67}
+.src{position:absolute;left:70px;bottom:70px;font-family:'IBM Plex Mono';font-size:24px;color:#9AA6B4}
+</style></head><body>
+<div class="grad"></div><div class="gradb"></div><div class="t top" id="c0"><div class="k">Entenda em 1 minuto</div><div class="h">O que foi a<br><b>Lava Jato?</b></div></div>
+<div class="t top" id="c1"><div class="k">Março de 2014 · Curitiba</div><div class="h">Começou na <b>Justiça Federal</b></div><div class="s">Investigação de corrupção e lavagem de dinheiro</div></div>
+<div class="t top" id="c2"><div class="k">O começo</div><div class="h"><b>4</b> organizações criminosas</div><div class="s">Agentes públicos, empresários e doleiros</div></div>
+<div class="t top" id="c3"><div class="k">Mais de 6 anos</div><div class="h">Chegou a <b>vários estados</b></div><div class="s">Como Rio de Janeiro e São Paulo</div></div>
+<div class="t top" id="c4"><div class="k">2021</div><div class="h">Fim da <b>força-tarefa</b></div><div class="s">O trabalho passou aos Gaecos do MPF</div></div>
+<div class="t top" id="c5"><div class="k">Fonte oficial</div><div class="h">Ministério Público <b>Federal</b></div><div class="s">Siga para entender o Direito em 1 minuto</div></div>
+<div class="brand">@jus.<i>gest</i></div>
+<div class="src">Fonte: MPF · mpf.mp.br</div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+await document.fonts.load('700 100px "IBM Plex Sans"');
+const DUR=window.DUR;const ST=[0];DUR.forEach(d=>ST.push(ST[ST.length-1]+d));
+const W=1080,H=1920;
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+r.setSize(W,H);r.setPixelRatio(1);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;
+r.toneMapping=THREE.ACESFilmicToneMapping;r.outputColorSpace=THREE.SRGBColorSpace;
+document.body.prepend(r.domElement);
+const sc=new THREE.Scene();sc.background=new THREE.Color('#0A1A3A');sc.fog=new THREE.Fog('#0A1A3A',60,170);
+const cam=new THREE.PerspectiveCamera(40,W/H,.1,500);
+sc.add(new THREE.HemisphereLight('#cfd8ff','#1a2440',1.1));
+const sun=new THREE.DirectionalLight('#fff1d6',2.6);sun.position.set(30,60,25);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-150,right:150,top:60,bottom:-60,far:200});sc.add(sun);sc.add(sun.target);
+const M=c=>new THREE.MeshStandardMaterial({color:c,roughness:.65,metalness:.05});
+const NAVY=M('#13264f'),GOLD=new THREE.MeshStandardMaterial({color:'#D4AB67',roughness:.35,metalness:.6}),PAPER=M('#F2EEE6'),STONE=M('#d9d3c6'),GREY=M('#5d6b85');
+const mk=(g,m,x,y,z,p)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;(p||sc).add(o);return o};
+const ground=mk(new THREE.PlaneGeometry(600,200),M('#0f2147'),120,0,0);ground.rotation.x=-Math.PI/2;
+function label(txt,w=512,h=256,bg='#F2EEE6',fg='#000D27',fs=110){const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,w,h);x.fillStyle=fg;x.font=`700 ${fs}px "IBM Plex Sans"`;x.textAlign='center';x.textBaseline='middle';txt.split('\n').forEach((l,i,a)=>x.fillText(l,w/2,h/2+(i-(a.length-1)/2)*fs*1.05));const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshStandardMaterial({map:t,roughness:.7})}
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const rnd=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(7);
+// Zona 0: cidade + lupa
+const Z=[0,40,80,120,160,200];
+const city=new THREE.Group();sc.add(city);
+for(let i=-4;i<=4;i++)for(let j=-4;j<=3;j++){if(rnd()<.2)continue;const h=2+rnd()*9;mk(new THREE.BoxGeometry(2.6,h,2.6),[NAVY,GREY,STONE][Math.floor(rnd()*3)],Z[0]+i*3.6,h/2,j*3.6,city)}
+const lupa=new THREE.Group();sc.add(lupa);
+mk(new THREE.TorusGeometry(4,.55,24,64),GOLD,0,0,0,lupa);
+const lens=new THREE.Mesh(new THREE.CircleGeometry(3.6,48),new THREE.MeshStandardMaterial({color:'#bfe3ff',transparent:true,opacity:.28,metalness:.2,roughness:.05}));lupa.add(lens);
+mk(new THREE.CylinderGeometry(.55,.7,6,24),M('#3b2a17'),0,-7,0,lupa);
+// Zona 1: tribunal + calendário
+const trib=new THREE.Group();trib.position.x=Z[1];sc.add(trib);
+mk(new THREE.BoxGeometry(18,1.2,10),STONE,0,.6,0,trib);mk(new THREE.BoxGeometry(16,1,8.6),STONE,0,1.7,0,trib);
+for(let i=0;i<6;i++)mk(new THREE.CylinderGeometry(.6,.7,8,20),PAPER,-6.5+i*2.6,6.2,3,trib);
+mk(new THREE.BoxGeometry(15,6.6,5),M('#cfc8b8'),0,5.5,-1,trib);
+mk(new THREE.BoxGeometry(17,1.1,9),STONE,0,10.7,0,trib);
+const sh=new THREE.Shape();sh.moveTo(-8.5,0);sh.lineTo(8.5,0);sh.lineTo(0,3.4);sh.lineTo(-8.5,0);const ped=mk(new THREE.ExtrudeGeometry(sh,{depth:8.4,bevelEnabled:false}),STONE,0,11.25,-4.2,trib);
+const cal=mk(new THREE.BoxGeometry(6,6,.4),label('MARÇO\n2014',512,512,'#F2EEE6','#000D27',120),Z[1]+10,5,8);
+// Zona 2: 4 organizações
+const orgs=[];const orgCol=['#8A5D22','#2f4f8f','#6b7d99','#D4AB67'];
+for(let i=0;i<4;i++){const a=i*Math.PI/2+Math.PI/4;const g=new THREE.Group();g.position.set(Z[2]+Math.cos(a)*7,0,Math.sin(a)*7);sc.add(g);
+ mk(new THREE.BoxGeometry(4.2,4.2,4.2),M(orgCol[i]),0,2.1,0,g);for(let p=0;p<3;p++){const f=new THREE.Group();f.position.set(-1.6+p*1.6,4.2,0);g.add(f);mk(new THREE.CapsuleGeometry(.38,.8,6,12),PAPER,0,.8,0,f);mk(new THREE.SphereGeometry(.36,16,12),PAPER,0,1.75,0,f)}orgs.push(g)}
+const coins=[];for(let i=0;i<14;i++){const c=mk(new THREE.CylinderGeometry(.7,.7,.18,28),GOLD,Z[2],3,0);c.rotation.x=Math.PI/2;coins.push(c)}
+const linkM=new THREE.MeshStandardMaterial({color:'#D4AB67',emissive:'#6b4a12',roughness:.4});
+for(let i=0;i<4;i++){const a=orgs[i].position,b=orgs[(i+1)%4].position;const d=a.distanceTo(b);const l=mk(new THREE.CylinderGeometry(.12,.12,d,8),linkM,(a.x+b.x)/2,1,(a.z+b.z)/2);l.rotation.z=Math.PI/2;l.rotation.y=-Math.atan2(b.z-a.z,b.x-a.x)}
+// Zona 3: mapa com pinos
+const mapa=mk(new THREE.BoxGeometry(26,.6,30),M('#1d3a73'),Z[3],.3,0);
+const pinsP=[[0,6,'Curitiba'],[6,-1,'São Paulo'],[11,-5,'Rio de Janeiro'],[-4,-9,''],[3,-12,''],[-8,1,''],[9,-11,'']];
+const pins=pinsP.map(([x,z,n],i)=>{const g=new THREE.Group();g.position.set(Z[3]+x,.6,z);sc.add(g);
+ mk(new THREE.ConeGeometry(.7,2.4,20),i==0?GOLD:M('#e8e2d4'),0,1.2,0,g).rotation.x=Math.PI;mk(new THREE.SphereGeometry(1.05,24,16),i==0?GOLD:M('#e8e2d4'),0,2.9,0,g);
+ if(n){const lb=mk(new THREE.PlaneGeometry(6,1.5),label(n,768,192,'#000D27','#F2EEE6',96),0,5,0,g);lb.userData.lb=1;g.userData.lb=lb}g.scale.setScalar(.001);return g});
+// Zona 4: pasta entra no GAECO
+const gaeco=new THREE.Group();gaeco.position.x=Z[4];sc.add(gaeco);
+mk(new THREE.BoxGeometry(12,12,9),NAVY,0,6,0,gaeco);
+for(let r2=0;r2<3;r2++)for(let c=0;c<3;c++)mk(new THREE.BoxGeometry(2.2,1.8,.2),new THREE.MeshStandardMaterial({color:'#ffe2a8',emissive:'#a27a35',emissiveIntensity:.6}),-3.5+c*3.5,3+r2*3,4.55,gaeco);
+mk(new THREE.BoxGeometry(10,2.4,.3),label('GAECO',1024,256,'#D4AB67','#000D27',170),0,13.6,4.4,gaeco);
+const pasta=mk(new THREE.BoxGeometry(4,3,1),M('#c9a15a'),Z[4]-14,8,6);
+mk(new THREE.BoxGeometry(3.4,.3,.1),PAPER,0,.6,.55,pasta);mk(new THREE.BoxGeometry(2.6,.3,.1),PAPER,0,-.1,.55,pasta);
+// Zona 5: balança
+const bal=new THREE.Group();bal.position.set(Z[5],0,0);sc.add(bal);
+mk(new THREE.CylinderGeometry(3,3.6,1,40),GOLD,0,.5,0,bal);mk(new THREE.CylinderGeometry(.35,.35,11,20),GOLD,0,6.5,0,bal);
+const beam=new THREE.Group();beam.position.y=12;bal.add(beam);mk(new THREE.BoxGeometry(12,.5,.5),GOLD,0,0,0,beam);
+for(const s of[-1,1]){const p=new THREE.Group();p.position.x=s*5.6;beam.add(p);mk(new THREE.CylinderGeometry(.05,.05,4,6),GOLD,0,-2,0,p);mk(new THREE.CylinderGeometry(2.2,1.4,.5,32),GOLD,0,-4.2,0,p);p.userData.s=s;beam.userData[s]=p}
+// câmeras por cena [pos, alvo]
+const CAMS=[
+ [[Z[0]-6,58,52],[Z[0],14,0],[Z[0]+8,44,46],[Z[0],12,0]],
+ [[Z[1]-24,20,40],[Z[1],16,0],[Z[1]+10,16,42],[Z[1]+3,15,0]],
+ [[Z[2],34,32],[Z[2],12,0],[Z[2]+12,24,30],[Z[2],11,0]],
+ [[Z[3]+3,52,26],[Z[3]+3,10,-4],[Z[3]+6,40,32],[Z[3]+4,10,-5]],
+ [[Z[4]-22,16,42],[Z[4]-4,15,0],[Z[4]+8,14,44],[Z[4],15,0]],
+ [[Z[5]-12,14,38],[Z[5],14,0],[Z[5]+12,16,34],[Z[5],14,0]]];
+const V=(a)=>new THREE.Vector3(...a);
+window.renderAt=(t)=>{
+ let i=ST.findIndex((s,k)=>t>=s&&t<ST[k+1]);if(i<0)i=DUR.length-1;
+ const u=cl((t-ST[i])/DUR[i]);const tr=.9;
+ let p=V(CAMS[i][0]).lerp(V(CAMS[i][2]),ease(u)),q=V(CAMS[i][1]).lerp(V(CAMS[i][3]),ease(u));
+ if(i<DUR.length-1&&t>ST[i+1]-tr){const k=ease(cl((t-(ST[i+1]-tr))/tr));p.lerp(V(CAMS[i+1][0]),k);q.lerp(V(CAMS[i+1][1]),k)}
+ cam.position.copy(p);cam.lookAt(q);sun.position.set(q.x+30,60,25);sun.target.position.copy(q);
+ // zona0
+ lupa.position.set(Z[0]+Math.sin(t*1.6)*6,13+Math.sin(t*3)*.6,Math.cos(t*1.2)*5);lupa.rotation.set(-1.1,0,.5+Math.sin(t)*.2);
+ // zona1
+ const u1=cl((t-ST[1]+.6)/1.4);trib.scale.set(1,.02+.98*ease(u1),1);cal.rotation.y=Math.sin(t*1.5)*.25;cal.position.y=9+Math.sin(t*2)*.5;cal.scale.setScalar(.01+.99*ease(cl((t-ST[1]-.8)/.8)));
+ // zona2
+ orgs.forEach((g,k)=>{const a=ease(cl((t-ST[2]+.4-k*.35)/.7));g.scale.setScalar(.01+.99*a);g.rotation.y=t*.3});
+ coins.forEach((c,k)=>{const a=t*1.4+k/coins.length*Math.PI*2;c.position.set(Z[2]+Math.cos(a)*7,4.5+Math.sin(a*2)*1.2,Math.sin(a)*7);c.rotation.z=t*3+k});
+ // zona3
+ pins.forEach((g,k)=>{const a=cl((t-ST[3]-(k==0?0:.8+k*.45))/.5);const s=a<1?ease(a)*1.15:1;g.scale.setScalar(Math.max(.001,s));if(g.userData.lb)g.userData.lb.lookAt(cam.position)});
+ // zona4
+ const u4=ease(cl((t-ST[4]-.5)/3.2));pasta.position.set(Z[4]-14+14*u4,8+Math.sin(u4*Math.PI)*5,6-1.6*u4);pasta.rotation.y=u4*Math.PI*2;pasta.scale.setScalar(1-.85*cl((u4-.8)/.2));
+ // zona5
+ beam.rotation.z=Math.sin(t*1.3)*.12;[-1,1].forEach(s=>beam.userData[s].rotation.z=-beam.rotation.z);bal.rotation.y=Math.sin(t*.5)*.3;
+ // textos
+ for(let k=0;k<DUR.length;k++){const e=document.getElementById('c'+k);const a=cl((t-ST[k]-.15)/.35)*cl((ST[k+1]-.25-t)/.3);e.style.opacity=a;e.style.transform=`translateY(${(1-cl((t-ST[k]-.15)/.35))*40}px)`}
+ r.render(sc,cam);
+};
+window.TOTAL=ST[ST.length-1];window.ready=true;
+</script></body></html>
