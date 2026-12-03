@@ -22,7 +22,7 @@ if spec.get('foto'):
 else:
     corpo = f"<p>{spec.get('sub','')}</p><div class='art' style='margin-top:50px;font-size:28px'>{spec['rodape']}</div>"
     P[f'feed-{s}'] = (C(spec['cat'], spec['titulo'], corpo, '@jus.gest'), 1350)
-    P[f'stories-{s}'] = (C(spec['cat'], spec['titulo'], corpo + "<p class='note'>Leia o post completo no perfil.</p>", '@jus.gest', h=1920), 1920)
+    P[f'stories-{s}'] = (C(spec['cat'], spec['titulo'], corpo + "<p class='note' style='font-size:36px'>Leia o post completo no perfil.</p><style>.c h2{font-size:108px}.c p{font-size:52px}.c .art{font-size:36px!important}</style>", '@jus.gest', h=1920), 1920)
 jobs = []
 for k, (html, hh) in P.items():
     f = f'{out}/html/{k}.html'; open(f, 'w').write(html); jobs.append({'html': f, 'png': f'{out}/{k}.png', 'h': hh})
