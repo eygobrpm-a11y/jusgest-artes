@@ -104,6 +104,15 @@ def main():
         i['pontos'] += 2 * min(len(i['outras_fontes']), 3)
     novos.sort(key=lambda i: -i['pontos'])
     if '--nao-marcar' not in sys.argv: json.dump(vistos, open(EST, 'w'))
+    # fila do dia para a grade fixa: fatos de hoje, bem pontuados, ainda não publicados pelo radar
+    try:
+        hoje = time.strftime('%Y-%m-%d', time.gmtime(agora - 3 * 3600))
+        pub = open(os.path.dirname(EST) + '/publicados.md').read()
+        fila = [{k: i[k] for k in ('titulo', 'link', 'fonte', 'oficial', 'pontos', 'outras_fontes')} for i in novos
+                if i['pontos'] >= 8 and i['link'] not in pub and (not i['ts'] or agora - i['ts'] < 18 * 3600)][:12]
+        json.dump({'atualizado': time.strftime('%d/%m %H:%M', time.gmtime(agora - 3 * 3600)), 'itens': fila},
+                  open(os.path.dirname(EST) + f'/fila-{hoje}.json', 'w'), ensure_ascii=False, indent=1)
+    except Exception as e: print('fila:', e, file=sys.stderr)
     if '--base' in sys.argv: print(f'base marcada: {len(vistos)} links'); return
     for i in novos: i.pop('filtro', None); i['ts'] = time.strftime('%d/%m %H:%M', time.localtime(i['ts'] - 3 * 3600)) if i['ts'] else None
     print(json.dumps({'erros': erros, 'candidatos': novos[:25]}, ensure_ascii=False, indent=1))
