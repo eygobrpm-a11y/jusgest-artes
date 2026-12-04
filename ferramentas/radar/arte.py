@@ -10,8 +10,9 @@ src = open(F + 'build5.py').read().split('P={}')[0]
 src = src.replace("exec(open(os.path.dirname(os.path.abspath(__file__))+'/lib3.py').read())",
                   "exec(open(F+'lib3.py').read().replace(\"os.path.dirname(os.path.abspath(__file__))+'/'\", repr(F)))")
 spec, out = json.load(open(sys.argv[1])), sys.argv[2]
-sys.argv = ['x', out]; exec(src)
+ARGS = list(sys.argv); sys.argv = ['x', out]; exec(src)
 os.makedirs(out + '/html', exist_ok=True)
+if not spec.get('foto') and '--sem-foto' not in ARGS: raise SystemExit('ERRO: notícia sem foto não sai (regra do Gabriel, 04/12). Ache uma foto real do tema.')
 s = spec['slug']; sz = spec.get('tamanho', 68); P = {}
 if spec.get('foto'):
     w, h = Image.open(spec['foto']).size
