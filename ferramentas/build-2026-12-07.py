@@ -19,6 +19,7 @@ J=[
 ('feed-1-tjto-custas-santander.jpg','A',P3+'tjto-fachada.jpg','Foto: TJTO','TJTO · Custas judiciais','Custas do TJTO agora são pagas pelo *Santander*',.5,.5),
 ('feed-2-jusgest-semana-sem-expediente.jpg','B',P3+'painel-demo.jpg','Painel do JusGest · Conta de demonstração · dados fictícios','JusGest · Prazos','Ponto facultativo hoje, feriado amanhã. Seu prazo *mudou*?',.6,.0),
 ('feed-3-stf-maioria-dosimetria.jpg','A',P3+'stf-fachada-20.jpg','Foto: Antonio Augusto/STF','STF · ADIs 7966 a 7969','STF forma *maioria* para validar a Lei da Dosimetria',.5,.5),
+('feed-4-senado-celular-preso-conta-bancaria.jpg','B',P3+'senado.jpg','Foto: Jonas Pereira/Agência Senado','Senado · PL 2.905/2022','Senado vota na terça pena de 2 a 4 anos para preso com *celular*',.5,.5),
 ]
 if __name__=='__main__':
     sel=sys.argv[1:]
