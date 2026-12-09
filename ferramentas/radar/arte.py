@@ -19,7 +19,7 @@ if spec.get('foto'):
     foto = 'file://' + os.path.abspath(spec['foto'])
     # foto ocupa no máximo ~60% da altura; se for muito alta, a arte fica tipográfica
     P[f'feed-{s}'] = (Rp('', w, h, spec['credito'], spec['cat'], spec['titulo'], spec.get('sub', ''), spec['rodape'], 'Fonte na legenda', size=sz, src=foto), 1350)
-    P[f'stories-{s}'] = (Rp('', w, h, spec['credito'], spec['cat'], spec['titulo'], 'Toque no perfil e leia o post completo.', spec['rodape'], '@jus.gest', size=round(sz * 1.45), H=1920, src=foto), 1920)
+    P[f'stories-{s}'] = (Rp('', w, h, spec['credito'], spec['cat'], spec['titulo'], spec.get('sub_story', 'Toque no perfil e leia o post completo.'), spec['rodape'], '@jus.gest', size=round(sz * 1.45), H=1920, src=foto), 1920)
 else:
     corpo = f"<p>{spec.get('sub','')}</p><div class='art' style='margin-top:50px;font-size:28px'>{spec['rodape']}</div>"
     P[f'feed-{s}'] = (C(spec['cat'], spec['titulo'], corpo, '@jus.gest'), 1350)
