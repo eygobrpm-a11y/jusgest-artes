@@ -1,0 +1,120 @@
+Listas geradas em 10/12/2026 10:48 (BRT). Colunas: id | título | upload_date | live_status. upload_date vem NA na listagem flat do YouTube; a data costuma estar no fim do título.
+
+=== @STF_oficial/streams ===
+UYpw2Na3qG4 | Sessão Plenária - 10/12/2026 | NA | NA
+ResRegEmza8 | STF Moot - 10/12/2026 | NA | is_live
+kCyGQEcQv6c | PONTOJUS - Ao vivo | NA | is_live
+XfwDB9udBLw | TV Justiça - Ao vivo | NA | is_live
+JHYLI2C2PnU | STF Moot - 9/12/2026 - Tarde | NA | NA
+2cX2WXOtNf8 | Sessão Plenária - 9/12/2026 | NA | NA
+r8E72fVcTuo | Diálogos Acadêmicos: Olhares Negros Sobre o Processo Civil | NA | NA
+GISKzLX3RmA | STF Moot - 9/12/2026 - Manhã | NA | NA
+0mploWuUuxk | Sessão Plenária - 3/12/2026 | NA | NA
+nyPVrqoWpWY | Sessão Plenária - 2/12/2026 | NA | NA
+lUey9V7rv_A | Sessão Plenária - 26/11/2026 | NA | NA
+C1_2C8juIpM | Sessão Plenária - 25/11/2026 | NA | NA
+bZlnd9CC3aQ | Sessão Plenária - 19/11/2026 | NA | NA
+2tVPQbyaqxQ | Sessão Plenária - 18/11/2026 | NA | NA
+UUch6BaOKBU | Diálogos Acadêmicos: Infância e Juventude em Diálogo Global | NA | NA
+
+=== @STF_oficial/videos ===
+jYYWi_tU5C0 | #EP213 – Supremo na Semana | NA | NA
+ZzVquOaDu8o | Os ministros do STF afastados pela ditadura militar | Tá Na Nossa História [EP12] | NA | NA
+Op3GISuumDk | Tese de repercussão geral: como uma decisão afeta vários casos | Direito sem Juridiquês [EP 17] | NA | NA
+bzlkAv1aPMU | #EP212 – Supremo na Semana | NA | NA
+l7n2cCVpJno | Encerramento do Curso para Tribunais Constitucionais e Supremas Cortes de Justiça da CPLP - 26/11/26 | NA | NA
+-bDWdljQkgk | #EP211 - Supremo na Semana | NA | NA
+8v8Jr5uf10g | Decisões monocráticas e colegiadas: entenda a diferença | Direito sem Juridiquês [EP 16] | NA | NA
+Nrv3ij71gvQ | Podcast Suprema #02 | STF x Tribunal Constitucional de Portugal, com Mariana Canotilho | NA | NA
+bzqe282C4MQ | Abertura do XI Encontro do Fórum de Cortes Supremas do Mercosul | NA | NA
+0RXUxm4lA_A | #EP210 – Supremo na Semana | NA | NA
+7LrsQUjqVm8 | Podcast Suprema #01 | Os bastidores da Revista Suprema, com Christine Peter da Silva | NA | NA
+0ga0Dw0eK6I | #EP209 - Supremo na Semana | NA | NA
+UDJL9MHfves | In dubio pro reo: o que isso tem a ver com a Constituição? | Direito sem Juridiquês [EP15] | NA | NA
+FGTnvAT1-pI | #EP208 - Supremo na Semana | NA | NA
+WJ9UVZuYeGU | #EP207 – Supremo na Semana | NA | NA
+
+=== @CamaradosDeputadosOficial/streams ===
+pDUPXicvixg | Impactos de inovações normativas relativas a ativos virtuais no Brasil - Finanças - 10/12/26 | NA | is_live
+20FA-bhqt2o | Estratégias para mitigação do metano - 10/12/2026 | NA | is_live
+QFTGBD1TT90 | Preservação do Galo Mura como patrimônio cultural brasileiro - Agricultura - 10/12/2026 | NA | is_live
+XqvOkGkY2xo | Ajuste Fiscal: deputados podem votar PEC após envio do Senado - 10/12/26 #CâmaraAgora | NA | is_live
+C9iJA1dxinU | Tributação e Impactos Ambientais de Data Centers - Discussão e votação de propostas legislativas... | NA | NA
+vEh7iKKOQj8 | Painel Eletrônico - 10/12/2026 | NA | NA
+eKYcxCF-vX4 | Câmara é Notícia - 10/12/2026 | NA | NA
+EKhvPYOFLlk | Plenário - Resumo do Dia - Veja Como Foi - 09/12/2026 | NA | NA
+qFkT_WIL27I | Plenário aprova projeto do ajuste fiscal e rejeita liberação de cigarros eletrônicos - 9/12/26 | NA | NA
+zSLFFdQBaJQ | Ajuste fiscal: Hugo Motta comenta aprovação - 9/12/2026 | NA | NA
+Q2jWW3Q27MA | A Voz do Brasil - 9/12/26: Plenário aprova política de desenvolvimento sustentável para o Semiárido | NA | NA
+XWE0BzctNyw | Pacto nacional de prevenção aos feminicídios - Direitos Humanos - 09/12/26 | NA | NA
+6SHESYZip5c | Proposta de enquadramento automático na "Tarifa Hora Certa" - Minas e Energia - 09/12/2026 | NA | NA
+RBOob0yMHs0 | Rede Nacional de Hospitais e Serviços Inteligentes do SUS - Saúde - 09/12/2026 | NA | NA
+zizYhJt-Hn0 | 11º Prêmio Lúcio Costa de Mobilidade, Saneamento e Habitação - Desenvolvimento Urbano - 09/12/2026 | NA | NA
+
+=== @CamaradosDeputadosOficial/videos ===
+0hC1xuAP44E | Pacote fiscal aprovado cria imposto sobre empresas de tecnologia na internet - 9/12/2026 | NA | NA
+WBiC1MSuWsQ | Comissão aprova relatório sobre enchentes no Rio Grande do Sul - 9/12/2026 | NA | NA
+bpQTKHGFSXo | Audiência debate Pacto Nacional de Prevenção aos Feminicídios - 9/12/2026 | NA | NA
+AT4rYZqQ8vs | Projeto amplia prazo para uso de recursos de internet nas escolas - 9/12/2026 | NA | NA
+5sJuXQnDDuo | Comissão aprova permissão para jovem dirigir aos 16 anos - 9/12/2026 | NA | NA
+58sSaDp5E3M | Sessão Solene homenageia o Dia Internacional contra a Corrupção - 9/12/2026 | NA | NA
+eIvpHlxpWkc | Luiza Erundina se despede da Câmara e anuncia retorno à Alesp - 09/12/26 | NA | NA
+aAeHPyhHMUU | Luiz Ovando propõe critérios para orientação e supervisão na residência médica - 09/12/26 | NA | NA
+oCABzm3A27g | Luiza Erundina se despede da Câmara dos Deputados e faz retrospectiva da carreira política - 9/12/26 | NA | NA
+t9zGiH7KttM | Fausto Pinato debate transparência e moderação de conteúdo nas plataformas digitais - 09/12/26 | NA | NA
+oz4NxpNTFIw | Alice Portugal fala sobre o Dia Internacional dos Direitos Humanos - 09/12/2026 | NA | NA
+uPy4Y_z3qac | Rafael Simões propõe facilitar tratamento do SUS em outra cidade - 09/12/26 | NA | NA
+PPs--SEfV_k | Proteção à fauna em canais de irrigação é prevista em projeto - 09/12/2026 | NA | NA
+R-BOO36FCsQ | Pacote fiscal do governo acaba sendo puxado por pressões do mercado, diz consultor - 9/12/26 | NA | NA
+L14BTGrKz1Q | Julio Lopes discute impactos da pirataria nos mercados agrícola e de pneus - 09/12/26 | NA | NA
+
+=== @tvsenado/streams ===
+vZucCnZn7Mg | Ao vivo: Senado celebra os 55 anos do Ibracon em sessão especial – 10/12/26 | NA | NA
+DU3kFqpU8eY | Ao vivo: Senadores e senadoras analisam e votam a PEC 26/2026, a PEC do ajuste fiscal – 10/12/26 | NA | NA
+SGLIbODrAo4 | Ao vivo: CAS debate desafios no acesso ao tratamento do câncer – 10/12/26 | NA | is_live
+fcF7Kt4xJwQ | Ao vivo - TV Senado | NA | is_live
+IA72tf8mBPs | Ao vivo: CAS define destino de recursos de emendas da comissão ao Orçamento de 2026 – 10/12/26 | NA | NA
+7t3kxajXqUg | Conexão Senado (10/12/2026) | NA | NA
+kg6i-5-9QY8 | Edição da Manhã: Alíquota de 10,5% para CBS é aprovada no Senado | NA | NA
+LI5QDSy0y-M | Ao vivo - TV Senado | NA | NA
+amT3i2wczmA | Ao vivo: Senado analisa e vota PEC 26/2026, a PEC do ajuste fiscal – 9/12/26 | NA | NA
+hea_KaSsj3s | CMO delibera assuntos orçamentários para 2027 – 9/12/26 | NA | NA
+UwuDQ8qkEYE | CMCVM debate uso de tecnologias para enfrentar violência com uso de IA – 9/12/26 | NA | NA
+2YD9NaVvTEQ | Randolfe participa da inauguração do Espaço Cultural - 9/12/26 | NA | NA
+RPrMM4BIJJk | Inauguração do Senado Cultural Senador Eunício Oliveira, dedicado à cultura - 9/12/26 | NA | NA
+rO-aQI-Ogas | CRA vota obrigatoriedade do uso de cães farejadores na fiscalização agropecuária – 09/12/26 | NA | NA
+6I0EuXTOOyw | CSP vota abate de drones por forças de segurança e punição a domínio de facções – 9/12/26 | NA | NA
+
+=== @tvsenado/videos ===
+x6krGs-qoRs | Tranporte por aplicativo: segurança de motoristas e passageiros é tema do Em Discussão | NA | NA
+u2I7jP90vY0 | CCJ aprova novas regras para sistemas de pagamentos e transferências | NA | NA
+EzkZ9Wdquq0 | Senado fixa em 10,5% a alíquota da CBS, novo tributo sobre o consumo, para 2027 | NA | NA
+ng_JMxLFuWc | Senado aprova aumento de penas para crimes sexuais; projeto volta à análise da Câmara | NA | NA
+UtIk4bQYEno | Agenda: CAS debate tratamento de câncer no Sistema Único de Saúde | NA | NA
+GIGCREfPXgI | Corrida segura: mobilidade por aplicativos em debate | NA | NA
+ZuDedQWZmSw | Votação da PEC do Equilíbrio Fiscal é adiada | NA | NA
+VCU4lOqLaBc | Estatuto de Cães e Gatos: quais os direitos dos pets e deveres dos tutores? Sexta (11), às 9h | NA | NA
+rwvjC5PoQVk | Envelhecimento e hábitos de vida: medico nutrólogo fala sobre cuidados com a saúde | NA | NA
+mGKWLnMe42w | A Voz do Brasil - 09/12/26: Senado aprova aumento de penas para uso de celulares em presídios | NA | NA
+l69DbV4Hikw | Semeadura do futuro: drones podem transformar a recuperação de florestas | NA | NA
+Oo7oFusaEGg | Pesquisa com o foco nos problemas de saúde dos professores indica soluções possíveis | NA | NA
+7AIJnapBuhI | Diretora-geral diz que Senado Cultural reúne arte, lazer e cidadania | NA | NA
+oKNg09j0Dcc | Davi homenageia Eunício Oliveira, que idealizou o Senado Cultural e dá nome ao espaço | NA | NA
+iX_Z1uXfsmA | Retirada de pauta proibição de bancos de recusarem contas a políticos e reús | NA | NA
+
+=== @stjnoticias/videos ===
+Vp3avju9Bt0 | STJ ajusta critérios para valor de indenização em desapropriações; modulação de efeitos é mantida | NA | NA
+ULqfATEgSTY | Podcast STJ No Seu Dia discute custeio de tratamento médico no exterior pelo SUS | NA | NA
+GJJaotQuKDA | 09/12/2026 | Boletim Notícias STJ | NA | NA
+uq4H_I0QSsk | STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital | NA | NA
+zAT9xb_IzXo | Podcast STJ No Seu Dia discute responsabilidade objetiva no transporte rodoviário de cargas | NA | NA
+QfiOHzGZdc4 | Rádio Decidendi discute precedente do STJ sobre limite de sessões de terapia para pacientes com TEA | NA | NA
+He9Ccn1Ril4 | STJ mantém indenização por falha em airbag, mas reduz valores por culpa concorrente do motorista | NA | NA
+YYl0lv0Nv-I | Em debate sobre litigância abusiva, o Entender Direito aborda tema a ser julgado no STJ | NA | NA
+_gNybje1FD8 | STJ autoriza Anatel a transferir uso de frequência 5G a empresas | NA | NA
+gb8PrcH7_Jo | STJ Notícias destaca recebimento de denúncia contra venda de decisões no TJMA | NA | NA
+-drHQbYaYqU | STJ limita responsabilidade de empregador por recomposição de reserva em previdência complementar | NA | NA
+hPJB7Xn9H3o | 04/12/ 26  | Boletim Notícias STJ | NA | NA
+KKpkPZjDPgY | Minuto STJ: Indenização por falha em airbag, usucapião em imóvel submerso e Operação 18 Minutos | NA | NA
+dQRaOxtvDSk | Regime da relevância: STJ suspende processos sobre revogação antecipada do benefício fiscal do Perse | NA | NA
+SovUjwUPgcg | Não incide ICMS no fornecimento de smart cards às instituições financeiras, decide STJ | NA | NA
