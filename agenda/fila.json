@@ -1,0 +1,13 @@
+{
+ "itens": [
+  {"id":"manda-05-v2","quando":"2026-12-11T20:00:00Z","expira":"2026-12-12T03:00:00Z","sha":"c902763654a882664dad8230dff88da937445cf3","pasta":"2026-12-11/reels","video":"reel-manda-05-v2.mp4","capa":"reel-manda-05-v2-capa.jpg","legenda":"legendas/manda-05.txt"},
+  {"id":"oab-02","quando":"2026-12-11T21:30:00Z","expira":"2026-12-12T03:00:00Z","sha":"ef5d7405f031bfed3e3a06c75154c2ca0be7a592","pasta":"2026-12-11/reels","video":"reel-oab-02.mp4","capa":"reel-oab-02-capa.jpg","legenda":"legendas/oab-02.txt","oab_questao":"62"},
+  {"id":"jurado-07-v2","quando":"2026-12-11T23:30:00Z","expira":"2026-12-12T03:00:00Z","sha":"e834aaa4e0bce8359bca7829bf07e09722c001b0","pasta":"2026-12-11/reels","video":"reel-jurado-07-v2.mp4","capa":"reel-jurado-07-v2-capa.jpg","legenda":"legendas/jurado-07.txt"},
+  {"id":"mito-01-v2","quando":"2026-12-12T20:00:00Z","expira":"2026-12-13T03:00:00Z","sha":"6bafbedcf42eb9d03b26ec9707de67908db20558","pasta":"2026-12-12/reels","video":"reel-mito-01-v2.mp4","capa":"reel-mito-01-v2-capa.jpg","legenda":"legendas/mito-01.txt"},
+  {"id":"jurado-08-v3","quando":"2026-12-12T23:30:00Z","expira":"2026-12-13T03:00:00Z","sha":"77b1a400aa30b864928e73a9633e9b8b7475c61d","pasta":"2026-12-12/reels","video":"reel-jurado-08-v3.mp4","capa":"reel-jurado-08-v3-capa.jpg","legenda":"legendas/jurado-08.txt"},
+  {"id":"prova-01-v2","quando":"2026-12-13T20:00:00Z","expira":"2026-12-14T03:00:00Z","sha":"3b21c74cf7650258f10133dc9cb58b822b395795","pasta":"2026-12-13/reels","video":"reel-prova-01-v2.mp4","capa":"reel-prova-01-v2-capa.jpg","legenda":"legendas/prova-01.txt"},
+  {"id":"jurado-09-v3","quando":"2026-12-13T23:30:00Z","expira":"2026-12-14T03:00:00Z","sha":"d87799d043646f3d50820b10c80bdb839e62775a","pasta":"2026-12-13/reels","video":"reel-jurado-09-v3.mp4","capa":"reel-jurado-09-v3-capa.jpg","legenda":"legendas/jurado-09.txt"},
+  {"id":"oab-03","quando":"2026-12-14T21:30:00Z","expira":"2026-12-15T03:00:00Z","sha":"c2d2e13e75cb3b5f51ec7dbdf355b2f3e4d8913c","pasta":"2026-12-14/reels","video":"reel-oab-03.mp4","capa":"reel-oab-03-capa.jpg","legenda":"legendas/oab-03.txt","oab_questao":"59"},
+  {"id":"oab-04","quando":"2026-12-16T21:30:00Z","expira":"2026-12-17T03:00:00Z","sha":"85928483dc793b4f35336176c8d8e4751d7e9daa","pasta":"2026-12-16/reels","video":"reel-oab-04.mp4","capa":"reel-oab-04-capa.jpg","legenda":"legendas/oab-04.txt","oab_questao":"58"}
+ ]
+}
