@@ -1,0 +1,20 @@
+No TJTO: se alguém do "suporte do CNJ" te chamar no WhatsApp pedindo senha, é golpe.
+
+O Tribunal de Justiça do Tocantins publicou um alerta do Conselho Nacional de Justiça. Criminosos estão se passando por técnicos do suporte do CNJ e da Plataforma Digital do Poder Judiciário (PDPJ-Br) para conseguir credenciais de acesso aos sistemas judiciais.
+
+O alerta foi feito a magistrados e servidores, e o CNJ confirma pelo menos um caso em que uma pessoa usuária de tribunal entregou a senha achando que falava com o suporte oficial. A área de segurança da informação do CNJ já reportou o caso à Meta, dona do WhatsApp, e à Polícia Federal.
+
+O que o CNJ orienta:
+• nunca passe senha, código de autenticação ou outro dado de acesso, mesmo que o pedido pareça vir do suporte;
+• não clique em links nem instale programas mandados por contatos suspeitos;
+• na dúvida, encerre a conversa e procure o canal oficial: suporteti.cnj.jus.br;
+• se já passou a senha, troque na hora e avise a equipe de segurança da informação do tribunal.
+
+Quem trabalha com processo eletrônico no Tocantins vive dentro desses sistemas. Vale repassar para colegas e para a equipe do escritório.
+
+Fonte: TJTO (tjto.jus.br), com alerta do CNJ.
+Foto: fachada do CNJ (reprodução/TJTO).
+
+Manda para quem trabalha com você e segue o @jus.gest.
+
+#TJTO #CNJ #Tocantins #Golpe #SegurancaDigital #Advocacia #JusGest
