@@ -1,7 +1,7 @@
 name: Publicar fila do Instagram
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       modo:
@@ -9,29 +9,33 @@ on:
         default: "verificar"
 permissions:
   contents: write
+  actions: write # para uma execução chamar a seguinte quando o limite de 6 h se aproxima
 concurrency:
   group: publicar-fila
   cancel-in-progress: false
 jobs:
   fila:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 355
     env:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          sparse-checkout: agenda
       - name: Verificar token
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.modo == 'verificar' }}
         run: python3 agenda/publicar_fila.py --verificar
-      - name: Publicar o que venceu
+      - name: Publicar no horário
+        id: fila
         if: ${{ github.event_name == 'schedule' || inputs.modo == 'publicar' }}
-        run: python3 agenda/publicar_fila.py
-      - name: Gravar o estado
-        if: ${{ always() && (github.event_name == 'schedule' || inputs.modo == 'publicar') }}
         run: |
           git config user.name "fila-instagram"
           git config user.email "fila-instagram@users.noreply.github.com"
-          git add agenda/estado.json agenda/oab_enviados.json
-          git diff --cached --quiet || (git commit -m "estado da fila" && git pull --rebase -q origin main && git push -q origin HEAD:main)
+          python3 -u agenda/publicar_fila.py --vigiar
+      - name: Continuar em nova execução
+        if: ${{ steps.fila.outputs.continuar == 'sim' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar-fila.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=publicar
