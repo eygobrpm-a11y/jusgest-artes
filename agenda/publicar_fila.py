@@ -19,6 +19,10 @@ def call(path, data=None):
         with urllib.request.urlopen(req, timeout=120) as r: return json.load(r)
     except urllib.error.HTTPError as e:
         return {"erro": e.read().decode()[:400]}
+    except (urllib.error.URLError, TimeoutError) as e: return {"erro": f"rede: {e}"}
+def passageiro(erro):
+    """Limite de chamadas da Meta (códigos 4, 17, 32, 613) ou falha de rede: passa sozinho, não conta como tentativa."""
+    return bool(re.search(r'"code":\s*(4|17|32|613)\b|request limit|^rede:', str(erro)))
 def carregar(nome, padrao):
     try: return json.load(open(os.path.join(AQUI, nome)))
     except Exception: return padrao
@@ -78,11 +82,12 @@ def criar_conteiner(it, leg):
     return call(f"{IG}/media", {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": leg})
 
 def aguardar(cid):
-    for _ in range(120):
+    """True quando o contêiner está pronto. Consulta a cada 15 s para não gastar o limite de chamadas."""
+    for _ in range(40):
         s = call(f"{cid}?fields=status_code,status")
         if s.get("status_code") == "FINISHED": return True
-        if s.get("status_code") in ("ERROR", "EXPIRED") or "erro" in s: print("contêiner com erro:", s); return False
-        time.sleep(5)
+        if s.get("status_code") in ("ERROR", "EXPIRED") or "erro" in s: print("contêiner não ficou pronto:", s); return False
+        time.sleep(15)
     return False
 
 def publicar(it, estado):
@@ -95,17 +100,21 @@ def publicar(it, estado):
         if leg and norm(p.get("caption")) == norm(leg):
             e.update({"status": "ja_no_perfil", "permalink": p.get("permalink"), "timestamp": p.get("timestamp")})
             print("JÁ ESTÁ NO PERFIL, não publico:", it["id"], p.get("permalink")); return
-    e["tentativas"] = e.get("tentativas", 0) + 1
-    if e["tentativas"] > 12: e["status"] = "desistiu"; print("muitas tentativas, desisto:", it["id"]); return
+    if e.get("tentativas", 0) >= 12: e["status"] = "desistiu"; print("muitas tentativas, desisto:", it["id"]); return
+    def falhou(oque, erro):
+        e["ultimo_erro"] = str(erro)[:400]
+        if passageiro(erro): print(oque, "| erro passageiro, tento de novo em 5 min:", erro); return
+        e["tentativas"] = e.get("tentativas", 0) + 1; print(oque, "|", erro)
     if not e.get("container"):
         r = criar_conteiner(it, leg)
-        if "erro" in r: print("erro ao criar contêiner:", r["erro"]); e["ultimo_erro"] = r["erro"]; return
+        if "erro" in r: falhou("erro ao criar contêiner", r["erro"]); return
         e["container"] = r["id"]; salvar("estado.json", estado); print("contêiner", r["id"], flush=True)
     if not aguardar(e["container"]):
-        if "ERROR" in json.dumps(call(f"{e['container']}?fields=status_code")): e.pop("container", None)
-        return
+        s = call(f"{e['container']}?fields=status_code")
+        if s.get("status_code") in ("ERROR", "EXPIRED"): e.pop("container", None)
+        falhou("contêiner não ficou pronto", s.get("erro") or s); return
     r = call(f"{IG}/media_publish", {"creation_id": e["container"]})
-    if "erro" in r: print("erro ao publicar (o mesmo contêiner será reaproveitado):", r["erro"]); e["ultimo_erro"] = r["erro"]; return
+    if "erro" in r: falhou("erro ao publicar (o mesmo contêiner será reaproveitado)", r["erro"]); return
     info = call(f"{r['id']}?fields=permalink,timestamp")
     e.update({"status": "publicado", "media": r["id"], "permalink": info.get("permalink"), "timestamp": info.get("timestamp")})
     print("PUBLICADO", it["id"], info.get("permalink"))
