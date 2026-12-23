@@ -191,6 +191,14 @@ def ler():
     try: pub = open('/mnt/project-files/jusgest/radar/publicados.md').read()
     except Exception: pub = ''
     out = []
+    # fontes que bloqueiam o GitHub (TJTO dá 403 lá): lê aqui mesmo e põe na frente o que a ronda ainda não viu
+    for fonte in [f for f in FONTES if any(e.startswith(f[0] + ':') for e in d.get('erros', []))]:
+        nome, itens, erro = coleta(fonte)
+        for i in itens:
+            if i['link'] in vistos or not classifica(i): continue
+            areas, p = classifica(i)
+            out.append({'titulo': i['titulo'], 'link': i['link'], 'fonte': nome + ' (lido na ronda)', 'oficial': i['oficial'], 'areas': areas, 'nota': p,
+                        'primeiro': '? (página sem data: confira na matéria)', 'fontes': {nome: '?'}, 'links': [i['link']], 'novo': True, 'ja_publicado': i['link'] in pub})
     for f in d['fatos']:
         if agora - f['primeiro_ts'] > horas * 3600: continue
         f['novo'] = not any(l in vistos for l in f['links'])
