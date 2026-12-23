@@ -81,7 +81,8 @@ def criar_conteiner(it, leg):
     url = lambda arq: RAW.format(sha=it["sha"], pasta=it["pasta"], arq=arq)
     tipo = it.get("tipo", "reel")
     if tipo == "reel":
-        d = {"media_type": "REELS", "video_url": url(it["video"]), "cover_url": url(it["capa"]), "caption": leg, "share_to_feed": "false"}
+        d = {"media_type": "REELS", "video_url": url(it["video"]), "cover_url": url(it["capa"]), "caption": leg,
+             "share_to_feed": "false" if it.get("grade") is False else "true"}   # na grade do perfil desde 23/12/2026 (decisão do Gabriel)
         if it.get("enquete"): d["poll_attachment"] = json.dumps({f"option_{k}": o[:25] for k, o in zip("abcd", it["enquete"])}, ensure_ascii=False)
         return call(f"{IG}/media", d)
     if tipo == "story": return call(f"{IG}/media", {"media_type": "STORIES", "image_url": url(it["imagens"][0])})
