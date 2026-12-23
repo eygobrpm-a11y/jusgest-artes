@@ -170,7 +170,7 @@ T('no microscópio.', (a, b) => ({
 // 24 — E tem um detalhe que decide processo:
 T('E tem', (a, b) => ({
   ambiente: SALA_P(), objetos: [M('mes', 'metal_office_desk', [0, 0, -1.55]), O('s', 'saco_prova', [0, 0.76, -1.45], { escala: 0.46 })],
-  camera: tri([a, [0.45, 1.5, 0.35], [0.02, 1.12, -1.45], 40], [b, [0.12, 1.3, -0.25], [0.03, 1.13, -1.45], 40]),
+  camera: tri([a, [0.45, 1.5, 0.35], [0.02, 1.12, -1.45], 40], [b, [0.14, 1.34, 0.02], [0.03, 1.13, -1.45], 40]),
   transicao: 'flash',
 }));
 // 25 — a marca mostra qual foi a arma.
@@ -189,7 +189,7 @@ T('Não mostra', (a, b) => ({
 // 27 — Se a única prova fosse a arma, você condenaria?
 T('Se a', (a, b) => ({
   ambiente: NEG({ sombraArea: 4 }), objetos: [MUNDO(), O('s', 'saco_prova', [0, 0.45, -0.4], {})],
-  camera: tri([a, [0.3, 1.5, 5.3], [0, 1.26, -0.4], 34], [b, [-0.15, 1.45, 4.7], [0, 1.26, -0.4], 34]),
+  camera: tri([a, [0.3, 1.6, 5.4], [0, 1.52, -0.4], 34], [b, [-0.15, 1.55, 4.9], [0, 1.52, -0.4], 34]),
   elementos: [cham('SÓ COM ESSA PROVA', ['VOCÊ', '*CONDENARIA?'], [0.5, 0.17], ev('você') - 0.15, b)],
 }));
 B.montar();
