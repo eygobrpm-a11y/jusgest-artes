@@ -131,7 +131,9 @@ def coletar(pasta):
     base = not est  # 1ª execução: página sem data não conta como fato novo
     fatos = [f for f in est.get('fatos', []) if agora - f['primeiro'] < 36 * 3600]
     lider = est.get('lider', {})  # fonte que trouxe o fato primeiro (só fatos vistos em 2+ fontes)
-    with ThreadPoolExecutor(10) as ex: res = list(ex.map(coleta, FONTES))
+    # Google Notícias devolve 429 se o GitHub perguntar a cada 10 min: só a cada 30 min (o que já veio fica no estado)
+    fontes = [f for f in FONTES if f[2] != 'gn' or base or int(agora // 600) % 3 == 0]
+    with ThreadPoolExecutor(10) as ex: res = list(ex.map(coleta, fontes))
     erros = [e for _, _, e in res if e]
     saude = {n: len(it) for n, it, _ in res}
     for _, itens, _ in res:
@@ -197,10 +199,10 @@ def ler():
     for fonte in [f for f in FONTES if any(e.startswith(f[0] + ':') for e in d.get('erros', []))]:
         nome, itens, erro = coleta(fonte)
         for i in itens:
-            if i['link'] in vistos or not classifica(i): continue
+            if i['link'] in vistos or not classifica(i) or (i['ts'] and agora - i['ts'] > horas * 3600): continue
             areas, p = classifica(i)
             out.append({'titulo': i['titulo'], 'link': i['link'], 'fonte': nome + ' (lido na ronda)', 'oficial': i['oficial'], 'areas': areas, 'nota': p,
-                        'primeiro': '? (página sem data: confira na matéria)', 'fontes': {nome: '?'}, 'links': [i['link']], 'novo': True, 'ja_publicado': i['link'] in pub})
+                        'primeiro': time.strftime('%d/%m %H:%M', time.gmtime(i['ts'] - 3 * 3600)) if i['ts'] else '? (página sem data: confira na matéria)', 'fontes': {nome: '?'}, 'links': [i['link']], 'novo': True, 'ja_publicado': i['link'] in pub})
             vistos.setdefault(i['link'], agora)
     for f in d['fatos']:
         if agora - f['primeiro_ts'] > horas * 3600: continue
