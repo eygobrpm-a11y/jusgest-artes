@@ -44,7 +44,7 @@ T('enrolado em', (a, b) => ({
 T('O carro', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), CORTE({ raiox: [[0, 1]], campo: [[0, 1]], carro: [[a, 0.12], [ev('mexe'), 0.36], [b, 0.42]], sinal1: [[ev('mexe') + 0.2, 0], [b + 0.2, 0.7, 'linear']] })],
   camera: tri([a, [-1.5, 1.75, 3.1], [-0.75, 1.0, 0], 34], [b, [-0.7, 1.7, 2.6], [-0.4, 0.98, 0], 34]),
-  elementos: [pino('r', 'campo1', 'CAMPO MAGNÉTICO', ev('campo') - 0.3, b, 0.2, -0.26)],
+  elementos: [pino('r', 'campo1', 'CAMPO MAGNÉTICO', ev('campo') - 0.3, b, 0.24, -0.3)],
 }));
 // 6 — Passa pelo segundo.
 T('Passa pelo segundo.', (a, b) => ({
@@ -97,8 +97,8 @@ T('Um:', (a, b) => ({
 // 14 — Até cem por hora, o radar pode errar sete.
 T('Até cem', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), O('m', 'margem', [0, 0.35, 0], { canais: { abre: [[ev('pode') - 0.1, 0], [ev('sete.') + 0.25, 1]] } })],
-  camera: tri([a, [-0.5, 1.7, 4.5], [0, 1.5, 0], 34], [b, [0, 1.6, 4.2], [0, 1.5, 0], 34]),
-  elementos: [cham('ATÉ 100 KM/H, A MARGEM É DE', ['*7 KM/H'], [0.5, 0.17], ev('sete.') - 0.15, b)],
+  camera: tri([a, [-0.5, 1.3, 6.0], [0, 0.67, 0], 50], [b, [0, 1.2, 5.75], [0, 0.67, 0], 50]),
+  elementos: [cham('ATÉ 100 KM/H, A MARGEM É DE', ['*7 KM/H'], [0.5, 0.15], ev('sete.') - 0.15, b, { tamanho: 0.8 })],
 }));
 // 15 — Numa via de sessenta, quem foi medido a sessenta e seis vale cinquenta e nove.
 T('Numa via', (a, b) => ({
@@ -119,13 +119,13 @@ T('Sem multa.', (a, b) => ({
 const ANEL = (canais) => O('v', 'radar_verificado', [0, 0.2, 0], { canais });
 T('Dois:', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), ANEL({ raiox: [[a + 0.6, 0], [a + 1.7, 1]], anda: [[0, 0]], selo: [[0, 0]] })],
-  camera: tri([a, [0.8, 1.7, 5.0], [0, 1.34, 0], 34], [b, [0.2, 1.5, 5.4], [0, 1.34, 0], 34]),
+  camera: tri([a, [0.8, 1.55, 5.7], [0, 1.2, 0], 34], [b, [0.2, 1.4, 6.0], [0, 1.2, 0], 34]),
   elementos: [passo(2, 'A verificação do Inmetro', a + 0.1, b)], transicao: 'flash',
 }));
 // 18 — Tem que ser refeita a cada doze meses.
 T('Tem que ser', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), ANEL({ raiox: [[0, 1]], anda: [[a + 0.1, 0], [b - 0.75, 1, 'linear']], selo: [[b - 0.8, 0], [b - 0.45, 1]] })],
-  camera: tri([a, [0.2, 1.5, 5.4], [0, 1.34, 0], 34], [b, [-0.2, 1.45, 5.4], [0, 1.34, 0], 34]),
+  camera: tri([a, [0.2, 1.4, 6.0], [0, 1.2, 0], 34], [b, [-0.2, 1.35, 6.0], [0, 1.2, 0], 34]),
   elementos: [passo(2, 'A cada 12 meses', a, b)],
 }));
 // 19 — Três: a placa de velocidade.
@@ -141,16 +141,17 @@ T('Tem que ter', (a, b) => ({
   elementos: [passo(3, 'Junto do radar', a, b)],
 }));
 // 21 — Quatro: o prazo.
-const CAL = (a, b, k0, k1) => O('cal', 'calendario', [0, 0.62, -1.75], { params: { titulo: '30 DIAS', dias: 30, comeca: 1, de: 1, ate: 30, modo: 'risca', largura: 0.88 }, etapa: [[a, k0], [b, k1]] });
+const MESA = M('mesa', 'round_wooden_table_01', [0, 0, -1.75], 0, 0.74);
+const CAL = (a, b, k0, k1) => O('cal', 'calendario', [0, 0.77, -1.75], { params: { titulo: '30 DIAS', dias: 30, comeca: 1, de: 1, ate: 30, modo: 'risca', largura: 0.58 }, etapa: [[a, k0], [b, k1]] });
 T('Quatro:', (a, b) => ({
-  ambiente: CASA({ lugarGiro: 60 }), objetos: [CAL(a, b, 0, 0)],
-  camera: tri([a, [0.45, 1.5, 0.7], [0, 1.22, -1.75], 40], [b, [0.2, 1.45, 0.6], [0, 1.22, -1.75], 40]),
+  ambiente: CASA({ lugarGiro: 60 }), objetos: [MESA, CAL(a, b, 0, 0)],
+  camera: tri([a, [0.45, 1.4, 0.7], [0, 0.86, -1.75], 46], [b, [0.2, 1.36, 0.6], [0, 0.86, -1.75], 46]),
   elementos: [passo(4, 'O prazo', a + 0.1, b)], transicao: 'flash',
 }));
 // 22 — A notificação tem que sair em até trinta dias.
 T('A notificação', (a, b) => ({
-  ambiente: CASA({ lugarGiro: 60 }), objetos: [CAL(a + 0.3, ev('dias.') + 0.3, 0, 1)],
-  camera: tri([a, [0.2, 1.45, 0.6], [0, 1.22, -1.75], 40], [b, [-0.1, 1.45, 0.6], [0, 1.22, -1.75], 40]),
+  ambiente: CASA({ lugarGiro: 60 }), objetos: [MESA, CAL(a + 0.3, ev('dias.') + 0.3, 0, 1)],
+  camera: tri([a, [0.2, 1.36, 0.6], [0, 0.86, -1.75], 46], [b, [-0.1, 1.36, 0.6], [0, 0.86, -1.75], 46]),
   elementos: [passo(4, 'Expedida em até 30 dias', a, b)],
 }));
 // 23 — Falhou uma delas?

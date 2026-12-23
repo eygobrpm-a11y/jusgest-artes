@@ -1,5 +1,5 @@
 # 14/01 20h30: o radar está debaixo do seu pneu (radar fixo por dentro do asfalto)
-Objeto que abre e mostra o mecanismo (laço no asfalto, campo magnético, aparelho, câmera) e as quatro conferências da multa. 65,0 s, 27 cenas, 3D v3, voz Will. Davi é personagem fictício, a placa JUS1G26 é inventada e o aparelho não tem marca. Narração completa: fonte/narracao.txt.
+Objeto que abre e mostra o mecanismo (laço no asfalto, campo magnético, aparelho, câmera) e as quatro conferências da multa. 65,0 s, 27 cenas, 3D v3, voz Will. Davi é personagem fictício, a placa mostra só a palavra EXEMPLO e o aparelho não tem marca. Narração completa: fonte/narracao.txt.
 
 | Trecho | Base conferida em 23/12/2026 |
 |---|---|
