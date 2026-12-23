@@ -1,34 +1,49 @@
 name: Radar - coleta de notícias
 # Lê 29 fontes a cada 10 min (6h às 23h de Araguaína), junta o mesmo fato de veículos diferentes
 # e deixa a lista ordenada no branch radar-coleta (lista.json) para a ronda do radar. Não usa Claude nem token do Instagram.
+# O agendamento do GitHub atrasa horas; por isso uma execução fica no ar coletando a cada 10 min e,
+# perto do limite de 6 h, chama a seguinte. Os horários abaixo só religam a corrente se ela cair.
 on:
   schedule:
-    - cron: "*/10 0-2,9-23 * * *"
+    - cron: "0 9,12,15,18,21 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: radar-coleta
   cancel-in-progress: false
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           sparse-checkout: ferramentas/radar
-      - name: Estado anterior
+      - name: Coletar a cada 10 min
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p saida
-          git fetch -q --depth 1 origin radar-coleta && git show FETCH_HEAD:estado.json > saida/estado.json || echo "primeira execução"
-      - name: Coletar
-        run: python3 ferramentas/radar/coleta_acoes.py coletar saida
-      - name: Publicar no branch radar-coleta (um commit só, sem histórico)
-        run: |
-          cd saida
-          git init -q -b radar-coleta
-          git config user.name "radar-coleta" && git config user.email "radar-coleta@users.noreply.github.com"
-          git add lista.json estado.json && git commit -qm "coleta $(date -u +%FT%TZ)"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" radar-coleta
+          inicio=$(date +%s)
+          repo="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          hora() { TZ=America/Araguaina date +%H; }
+          while :; do
+            h=$(hora)
+            if [ "$h" -ge 23 ] || [ "$h" -lt 6 ]; then echo "fora do horário (6h-23h)"; exit 0; fi
+            rm -rf saida && mkdir -p saida
+            git fetch -q --depth 1 origin radar-coleta && git show FETCH_HEAD:estado.json > saida/estado.json || echo "sem estado anterior"
+            if python3 ferramentas/radar/coleta_acoes.py coletar saida; then
+              (cd saida && rm -rf .git && git init -q -b radar-coleta \
+                && git config user.name "radar-coleta" && git config user.email "radar-coleta@users.noreply.github.com" \
+                && git add lista.json estado.json && git commit -qm "coleta $(date -u +%FT%TZ)" \
+                && git push -q -f "$repo" radar-coleta) || echo "falhou o envio desta coleta"
+            fi
+            if [ $(( $(date +%s) - inicio )) -gt $(( 335 * 60 )) ]; then
+              echo "perto do limite de 6 h: chamando a próxima execução"
+              gh api -X POST repos/${{ github.repository }}/actions/workflows/radar-coleta.yml/dispatches -f ref=main
+              exit 0
+            fi
+            sleep 600
+          done

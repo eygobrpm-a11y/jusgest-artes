@@ -199,6 +199,7 @@ def ler():
             areas, p = classifica(i)
             out.append({'titulo': i['titulo'], 'link': i['link'], 'fonte': nome + ' (lido na ronda)', 'oficial': i['oficial'], 'areas': areas, 'nota': p,
                         'primeiro': '? (página sem data: confira na matéria)', 'fontes': {nome: '?'}, 'links': [i['link']], 'novo': True, 'ja_publicado': i['link'] in pub})
+            vistos.setdefault(i['link'], agora)
     for f in d['fatos']:
         if agora - f['primeiro_ts'] > horas * 3600: continue
         f['novo'] = not any(l in vistos for l in f['links'])
