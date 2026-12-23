@@ -180,7 +180,9 @@ def ler():
     url = 'https://raw.githubusercontent.com/eygobrpm-a11y/jusgest-artes/radar-coleta/lista.json'
     try:
         if '--local' in a: raise RuntimeError('local')
-        d = json.loads(get(url + f'?t={int(time.time())}'))
+        r = urllib.request.Request('https://api.github.com/repos/eygobrpm-a11y/jusgest-artes/contents/lista.json?ref=radar-coleta',
+                                   headers={'User-Agent': UA, 'Accept': 'application/vnd.github.raw'})  # a API não tem o cache de 5 min do raw
+        with urllib.request.urlopen(r, timeout=25) as f: d = json.loads(f.read().decode())
     except Exception:  # sem a coleta do Actions: coleta aqui mesmo (mesmas fontes), guardando o estado na pasta do projeto
         loc = '/mnt/project-files/jusgest/radar/coleta-local'
         coletar(loc); d = json.load(open(f'{loc}/lista.json'))
