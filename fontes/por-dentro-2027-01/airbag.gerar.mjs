@@ -1,7 +1,7 @@
 // "A explosão guardada no seu volante" (22/01/2027) — airbag por dentro, recall e a decisão do STJ sobre quem não atendeu o chamado.
 // Marta, o mecânico e o representante da fábrica são personagens fictícios; o carro, a fábrica e o documento não têm marca nem formato real.
 // Base: CTB, art. 131, §§ 4º e 5º (recall não atendido em 1 ano vai para o documento; depois disso, só licencia com o conserto); CDC, art. 10, § 1º, e art. 12;
-// STJ, REsp 1.010.392/RJ, 3ª Turma, j. 24/03/2008 (não atender ao recall não afasta o dever de indenizar); NHTSA e Senacon sobre os insufladores que se degradam com tempo, calor e umidade.
+// STJ, REsp 1.010.392/RJ, 3ª Turma, j. 24/03/2008 (não atender ao recall não afasta o dever de indenizar); REsp 2.193.748/RJ, 4ª Turma, j. 17/11/2026 (airbag que não abriu: dever de indenizar mantido, valor reduzido por culpa concorrente; vai só na legenda); NHTSA e Senacon sobre os insufladores que se degradam com tempo, calor e umidade.
 import { base } from '../_base.mjs';
 const B = base(import.meta.url, 'O airbag por dentro');
 const { ev, T, O, P, M, etq } = B;
@@ -42,7 +42,7 @@ T('guardada', (a, b) => ({
 T('E ela foi', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), VOL({ raiox: z0, bolsa: [[a, 0], [a + 0.15, 0.02], [b - 0.35, 1]] })],
   camera: tri([a, [-2.8, 1.25, 4.1], [0.05, 0.74, 0.2], 40], [b, [-3.4, 1.25, 4.6], [0.05, 0.76, 0.25], 40]),
-  elementos: [cham('FEITA PARA', ['*SALVAR VOCÊ'], [0.5, 0.095], ev('salvar') - 0.1, b, { tom: 'ok', tamanho: 0.8 })], transicao: 'flash',
+  elementos: [cham('FEITA PARA', ['*SALVAR VOCÊ'], [0.5, 0.13], ev('salvar') - 0.1, b, { tom: 'ok', tamanho: 0.8 })], transicao: 'flash',
 }));
 // 4 — Na batida,
 T('Na batida,', (a, b) => ({
@@ -71,7 +71,7 @@ T('vira gás,', (a, b) => ({
 T('e a bolsa', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), VOL({ raiox: z0, bolsa: [[a, 0], [a + 0.35, 0.02], [ev('piscar') - 0.1, 1], [ev('piscar') + 0.12, 0.96], [b, 1]] })],
   camera: tri([a, [4.5, 1.15, 3.0], [0, 0.76, 0.25], 40], [b, [4.7, 1.15, 3.5], [0, 0.76, 0.3], 40]),
-  elementos: [cham('ENCHE NUM', ['*PISCAR DE OLHOS'], [0.5, 0.095], ev('piscar') - 0.1, b, { tamanho: 0.74 })],
+  elementos: [cham('ENCHE NUM', ['*PISCAR DE OLHOS'], [0.5, 0.13], ev('piscar') - 0.1, b, { tamanho: 0.74 })],
 }));
 // 9 — Só que milhões de carros
 T('Só que milhões', (a, b) => ({
@@ -89,7 +89,7 @@ T('saíram de', (a, b) => ({
 T('Com o tempo,', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), CAP({ umido: [[a, 0], [b, 0.55, 'linear']], calor: [[ev('calor') - 0.2, 0], [ev('calor') + 0.3, 1], [b, 0.4]] })],
   camera: tri([a, [-0.6, 1.0, 4.0], [0, 0.44, 0], 38], [b, [-0.3, 0.95, 3.3], [-0.05, 0.5, 0], 38]),
-  elementos: [cham('A CARGA PEGA', ['*TEMPO'], [0.5, 0.13], ev('tempo,') - 0.05, ev('calor') - 0.1, { tamanho: 0.8 }), cham('A CARGA PEGA', ['*CALOR'], [0.5, 0.13], ev('calor') - 0.08, ev('umidade,') - 0.1, { tamanho: 0.8, tom: 'ruim' }), cham('A CARGA PEGA', ['*UMIDADE'], [0.5, 0.13], ev('umidade,') - 0.08, b, { tamanho: 0.8 })], transicao: 'flash',
+  elementos: [cham('A CARGA SOFRE COM', ['*TEMPO'], [0.5, 0.13], ev('tempo,') - 0.05, ev('calor') - 0.1, { tamanho: 0.8 }), cham('A CARGA SOFRE COM', ['*CALOR'], [0.5, 0.13], ev('calor') - 0.08, ev('umidade,') - 0.1, { tamanho: 0.8, tom: 'ruim' }), cham('A CARGA SOFRE COM', ['*UMIDADE'], [0.5, 0.13], ev('umidade,') - 0.08, b, { tamanho: 0.8 })], transicao: 'flash',
 }));
 // 12 — a carga estraga.
 T('a carga estraga.', (a, b) => ({
@@ -130,11 +130,11 @@ T('e deixou', (a, b) => ({
   camera: tri([a, [-0.12, 1.46, 0.5], [0, 1.3, -2.2], 46], [b, [0, 1.46, 0.15], [0, 1.33, -2.2], 46]),
   elementos: [cham('DEIXOU PARA', ['*DEPOIS'], [0.5, 0.13], ev('depois.') - 0.25, b, { tamanho: 0.84 })],
 }));
-// 18 — Um ano depois,
-T('Um ano', (a, b) => ({
+// 18 — Dois anos depois,
+T('Dois anos', (a, b) => ({
   ambiente: GAR(270), objetos: [O('cc', 'carro_hatch_v3', [0.1, 0, -4.4], { giro: 32, params: { cor: '#e4e6e8' } })],
   camera: tri([a, [-0.4, 1.5, 1.2], [0, 0.95, -4.2], 46], [b, [0, 1.45, 0.7], [0, 0.95, -4.2], 46]),
-  elementos: [med('DEPOIS DO AVISO', [[a, 6], [a + 0.24, 12]], 'meses', 0, a, b)], transicao: 'flash',
+  elementos: [med('DEPOIS DO AVISO', [[a, 1], [a + 0.85, 24]], 'meses', 0, a, b)], transicao: 'flash',
 }));
 // 19 — foi licenciar o carro. Travou.
 T('foi licenciar', (a, b) => ({
@@ -195,7 +195,7 @@ T('não livra', (a, b) => ({
 }));
 // 28 — Você já consultou a placa do seu?
 T('Você já', (a, b) => ({
-  ambiente: NEG(), objetos: [MUNDO(), O('ce', 'celular_recall', [0, 0.1, 0], { giro: 8, params: { modo: 'consulta' }, canais: { mostra: [[a, 0], [b - 0.25, 1, 'linear']] } })],
+  ambiente: NEG(), objetos: [MUNDO(), O('ce', 'celular_recall', [0, 0.1, 0], { giro: 8, params: { modo: 'consulta' }, canais: { mostra: [[a, 0], [a + 0.6, 0.55, 'linear'], [a + 1.0, 1, 'linear']] } })],
   camera: tri([a, [0.8, 0.95, 4.5], [0, 0.56, 0], 38], [b, [0.3, 0.95, 4.1], [0, 0.56, 0], 38]), transicao: 'flash',
 }));
 // 29 — Manda pra quem tem carro.
