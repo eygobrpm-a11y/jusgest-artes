@@ -54,20 +54,20 @@ T('põe a chave,', (a, b) => ({
 }));
 // 6 — Olha por dentro.
 T('Olha por', (a, b) => ({
-  ambiente: NEG(), objetos: [O('mesa', 'mesa_macro', [0, 0.8, 0]), MUNDO([[a, 0], [b - 0.1, 1]]), FECH({ raiox: [[a, 0], [b, 1]] })],
+  ambiente: NEG(), objetos: [O('mesa', 'mesa_macro', [0, 0.8, 0]), MUNDO([[a, 0], [b - 0.1, 1]]), FECH({ raiox: [[a, 0], [b, 1]], gira: [[0, 1]] })],
   camera: tri([a, [-3.0, 2.3, 2.9], [0, 1.85, 0], 38], [b, [-2.4, 2.2, 2.7], [0, 1.75, 0.15], 38]), transicao: 'flash',
 }));
 // 7 — A chave certa empurra cada pino até a mesma linha,
 T('A chave certa', (a, b) => ({
-  ambiente: NEG(), objetos: [MUNDO(), FECH({ raiox: [[0, 1]], chave: [[a + 0.3, 0], [b - 0.7, 1]] })],
+  ambiente: NEG(), objetos: [MUNDO(), FECH({ raiox: [[0, 1]], chave: [[a + 0.3, 0], [b - 0.7, 1]], gira: [[0, 1]] })],
   camera: tri([a, [-1.35, 1.8, 2.5], [-0.35, 1.36, 0], 36], [b, [-0.75, 1.68, 1.8], [-0.34, 1.4, 0], 36]),
   elementos: [pino('f', 'pinos', 'PINOS', ev('pino') - 0.2, b, -0.1, -0.24), cham('CHAVE CERTA', ['PINOS NA *LINHA'].map((x) => x.replace('*', '')), [0.5, 0.155], ev('mesma'), b, { tamanho: 0.8, tom: 'ok' })],
 }));
 // 8 — e o miolo gira.
 T('e o miolo', (a, b) => ({
-  ambiente: NEG(), objetos: [MUNDO(), FECH({ raiox: [[0, 1]], chave: [[0, 1]], gira: [[a, 0], [b - 0.1, 1]] })],
+  ambiente: NEG(), objetos: [MUNDO(), FECH({ raiox: [[0, 1]], chave: [[0, 1]], gira: [[a, 1], [b - 0.1, 0]] })],
   camera: tri([a, [-1.5, 1.85, 2.6], [0, 1.46, 0.1], 36], [b, [-1.2, 1.85, 2.6], [0.06, 1.5, 0.15], 36]),
-  elementos: [pino('f', 'lingueta', 'A TRANCA SAI', ev('gira') - 0.1, b, 0.0, -0.2, { tom: 'ok' })],
+  elementos: [pino('f', 'lingueta', 'A TRANCA RECOLHE', ev('gira') - 0.1, b, 0.0, -0.2, { tom: 'ok' })],
 }));
 // 9 — O dono trocou o miolo.
 T('O dono trocou o', (a, b) => ({
@@ -77,7 +77,7 @@ T('O dono trocou o', (a, b) => ({
   elementos: [cham('MIOLO', ['*NOVO'], [0.5, 0.155], a + 0.15, b)],
 }));
 // 10 — A chave dela entra,
-const VELHA = (ch) => FECH({ raiox: [[0, 1]], errada: [[0, 1]], ...ch });
+const VELHA = (ch) => FECH({ raiox: [[0, 1]], errada: [[0, 1]], ...ch }, { trancada: true });
 T('A chave dela', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), VELHA({ chave: [[a, 0], [b, 1]] })],
   camera: tri([a, [-1.7, 1.85, 2.4], [-0.5, 1.36, 0], 36], [b, [-1.25, 1.76, 2.1], [-0.42, 1.38, 0], 36]),
@@ -153,8 +153,8 @@ T('E a Rita?', (a, b) => ({
 }));
 // 22 — No despejo por falta de pagamento, ela tem quinze dias,
 T('No despejo', (a, b) => ({
-  ambiente: HALL(135), objetos: [O('cal', 'calendario', [0, 0.66, -1.75], { params: { titulo: '15 DIAS', dias: 30, comeca: 1, de: 1, ate: 15, modo: 'pinta', cor: '#1f8a55', largura: 0.84 }, etapa: [[ev('ela tem') - 0.1, 0], [ev('dias,') + 0.35, 1]] })],
-  camera: tri([a, [0.35, 1.5, 0.7], [0, 1.24, -1.75], 40], [b, [0.05, 1.45, 0.5], [0, 1.24, -1.75], 40]),
+  ambiente: HALL(135), objetos: [M('mesa', 'round_wooden_table_01', [0, 0, -1.75], 0, 0.74), O('cal', 'calendario', [0, 0.77, -1.75], { params: { titulo: '15 DIAS', dias: 30, comeca: 1, de: 1, ate: 15, modo: 'pinta', cor: '#1f8a55', largura: 0.62 }, etapa: [[ev('ela tem') - 0.1, 0], [ev('dias,') + 0.35, 1]] })],
+  camera: tri([a, [0.35, 1.4, 0.7], [0, 0.88, -1.75], 46], [b, [0.05, 1.36, 0.6], [0, 0.88, -1.75], 46]),
   elementos: [cart('LEI 8.245/1991 · ART. 62, II', '15 dias depois da citação', AZUL, [0.5, 0.125], ev('quinze') - 0.15, b)],
 }));
 // 23 — depois de citada, pra pagar tudo e ficar.
