@@ -15,6 +15,7 @@ const trab=async()=>{const p=await b.newPage();for(;;){const j=jobs[k++];if(!j)b
   if(T=='selo'){delete j.manchete;j.base=j.base||330}
   await p.setViewportSize({width:1080,height:T=='post'||T=='folha'?1440:1920});await p.goto('file://'+__dirname+'/'+(PAG[T]||'modelo.html'));await p.evaluate(()=>Promise.all([...document.fonts].map(f=>f.load())));
   if(j.foto)j.fotoUrl='file://'+encodeURI(path.resolve(j.foto));const r=await p.evaluate(([f,j])=>window[f](j),[FN[T]||'montar',j]);
+  await p.evaluate(()=>Promise.all([...document.images].map(i=>i.decode()))); // sem isto o símbolo da aba às vezes não aparece
   const o=path.resolve(j.out);fs.mkdirSync(path.dirname(o),{recursive:true});
   if(T=='animado'){ // sequência de PNG com transparência, 30 qps: out é uma pasta
     fs.mkdirSync(o,{recursive:true});const N=Math.round((j.dur||4)*30);j.fim=j.fim??(j.dur||4);let ant=null;
