@@ -1,0 +1,34 @@
+name: Radar - coleta de notícias
+# Lê 29 fontes a cada 10 min (6h às 23h de Araguaína), junta o mesmo fato de veículos diferentes
+# e deixa a lista ordenada no branch radar-coleta (lista.json) para a ronda do radar. Não usa Claude nem token do Instagram.
+on:
+  schedule:
+    - cron: "*/10 0-2,9-23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-coleta
+  cancel-in-progress: false
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: ferramentas/radar
+      - name: Estado anterior
+        run: |
+          mkdir -p saida
+          git fetch -q --depth 1 origin radar-coleta && git show FETCH_HEAD:estado.json > saida/estado.json || echo "primeira execução"
+      - name: Coletar
+        run: python3 ferramentas/radar/coleta_acoes.py coletar saida
+      - name: Publicar no branch radar-coleta (um commit só, sem histórico)
+        run: |
+          cd saida
+          git init -q -b radar-coleta
+          git config user.name "radar-coleta" && git config user.email "radar-coleta@users.noreply.github.com"
+          git add lista.json estado.json && git commit -qm "coleta $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" radar-coleta
