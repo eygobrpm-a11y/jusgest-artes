@@ -182,7 +182,7 @@ T('O resto,', (a, b) => ({
 }));
 // 26 — Com a luz acesa.
 T('Com a luz', (a, b) => ({
-  ambiente: SALA(180), objetos: [O('pe', 'pendente', [0.62, 2.7, -2.7], { params: { fio: 0.75, forca: 2.6 } })],
+  ambiente: SALA(180), objetos: [O('pe', 'pendente', [0.62, 3.7, -2.7], { params: { fio: 1.75, forca: 2.6 } })],
   personagens: [CEL([-0.14, -2.2], 6, { acoes: [{ clip: 'cheer', de: a - 0.2, ate: b + 1, expressao: 'happy' }] })],
   camera: tri([a, [0.05, 1.46, 0.75], [0.05, 1.36, -2.2], 46], [b, [0.05, 1.46, 0.45], [0.05, 1.38, -2.2], 46]),
 }));
