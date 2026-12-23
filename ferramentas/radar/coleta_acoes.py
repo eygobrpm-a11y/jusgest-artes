@@ -13,7 +13,7 @@ Uso:
 import json, re, sys, html, time, os, urllib.request, email.utils, datetime
 from concurrent.futures import ThreadPoolExecutor
 
-UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36'
+UA = 'jusgest-radar/1.0 (+https://github.com/eygobrpm-a11y/jusgest-artes)'
 GN = 'https://news.google.com/rss/search?hl=pt-BR&gl=BR&ceid=BR:pt-419&q='
 # (nome, url, tipo, oficial, filtro jurídico obrigatório)
 FONTES = [
