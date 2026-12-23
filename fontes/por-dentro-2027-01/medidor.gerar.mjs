@@ -83,7 +83,7 @@ T('Isso é', (a, b) => ({
 // 10 — Na casa da Célia, o técnico abriu a tampa e anotou:
 T('Na casa', (a, b) => ({
   ambiente: QUINTAL(315), objetos: [POSTE([0.36, 0.55, -2.2], { tampa: [[ev('abriu') - 0.2, 0], [ev('tampa') + 0.4, 1]], disco: giraD(a, b, 0, 1.0), lacre: [[0, 0.62]] })],
-  personagens: [TEC([-0.42, -2.0], 28, { overrides: { held: { L: 'prancheta' } }, acoes: [{ clip: 'read_clipboard', de: a - 0.5, ate: b + 1 }] })],
+  personagens: [TEC([-0.42, -2.0], 28, { overrides: { held: { L: 'clipboard', R: 'caneta' } }, acoes: [{ clip: 'read_clipboard', de: a - 0.5, ate: b + 1 }] })],
   camera: tri([a, [0, 1.5, 0.75], [0, 1.24, -2.1], 48], [b, [0.05, 1.5, 0.5], [0, 1.26, -2.1], 48]),
   elementos: [etq('O técnico · personagem fictício', [0.5, 0.115], a + 0.1, b, OURO, 1.0)], transicao: 'flash',
 }));
@@ -96,9 +96,9 @@ T('lacre rompido.', (a, b) => ({
 // 12 — Semanas depois, chegou uma conta de seis mil reais,
 T('Semanas depois,', (a, b) => ({
   ambiente: SALA(0), objetos: [],
-  personagens: [CEL([0, -2.2], 6, { overrides: { held: { R: 'papel' } }, acoes: [{ clip: 'ler_prancheta', de: a - 0.6, ate: b + 1, expressao: 'surprised' }] })],
+  personagens: [CEL([0, -2.2], 6, { overrides: { held: { L: 'papel' } }, acoes: [{ clip: 'ler_prancheta', de: a - 0.6, ate: b + 1, expressao: 'surprised' }] })],
   camera: tri([a, [0.2, 1.48, 0.6], [0, 1.28, -2.2], 46], [b, [0.05, 1.45, 0.15], [0, 1.32, -2.2], 46]),
-  elementos: [etq('Célia · personagem fictícia', [0.5, 0.115], a + 0.1, ev('conta', 1) - 0.1, OURO, 1.0), med('CONTA COBRADA', [[ev('seis') - 0.35, 0], [b - 0.45, 6000]], 'reais', 0, ev('seis') - 0.45, b)], transicao: 'flash',
+  elementos: [etq('Célia · personagem fictícia', [0.5, 0.115], a + 0.1, ev('uma', 1) - 0.25, OURO, 1.0), med('CONTA COBRADA', [[ev('uma', 1) - 0.15, 0], [ev('seis') + 0.1, 6000]], 'reais', 0, ev('uma', 1) - 0.2, b)], transicao: 'flash',
 }));
 // 13 — e a ameaça de corte.
 T('e a ameaça', (a, b) => ({
@@ -146,7 +146,7 @@ T('pra pedir', (a, b) => ({
 // 20 — Dois: aviso antes.
 T('Dois:', (a, b) => ({
   ambiente: QUINTAL(135), objetos: [],
-  personagens: [TEC([-0.46, -2.35], 62, { overrides: { held: { R: 'papel' } }, acoes: [{ clip: 'entregar', de: a - 0.3, ate: b + 1 }] }), CEL([0.42, -2.35], -50, { acoes: [{ clip: 'surprised', de: ev('aviso') - 0.2, ate: b + 1, expressao: 'surprised' }] })],
+  personagens: [TEC([-0.56, -2.35], 62, { overrides: { held: { R: 'aviso:AVISO_DE CORTE:-60' } }, acoes: [{ clip: 'pagar', de: a - 0.3, ate: b + 1 }] }), CEL([0.54, -2.5], -38, { acoes: [{ clip: 'surprised', de: ev('aviso') - 0.2, ate: b + 1, expressao: 'surprised' }] })],
   camera: par([0, 1.46, 0.6], [0, 1.26, -2.3], 52),
   elementos: [passo(2, 'Aviso antes do corte', a + 0.1, b)], transicao: 'flash',
 }));
@@ -154,7 +154,7 @@ T('Dois:', (a, b) => ({
 T('E o corte', (a, b) => ({
   ambiente: NEG(), objetos: [MUNDO(), O('ba', 'barras_consumo', [0, 0.64, 0], { canais: { cresce: [[a, 0], [ev('consumo') + 0.1, 1]], foco: [[ev('noventa') - 0.2, 0], [ev('dias', 2) || ev('noventa') + 0.5, 1]] } })],
   camera: tri([a, [-0.9, 1.5, 4.4], [0, 0.72, 0], 38], [ev('noventa'), [-0.4, 1.45, 4.2], [0, 0.72, 0], 38], [b, [0.25, 1.4, 3.6], [0.12, 0.76, 0], 38]),
-  elementos: [passo(2, 'Só os últimos 90 dias de consumo', a + 0.1, b)],
+  elementos: [passo(2, 'Só 90 dias de consumo', a + 0.1, b)],
 }));
 // 22 — Três: prazo.
 T('Três:', (a, b) => ({
@@ -182,13 +182,13 @@ T('O resto,', (a, b) => ({
 }));
 // 26 — Com a luz acesa.
 T('Com a luz', (a, b) => ({
-  ambiente: SALA(180), objetos: [O('pe', 'pendente', [0.42, 2.6, -2.1], { params: { fio: 0.75, forca: 2.6 } })],
-  personagens: [CEL([-0.08, -2.2], 6, { acoes: [{ clip: 'cheer', de: a - 0.2, ate: b + 1, expressao: 'happy' }] })],
+  ambiente: SALA(180), objetos: [O('pe', 'pendente', [0.62, 2.7, -2.7], { params: { fio: 0.75, forca: 2.6 } })],
+  personagens: [CEL([-0.14, -2.2], 6, { acoes: [{ clip: 'cheer', de: a - 0.2, ate: b + 1, expressao: 'happy' }] })],
   camera: tri([a, [0.05, 1.46, 0.75], [0.05, 1.36, -2.2], 46], [b, [0.05, 1.46, 0.45], [0.05, 1.38, -2.2], 46]),
 }));
 // 27 — Agora, se a fraude foi dela, a conta é dela.
 T('Agora, se', (a, b) => ({
-  ambiente: QUINTAL(315), objetos: [POSTE([0.42, 0.55, -2.35], { disco: giraD(a, b, 0, 0.8) })],
+  ambiente: QUINTAL(315), objetos: [POSTE([0.42, 0.55, -2.35], { disco: giraD(a, b, 0, 0.8), lacre: [[0, 0.62]] })],
   personagens: [CEL([-0.36, -2.0], 16, { acoes: [{ clip: 'mao_no_rosto', de: a - 0.4, ate: ev('conta', 3) || b - 1.2, expressao: 'worried' }, { clip: 'shrug', de: b - 1.3, ate: b + 1, expressao: 'worried' }] })],
   camera: tri([a, [0, 1.5, 0.8], [0, 1.24, -2.1], 48], [b, [0, 1.48, 0.5], [0, 1.26, -2.1], 48]),
   elementos: [cham('FRAUDE COMPROVADA', ['*A CONTA É DELA'], [0.5, 0.14], b - 1.35, b, { tamanho: 0.85, tom: 'ruim' })],
