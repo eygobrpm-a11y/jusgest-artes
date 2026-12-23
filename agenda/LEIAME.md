@@ -16,3 +16,7 @@ Um arquivo por publicação em `agenda/fila/<id>.json`, na `main`. O nome do arq
 - `estado.json` é escrito pela própria fila: `publicado`, `ja_no_perfil`, `expirado`, `desistiu`. Não editar.
 - Antes de cada publicação a fila compara a legenda com os 30 últimos posts do perfil, para nunca sair em dobro. Story não tem essa trava.
 - Conferir a fila sem publicar: `python3 agenda/publicar_fila.py --seco`.
+
+## Aprovação do revisor
+
+`aprovacao.json` guarda quem aprovou cada item e a impressão digital do que foi aprovado (sha, vídeo, capa, imagens, legenda e enquete). Com `"exigir": true`, a fila só publica item aprovado e idêntico ao aprovado: qualquer troca pede nova revisão. Item sem aprovação espera até `expira`; se a aprovação chegar antes, ele sai em até 5 minutos.

@@ -6,7 +6,7 @@ Uso: publicar_fila.py [--verificar] [--seco] [--vigiar]
   --seco       só valida e lista a fila, sem chamar a API
   --vigiar     o GitHub dispara o cron com horas de atraso; por isso a execução fica acordada até o próximo
                item (se ele vencer em até JANELA_H horas), relê a fila da main e publica no horário"""
-import glob, json, os, re, subprocess, sys, time, datetime as dt, urllib.request, urllib.parse, urllib.error
+import glob, hashlib, json, os, re, subprocess, sys, time, datetime as dt, urllib.request, urllib.parse, urllib.error
 AQUI = os.path.dirname(os.path.abspath(__file__))
 IG = "17841453847288993"; G = "https://graph.facebook.com/v21.0/"
 TOKEN = os.environ.get("IG_TOKEN", "x")
@@ -58,6 +58,19 @@ def validar(it):
         if not 1 <= n <= (10 if tipo == "feed" else 1): raise ValueError("quantidade de imagens")
     else: raise ValueError("tipo desconhecido")
     if tipo != "story" and not legenda(it): raise ValueError("legenda vazia")
+
+def impressao(it):
+    """Impressão digital do que vai ao ar. Trocou vídeo, capa, imagem, legenda ou enquete, a aprovação antiga deixa de valer."""
+    d = [it.get("tipo", "reel"), it["sha"], it["pasta"], it.get("video"), it.get("capa"), it.get("imagens"), legenda(it), it.get("enquete")]
+    return hashlib.sha256(json.dumps(d, ensure_ascii=False).encode()).hexdigest()
+
+def sem_aprovacao(it):
+    """Motivo para não publicar, ou None. A trava liga com "exigir": true em agenda/aprovacao.json."""
+    with open(os.path.join(AQUI, "aprovacao.json")) as f: a = json.load(f)   # arquivo ausente ou quebrado para tudo, de propósito
+    if not a["exigir"]: return None
+    reg = a["aprovados"].get(it["id"])
+    if not reg: return "sem aprovação do revisor"
+    return None if reg["impressao"] == impressao(it) else "mudou depois da aprovação"
 
 def legenda(it):
     if "texto" in it: return it["texto"].strip()
@@ -150,10 +163,12 @@ def rodada(ultimo):
         if st in FINAIS:
             if it.get("oab_questao") and not seco: responder_oab(it, estado)
             continue
-        if seco: print(it["quando"], it["id"], it.get("tipo", "reel"), "SEGURADO" if it.get("segurar") else ""); continue
+        if seco: print(it["quando"], it["id"], it.get("tipo", "reel"), "SEGURADO" if it.get("segurar") else "", sem_aprovacao(it) or ""); continue
         if n < t(it["quando"]): continue
         if n > t(it["expira"]): estado.setdefault(it["id"], {})["status"] = "expirado"; print("EXPIRADO, não publico:", it["id"]); continue
         if it.get("segurar"): print("SEGURADO, não publico:", it["id"], "|", it["segurar"]); continue
+        falta = sem_aprovacao(it)
+        if falta: print("NÃO APROVADO, não publico:", it["id"], "|", falta); continue
         story = it.get("tipo") == "story"
         if not story and ultimo and time.time() - ultimo < 1200: print("espera 20 min entre posts:", it["id"]); continue
         print("vencido:", it["id"], flush=True); publicar(it, estado); salvar("estado.json", estado)
