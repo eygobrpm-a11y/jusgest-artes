@@ -62,7 +62,7 @@ AREAS = [
  ('congresso', r'\b(câmara|senado|congresso|deputad\w*|senador\w*|projeto de lei|pec|sanciona\w*|veto)\b'),
  ('penal', r'\b(prisão|pres[oa]s?|preso preventivamente|operação|denúncia|réu|condenad\w*|homicídio|tráfico|estupro|polícia|pf|furto|roubo|golpe|crime)\b'),
 ]
-PESO = {'tocantins': 5, 'stj': 5, 'civel': 4, 'stf': 2, 'congresso': 2, 'penal': 1}
+PESO = {'tocantins': 5, 'stj': 3, 'stf': 3, 'civel': 3, 'penal': 3, 'congresso': 2}  # Gabriel 23/12: penal e cível com o mesmo peso; STJ e STF também
 EXTRA = [(r'\b(oab|advogad|advocacia|exame de ordem|prerrogativ)', 3), (r'\b(prazo|prazos|recesso|feriado|expediente|eproc|pje|djen|seeu|intimaç|plantão)', 4),
  (r'\b(sanciona|sancionad|promulga|diário oficial|nova lei|lei \d)', 3), (r'\b(súmula|repercussão geral|tema \d|repetitivo|plenário|tese)', 3),
  (r'\b(inconstitucional|suspende|anula|derruba|proíbe|autoriza|obriga|garante|tem direito|pode|não pode)\b', 2)]
