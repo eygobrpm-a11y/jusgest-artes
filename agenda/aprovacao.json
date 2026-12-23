@@ -1,4 +1,29 @@
 {
  "exigir": true,
- "aprovados": {}
+ "aprovados": {
+  "2026-12-25-2030-2d-presente": {
+   "sha": "9bcdff9e9407213580bbe97912372afc50031ce1",
+   "impressao": "0f2960025e3dd80db171b803e41833e5cd6d816a7aa92ed38108a138fb66ac75",
+   "por": "thread Revisar tudo antes de publicar",
+   "em": "2026-12-23T01:30:55Z"
+  },
+  "2026-12-27-2030-2d-fuga": {
+   "sha": "f0774a09316c9a5d2186fcfc459ecce14e4a6007",
+   "impressao": "2ebd46e62c572fd4f9f794acc56940c029f97e3f4ec07fbdf4aa1911dadab1a4",
+   "por": "thread Revisar tudo antes de publicar",
+   "em": "2026-12-23T01:30:56Z"
+  },
+  "oab-09": {
+   "sha": "b35905496b61160fbfb9f7556a845616843610b3",
+   "impressao": "a40905d42570c0c23dc649119d5ac003d872a0f20d3de6c92be746ad614bbea9",
+   "por": "thread Revisar tudo antes de publicar",
+   "em": "2026-12-23T01:24:37Z"
+  },
+  "oab-12": {
+   "sha": "49e982d73510851e01dfc599929af8dfdc5f0388",
+   "impressao": "95e7c993e367a91a03dc9a8fc308f272b2a283e5ae434c558281c8ea9cc2e660",
+   "por": "thread Revisar tudo antes de publicar",
+   "em": "2026-12-23T01:27:18Z"
+  }
+ }
 }
