@@ -1,0 +1,22 @@
+/* base comum da identidade "Grifo nosso" */
+@font-face{font-family:Fr;src:url(fontes/Fraunces-Variavel.ttf);font-weight:100 900}
+@font-face{font-family:Pc;font-weight:700;src:url(fontes/IBMPlexSansCondensed-Bold.ttf)}
+@font-face{font-family:Pc;font-weight:600;src:url(fontes/IBMPlexSansCondensed-SemiBold.ttf)}
+@font-face{font-family:Px;font-weight:400;src:url(fontes/IBMPlexSans-Regular.ttf)}
+@font-face{font-family:Px;font-weight:600;src:url(fontes/IBMPlexSans-SemiBold.ttf)}
+:root{--azul:#000D27;--tinta:#0C1628;--papel:#F9F6F0;--grifo:#FFDD33}
+*{margin:0;padding:0;box-sizing:border-box}
+body{position:relative;overflow:hidden;background:var(--azul);width:1080px}
+mark{background:none;color:inherit}
+#foto{position:absolute;overflow:hidden;left:0;top:0;right:0}#foto img{position:absolute;display:block}
+#bloco{position:absolute;left:0;color:var(--tinta)}
+#aba{height:76px;display:inline-flex;align-items:center;gap:22px;padding:0 74px 0 44px;color:#fff;font:700 38px/1 Pc;letter-spacing:.005em;white-space:nowrap;position:relative;z-index:2;vertical-align:bottom;
+  clip-path:polygon(0 0,100% 0,calc(100% - 61px) 100%,0 100%)}
+#aba img{height:44px;display:block}
+#folha{background:var(--papel);position:relative;padding:40px 44px 0 44px}
+h1{font-family:Fr;font-variation-settings:'opsz' 20,'wght' 800;font-weight:800;line-height:1.0;letter-spacing:-.022em;position:relative;text-wrap:balance;hyphens:none}
+h1 span,h1 mark{position:relative;z-index:1}
+#pe{display:flex;justify-content:space-between;align-items:baseline;gap:30px;font:400 23px/1.2 Px;color:#5A6273;padding:26px 0 0}
+#pe .fls{font:600 27px/1 Pc;color:var(--tinta);white-space:nowrap}
+/* variante JusGest (posts do produto): folha azul-marinho, trecho grifado em letra escura */
+.azul #folha{background:var(--azul);color:var(--papel)}.azul h1{color:var(--papel)}.azul h1 mark{color:var(--tinta)}.azul #pe,.azul #pe .fls{color:#B9C0CE}
