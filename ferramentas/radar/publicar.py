@@ -17,6 +17,9 @@ with urllib.request.urlopen(URL, timeout=30) as r: assert r.status == 200, URL
 d = {'image_url': URL}
 if a[0] == 'story': d['media_type'] = 'STORIES'
 else: d['caption'] = open(a[3]).read().strip()
+if not teste:  # revisor independente (publicacao/revisor.md), obrigatório desde 23/12 6h
+    sys.path.insert(0, '/mnt/project-files/jusgest/publicacao'); import trava_revisao
+    trava_revisao.exigir([URL], d.get('caption', ''))
 c = call(f'{IG}/media', d)['id']
 for _ in range(60):
     st = call(f'{c}?fields=status_code').get('status_code')
