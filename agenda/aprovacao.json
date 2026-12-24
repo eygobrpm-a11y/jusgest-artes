@@ -330,6 +330,18 @@
    "impressao": "333c2cd59a2400b80aa9913500e324c2af5a6586a1ea99f0575ecafc8c55de21",
    "por": "thread Revisar tudo antes de publicar",
    "em": "2026-12-23T04:57:38Z"
+  },
+  "2026-12-24-0900-feed-cnpj": {
+   "sha": "b4cf3109f766450e755c12dfc611343f907352fa",
+   "impressao": "8c8684e98389c58f647144428e1be6b14a9cb65079c3c1c6193363694587c87b",
+   "por": "agente da ronda",
+   "em": "2026-12-24T10:14:47Z"
+  },
+  "2026-12-24-0905-story-cnpj": {
+   "sha": "b4cf3109f766450e755c12dfc611343f907352fa",
+   "impressao": "5aad0ce696d305c69f339cc6420c25400118f77313e64bfcba387fa0abe0de7e",
+   "por": "agente da ronda",
+   "em": "2026-12-24T10:14:48Z"
   }
  }
 }
