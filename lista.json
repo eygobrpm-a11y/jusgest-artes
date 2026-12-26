@@ -1,0 +1,1716 @@
+{
+ "atualizado": "26/12 16:31",
+ "atualizado_ts": 1798313512.4414222,
+ "erros": [
+  "STF: HTTP Error 403: Forbidden",
+  "TJTO: HTTP Error 403: Forbidden"
+ ],
+ "itens_por_fonte": {
+  "STJ": 113,
+  "STF": 0,
+  "TJTO": 0,
+  "OAB": 10,
+  "Senado": 15,
+  "Câmara": 20,
+  "Câmara · Direito e Justiça": 10,
+  "Agência Brasil · Justiça": 10,
+  "Agência Brasil": 10,
+  "Migalhas": 10,
+  "Conjur": 10,
+  "JOTA": 25,
+  "G1": 100,
+  "G1 · Política": 100,
+  "G1 · Economia": 100,
+  "Folha · Poder": 100,
+  "Folha · Cotidiano": 100,
+  "Estadão · Política": 20,
+  "Poder360": 10,
+  "Metrópoles": 20,
+  "CNN Brasil": 60,
+  "Jovem Pan": 10,
+  "G1 · Tocantins": 100,
+  "Conexão Tocantins": 40,
+  "Gazeta do Cerrado": 10,
+  "Atitude Tocantins": 10,
+  "Google Notícias · STJ": 56,
+  "Google Notícias · cível": 56,
+  "Google Notícias · Tocantins": 21
+ },
+ "fatos": [
+  {
+   "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+   "fonte": "Agência Brasil · Justiça",
+   "oficial": true,
+   "areas": [
+    "civel",
+    "stf"
+   ],
+   "nota": 16,
+   "primeiro": "26/12 11:06",
+   "primeiro_ts": 1798293987.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "G1": "26/12 11:06",
+    "G1 · Política": "26/12 11:06",
+    "G1 · Economia": "26/12 11:06",
+    "Jovem Pan": "26/12 11:09",
+    "Conjur": "26/12 12:27",
+    "Google Notícias · cível (Plantão Brasil)": "26/12 12:44",
+    "Migalhas": "26/12 13:09",
+    "Folha · Poder": "26/12 13:54",
+    "Agência Brasil · Justiça": "26/12 15:24",
+    "Agência Brasil": "26/12 15:24"
+   },
+   "links": [
+    "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
+    "https://conjur.com.br/2026-dez-26/fachin-da-prazo-para-mendonca-se-manifestar-sobre-relatoria-do-caso-master/",
+    "https://www.migalhas.com.br/quentes/471208/fachin-da-cinco-dias-a-mendonca-para-se-manifestar-sobre-relatoria",
+    "https://www.migalhas.com.br/quentes/471204/fachin-promete-rigor-juridico-ao-avaliar-relatoria-do-caso-master",
+    "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-da-prazo-para-mendonca-se-manifestar-sobre-troca-de-relator-do-caso-master.shtml"
+   ]
+  },
+  {
+   "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
+   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+   "fonte": "Agência Brasil",
+   "oficial": true,
+   "areas": [
+    "civel"
+   ],
+   "nota": 14,
+   "primeiro": "26/12 10:02",
+   "primeiro_ts": 1798290120.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Agência Brasil": "26/12 10:02",
+    "G1": "26/12 11:55",
+    "Google Notícias · cível (Pernambuco Notícias)": "26/12 14:57",
+    "Poder360": "26/12 15:02",
+    "Metrópoles": "26/12 15:41"
+   },
+   "links": [
+    "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/justica-da-prazo-para-light-restabelecer-energia-no-rio.ghtml",
+    "https://www.poder360.com.br/poder-justica/justica-manda-restabelecer-energia-a-consumidores-no-rio/",
+    "https://www.metropoles.com/colunas/grande-angular/juiz-cita-calor-extremo-e-manda-light-restabelecer-energia-eletrica-no-rio",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTFndDRVcE0wRWVWYlZKS1Q5d096OV96ZTVyZ2lHOGhQdVdWaXR6bkxNeDRuUUNjNzlWdU5EVFMxRkNQcjE1VTVzSjF0V1JiUktoV1RuVWxIUU1JelRfOFdzWkNyR1U4T3B0RUJwbEdFZThNN2xudlVFTVZHaUFYamdCWmQ1ZnRxOTRXSk13R1owcndobUNGTmpnM0ZTaVZmV0UwaXRJOWQtUW12bzNnRHg4TW9rWnh5eUE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Josmar Jozino: STJ autoriza Milton Leite a fazer exame em hospital com estrutura adequada",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdtYlVBSWhoUy1aQ2ZtUUx1LTIwUm1wX3lOd0pBaVI0MjNYZTB1MDd1cVE3SmpQeEJXaDMydXNjU0FpT0dmcjBLQjhjcWxSd1BSS1VJeldnaFllaXctRVRKWjgxRVh1elhaMV9NMU1oVGROVW1kMmFRNDdqVzlzaW1SMmVjZ1RQQVJKckdlNzRfNzJQb29XQnVCSVBmMnpXcUlMN1hQeVNlV0xfbl9qalgyQ1RxQjhILUNTSC1DQmpXZjZ2NUtDQjhtZjluWGJVcXYyNg?oc=5",
+   "fonte": "Google Notícias · STJ (UOL Notícias)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 12,
+   "primeiro": "26/12 05:30",
+   "primeiro_ts": 1798273800.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (UOL Notícias)": "26/12 05:30",
+    "Google Notícias · STJ (NCNews)": "26/12 07:58",
+    "Google Notícias · STJ (Revista Oeste)": "26/12 08:06",
+    "Google Notícias · STJ (Portal VV8)": "26/12 08:27",
+    "Google Notícias · STJ (Claudio Dantas)": "26/12 12:11"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdtYlVBSWhoUy1aQ2ZtUUx1LTIwUm1wX3lOd0pBaVI0MjNYZTB1MDd1cVE3SmpQeEJXaDMydXNjU0FpT0dmcjBLQjhjcWxSd1BSS1VJeldnaFllaXctRVRKWjgxRVh1elhaMV9NMU1oVGROVW1kMmFRNDdqVzlzaW1SMmVjZ1RQQVJKckdlNzRfNzJQb29XQnVCSVBmMnpXcUlMN1hQeVNlV0xfbl9qalgyQ1RxQjhILUNTSC1DQmpXZjZ2NUtDQjhtZjluWGJVcXYyNg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkNCc3hEeEh0dkZDU0xSaEEwSng3TzB2TkdLQUwwbGNkaHdJM3FoaEFyeEhpREg3ZXN3ZGx6Rkd2LXNPdVNlS2xnZGdVbHlMNFpnb2xSeEJ2U25kS1RQTzEyal9hTDc0R2lWM2sxZk9Ud3lHbzN2OWhEd3FFdmRKVlNJQ1RTLWZ4bjU5WENsSmxXamlSSGhaUEx5UTVlbGNxX0dqX1Nna05Sdw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlU2ZV9VYlhfbXl2TU9lbGg4S2RXZlVpSTcwVmtQQ091QW1yNlVPN3V1OXlEdlo2NjNJTEl6dFFNUHRXQmxneC1WRV94eVFYQzE2MFdiVmR6S2VRem1MblpBVkpSY1hxVXdtZ2dkbkxBSkRjV3hfbmhUV29SbHZKX3hoTklrU2h6TmJkb0t0bnE?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wUDYwOVNrMHpBTGxoYUhVajhHZ1d2QkJGZ3N4ZTZYQjA2ZDFrU3E0VU9BSTJtYkNOQ1I4bnJ2ZU9SWF9ucDVYR3pVcUJ3eHZyQU9iYWQ5OXJmOGI0RlVpOW5TRTA4R21sSXdfYmdwZDRaZmFH?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQl9OUENaN2x0VG41NE45VmZDUHM0aFBwa1NPTVlwTkFaZmxfZjVKYmFtOUxmV0wtc3B0R25ockRUM0p5dEp2eW9sczlUZVBRaUZkX0xEZmNiNWt1eFhRT1RDM1l3Rmlu?oc=5"
+   ]
+  },
+  {
+   "titulo": "Caso Master: Fachin diz que analisará pedido da PGR com \"rigor jurídico\"",
+   "link": "https://www.metropoles.com/brasil/caso-master-fachin-diz-que-analisara-pedido-da-pgr-com-rigor-juridico",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "stf"
+   ],
+   "nota": 11,
+   "primeiro": "25/12 12:27",
+   "primeiro_ts": 1798212463.0,
+   "visto_coleta": "25/12 13:12",
+   "fontes": {
+    "Metrópoles": "25/12 12:27",
+    "G1 · Política": "25/12 12:29",
+    "G1": "25/12 12:29",
+    "Google Notícias · cível (boca.com.br)": "25/12 12:43",
+    "Poder360": "25/12 13:20",
+    "CNN Brasil": "25/12 13:26",
+    "Jovem Pan": "25/12 14:09",
+    "Google Notícias · cível (Portal Terra da Luz)": "25/12 16:48",
+    "Google Notícias · cível (Plantão Brasil)": "25/12 16:59",
+    "Migalhas": "25/12 17:04",
+    "G1 · Economia": "26/12 11:06"
+   },
+   "links": [
+    "https://www.metropoles.com/brasil/caso-master-fachin-diz-que-analisara-pedido-da-pgr-com-rigor-juridico",
+    "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/",
+    "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+    "https://www.cnnbrasil.com.br/politica/fachin-diz-que-pedido-da-pgr-para-reassumir-relatoria-do-master-sera-analisado-com-rigor-juridico/",
+    "https://jovempan.com.br/politica/fachin-analisa-pedido-da-pgr-para-tirar-mendonca-da-relatoria-do-caso-master/",
+    "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/"
+   ]
+  },
+  {
+   "titulo": "STJ dá 72 horas para Milton Leite receber atendimento médico",
+   "link": "https://www.poder360.com.br/poder-justica/stj-da-72-horas-para-milton-leite-receber-atendimento-medico/",
+   "fonte": "Poder360",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 10,
+   "primeiro": "26/12 10:23",
+   "primeiro_ts": 1798291380.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Google Notícias · STJ (Metrópoles)": "26/12 10:23",
+    "Google Notícias · STJ (180graus)": "26/12 10:27",
+    "Poder360": "26/12 11:43",
+    "Google Notícias · STJ (Poder360)": "26/12 11:46",
+    "Google Notícias · STJ (Jornal Metropolitan)": "26/12 11:49",
+    "Google Notícias · STJ (Diário de São Paulo)": "26/12 12:05",
+    "Google Notícias · STJ (Claudio Dantas)": "26/12 12:11"
+   },
+   "links": [
+    "https://www.poder360.com.br/poder-justica/stj-da-72-horas-para-milton-leite-receber-atendimento-medico/",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUdYc0xEanJxVG9CeXUtWERJcVBvTV9ZM0NYbXZBRUM0QU1iZHpjdGdJN1pjdDNsNFBjd0l2MHplcmVDWmQxeXFjaXQ4eVBGemxEcnIwWHpHejBqNld2dEV3UUx1YTVZdnpDU25ya0lWd05qRXc0Sy10ZGZQTnFJcmt6dE9iVFVBc2NxN2ZJOS1UQi10Q05SWmxVc2szZWxMMmdOMElR?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVRQdktVbEVNYVpwVnllcDg1ajd2RlFkOXRDSmFNUU5kMVYyanU1LWluT2paYjdlb3pHWVJQRlM0RW5NVjVZRFFadGNiR2lKUEV2U1VIYWl3cnVXczBMM2h4RkNVZGxuWjZuTDk2aHNyUjBxb1BHZGwxZy1IdjY0am1vVW80R2ZMTUhSYURTYU1PbmhBVUhBeDdUR3Vic3RLSjBvWXh6d0pWN2dPQllF?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTVSUUVsLVdpZE11Y0ZaV3ZORUNIS3NSd3ltZWVFU1hpOXRCMTJUdmc4N2ctckVLZ0xjS2hNcERsVmRxZlIyRmRMbWlGaUlVOXE0b3paM3VJZTdGcVVYSFRaakh5RUlVaGxYVGhTR0x2SUZHbWlMRkc3NXZaZHM3N3pScw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHNzbHg1N25heDk3WV84MTZISmk4R0xHUmJHWkRIN3dBQ093RVl0eTNPRkZsQTAxTFBxM0djbWhITHZCRVV2SnVZQTZaZTdUWmkwbjdNREIyZEM4cEpaSlRyRGZpSnJIWUNkVm8wSzNXTjBFV1ctQmotb09YWjBVY1JtelpVMENReTNyNHdFTG1RYmhjcGVaV21oQUFKTWFZeTZmNnh6SFplX0Fs?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQl9OUENaN2x0VG41NE45VmZDUHM0aFBwa1NPTVlwTkFaZmxfZjVKYmFtOUxmV0wtc3B0R25ockRUM0p5dEp2eW9sczlUZVBRaUZkX0xEZmNiNWt1eFhRT1RDM1l3Rmlu?oc=5"
+   ]
+  },
+  {
+   "titulo": "Jornalista da equipe do governador eleito pelo TO é preso após furar bloqueio com caminhonete, diz polícia",
+   "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/26/jornalista-da-equipe-do-governador-eleito-pelo-to-e-preso-apos-furar-bloqueio-com-caminhonete-diz-policia.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "penal"
+   ],
+   "nota": 10,
+   "primeiro": "26/12 10:58",
+   "primeiro_ts": 1798293498.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "G1": "26/12 10:58",
+    "G1 · Tocantins": "26/12 10:58",
+    "Google Notícias · Tocantins (G1)": "26/12 10:58"
+   },
+   "links": [
+    "https://g1.globo.com/to/tocantins/noticia/2026/12/26/jornalista-da-equipe-do-governador-eleito-pelo-to-e-preso-apos-furar-bloqueio-com-caminhonete-diz-policia.ghtml",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPak1HUjRBemg4UlI0YnhXbWVTTmlEZWNOMzRJNlRPT19Gb0xkRzZVejNoVTFtd3lzOUpPQVZ5Q1cxMzhtRjE2N0RDLWF5b2ZzckFJNXRhZmlSdlNCbDJNM1NpRFhuSUlDdmRZTy1WX0U2LTRXVG1PRDIwSlEzbmYxa2kwV2ZWekZ1YUJNSGxwT3M4aGVJZWQwNi1JaU1nRzdxclAtRnZpUk90UHBxX29rZ0VxcmpNMUliaUJ6NURMZ3dqd3JvRlVkSUFIejBRMGg1UExaNjB1MlhDTFFmMHNEVGc4ZjhQMGpyM2wxdzlBX1M4ZDQ5WExZ0gGGAkFVX3lxTE5QVWZGX3B0eE1KMTliU2F5QU5ENTVBN0pZQ2hyckxGSWJqdVcxVVVsUmloeG9ncks2SHdGY1p1U09rNlhvV0VGamJEQjVNb1AyYWxvalV1VW9UZzI3LWp1SkdYT1FWVGJMQk5RWmtEY0ZLSmNFcVcwT3BsMkRQRE1Ka3VNaTN6QlZNc3hPWVp5RlRKQm5kUkE3VTl4SGdIdi0xMUZRRUx4OWhkWDlYN0NoQWN1TXlMYmJaeHBDM1IyMDdoUlJDYWlDOG55TWhJNHU0eDlHZFExZTRjWk45Um1CMHBOVk51ME9BeDdvcEFiNXA2bmRWNU5GZmxtQXg2bmRSZ1BGWEE?oc=5"
+   ]
+  },
+  {
+   "titulo": "IA e o indeferimento de benefícios na Administração Pública Federal",
+   "link": "https://conjur.com.br/2026-dez-26/ia-e-o-indeferimento-de-beneficios-na-administracao-publica-federal/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 9,
+   "primeiro": "26/12 15:19",
+   "primeiro_ts": 1798309155.0,
+   "visto_coleta": "26/12 15:41",
+   "fontes": {
+    "Conjur": "26/12 15:19"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/ia-e-o-indeferimento-de-beneficios-na-administracao-publica-federal/"
+   ]
+  },
+  {
+   "titulo": "OAB amplia ação no STF contra a emenda do ajuste fiscal e contesta o fim do foro do Distrito Federal",
+   "link": "http://www.oab.org.br/noticia/64993/oab-amplia-acao-no-stf-contra-a-emenda-do-ajuste-fiscal-e-contesta-o-fim-do-foro-do-distrito-federal",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [
+    "stf"
+   ],
+   "nota": 9,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "OAB": "26/12 12:29"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/64993/oab-amplia-acao-no-stf-contra-a-emenda-do-ajuste-fiscal-e-contesta-o-fim-do-foro-do-distrito-federal"
+   ]
+  },
+  {
+   "titulo": "26.dez.2026 OAB contesta no STF novas regras para precatórios e benefícios do INSS Entidade aponta risco de atraso no pagamento de dívidas judiciais e de restrições à autonomia de peritos e magistrados. Mendonça adotou rito abreviado.",
+   "link": "https://www.migalhas.com.br/quentes/471205/oab-contesta-no-stf-novas-regras-para-precatorios-e-beneficios-do-inss",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "stf"
+   ],
+   "nota": 9,
+   "primeiro": "26/12 11:47",
+   "primeiro_ts": 1798296420.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Google Notícias · cível (BNT - Boca no Trombone)": "26/12 11:47",
+    "Migalhas": "26/12 12:29"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471205/oab-contesta-no-stf-novas-regras-para-precatorios-e-beneficios-do-inss",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yWVIwcTZmT1NOOTNnZEVGVUpBSzREVFEtYk1qQnBDRGl1UDRLajRvc1ZMM01OQmswQ3lDWnNFV2hrQ0VCNzR0REQ5ZzVWVTZDSFJicVJ3RUpHRHNjbFFmUVR6RzkyTWd6dXhXa2tKV1ZTTFM1SFR4WlJFU1I?oc=5"
+   ]
+  },
+  {
+   "titulo": "STF reafirma inscrição na OAB para advogado público e dispensa a de defensor",
+   "link": "https://conjur.com.br/2026-dez-26/supremo-mantem-inscricao-na-oab-para-advogados-publicos-e-dispensa-defensores/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 9,
+   "primeiro": "26/12 09:52",
+   "primeiro_ts": 1798289570.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conjur": "26/12 09:52"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/supremo-mantem-inscricao-na-oab-para-advogados-publicos-e-dispensa-defensores/"
+   ]
+  },
+  {
+   "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+   "link": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "stf"
+   ],
+   "nota": 9,
+   "primeiro": "26/12 07:42",
+   "primeiro_ts": 1798281730.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conjur": "26/12 07:42"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/"
+   ]
+  },
+  {
+   "titulo": "26.dez.2026 TST: Frigorífico não indenizará por morte de empregado em carona de moto Trabalhador voltava do expediente na garupa da moto de colega de trabalho. 8ª turma manteve decisão que afastou o dever de indenizar por ausência de conduta ilícita da empregadora.",
+   "link": "https://www.migalhas.com.br/quentes/470464/frigorifico-nao-indenizara-por-morte-de-empregado-em-carona-de-moto",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Migalhas": "26/12 12:29"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/470464/frigorifico-nao-indenizara-por-morte-de-empregado-em-carona-de-moto"
+   ]
+  },
+  {
+   "titulo": "Liquidação de seguro garantia em execução exige trânsito em julgado",
+   "link": "https://conjur.com.br/2026-dez-26/liquidacao-de-seguro-garantia-exige-transito-em-julgado-decide-trf-1/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 14:26",
+   "primeiro_ts": 1798306009.0,
+   "visto_coleta": "26/12 14:40",
+   "fontes": {
+    "Conjur": "26/12 14:26"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/liquidacao-de-seguro-garantia-exige-transito-em-julgado-decide-trf-1/"
+   ]
+  },
+  {
+   "titulo": "Quando a recuperação judicial passa a valer menos nove pontos",
+   "link": "https://conjur.com.br/2026-dez-26/quando-a-recuperacao-judicial-passa-a-valer-menos-nove-pontos/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 11:22",
+   "primeiro_ts": 1798294947.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conjur": "26/12 11:22"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/quando-a-recuperacao-judicial-passa-a-valer-menos-nove-pontos/"
+   ]
+  },
+  {
+   "titulo": "Homem assume direção de viatura durante ocorrência e capota em Teresina",
+   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/26/homem-viatura-teresina.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 11:00",
+   "primeiro_ts": 1798293623.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "G1": "26/12 11:00"
+   },
+   "links": [
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/26/homem-viatura-teresina.ghtml"
+   ]
+  },
+  {
+   "titulo": "Uma paciente de Anápolis com Parkinson em estágio avançado conseguiu no STJ uma liminar para voltar a ter enfermagem 24 horas em casa. A cobertura tinha sido reduzida para 12 horas por dia. Segundo os relatórios médicos, ela está acamada, recebe",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbXRwZzNrREhtTUlHalRvT1FNWUhkd0pyWWtMTWl6YVVEX2NLdHV4SzAtcUx4b1Q2UG1UNXFrX2YzQlhycFFZYXd6RHVSNDRtMlE?oc=5",
+   "fonte": "Google Notícias · STJ (Instagram)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 10:40",
+   "primeiro_ts": 1798292452.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (Portal 6)": "26/12 10:40",
+    "Google Notícias · cível (Portal 6)": "26/12 10:40",
+    "Google Notícias · STJ (Instagram)": "26/12 10:49"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbXRwZzNrREhtTUlHalRvT1FNWUhkd0pyWWtMTWl6YVVEX2NLdHV4SzAtcUx4b1Q2UG1UNXFrX2YzQlhycFFZYXd6RHVSNDRtMlE?oc=5",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTlptY09DX2VadnpoTHZJZ2U5YmR3OUdBeTVLTDRiQXN4bGgzcmlzQjJrVGpVX1hpUEo2TkM2VUJaUWY1TFMwRVRyaWgzMHB0VW55cFEwaDd6VzdnazRoZ0YzLUhTbDdrSVBrdTJMQ2JkTjcxRDUxT3c0czFzT0MtcEdkSTZjQm5ycDVVOFFpclBvUFJUYUtFUGNtejVtTy1sdXYwMVFwazYzMEd6aElPTHV5TE93MVBhRmQ3OGhuUV94ekgweGU3QWItdm5KdzVYem1rY0E2OUlTSnJRS0lhZnlVQQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Cuidados maternos com filhos menores justificam prisão domiciliar",
+   "link": "https://conjur.com.br/2026-dez-26/stj-admite-concessao-de-domiciliar-a-mae-de-menor-em-regime-fechado/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 10:26",
+   "primeiro_ts": 1798291602.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conjur": "26/12 10:26",
+    "Google Notícias · STJ (Consultor Jurídico)": "26/12 10:26"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/stj-admite-concessao-de-domiciliar-a-mae-de-menor-em-regime-fechado/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHFOb1AzaC1nUjRyOUJxZ0puNTZBLWxSUEgtSlc0MGpDbkp5SmtPVjNNUEZSdGE4QmtEVllxXzY2WlFTODlRVnVvX21SZDBreHpCaDgwanRaQmM2QU1GZmkzdWR2eFd3d1ZHYjVqZU5fVlJfUlpfTy1zaGotNFVNeWI1WmtNZjNHN2VOaF9YYUtBaTducjFIejhOY000bUtwNFFlaQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Irmão continua morando sozinho na casa deixada pelos pais e descobre que, para o STJ, pode ter de pagar aluguel aos outros herdeiros a partir da notificação",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNVnBwdFJtbVd1bkE5M3JBNlZjRU5ZWWgyQmEzYWgxZkRfb2pldWNZYWZDZ3FWNjJJRUdmMThTWWVmeTRwZW8ybVpvZHV4VDBlNHJGdFo1MU52cG5YSVFGYUFMaVV6OG5HQWRBaGJ5QzZ2MVRYRmp4Sl9fQzVnWDZRb3JwZDIwUXZ0ZEdjQmtTZXkzUHIzc2pYeW12OFdhOE5pYVRzNUhIcEIybUo2VFkyTF9DWUN1SmZXcUVOMjltbTJDWHZjUi1iMTZUWF95bmkwWG5aTWhhWU1MNUs5a3U3TmlCdFllMjhKMUp4bVQzQ29HR1cyZjRLamVoSjVPTXZuQ094TndmdUZVb19UUXYyNm50UTJCdzJz?oc=5",
+   "fonte": "Google Notícias · STJ (Portal 6)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 8,
+   "primeiro": "26/12 09:15",
+   "primeiro_ts": 1798287335.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (Portal 6)": "26/12 09:15",
+    "Google Notícias · cível (Portal 6)": "26/12 09:15"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMimAJBVV95cUxNVnBwdFJtbVd1bkE5M3JBNlZjRU5ZWWgyQmEzYWgxZkRfb2pldWNZYWZDZ3FWNjJJRUdmMThTWWVmeTRwZW8ybVpvZHV4VDBlNHJGdFo1MU52cG5YSVFGYUFMaVV6OG5HQWRBaGJ5QzZ2MVRYRmp4Sl9fQzVnWDZRb3JwZDIwUXZ0ZEdjQmtTZXkzUHIzc2pYeW12OFdhOE5pYVRzNUhIcEIybUo2VFkyTF9DWUN1SmZXcUVOMjltbTJDWHZjUi1iMTZUWF95bmkwWG5aTWhhWU1MNUs5a3U3TmlCdFllMjhKMUp4bVQzQ29HR1cyZjRLamVoSjVPTXZuQ094TndmdUZVb19UUXYyNm50UTJCdzJz?oc=5"
+   ]
+  },
+  {
+   "titulo": "Pais pedem alvará para filhos aparecerem em conteúdos monetizados nas redes sociais, mas juiz afasta urgência para análise em plantão",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNzU4Qk1Pai1sZzNZZXpfakY4MWZSYmRyYWZhRTJ3YVdfVHNtak1ZYnpWdldUVUJJQzRsMkwyNVpLU2JLWndNdVhxek1YeHBqeU41S2lrZ1hXWm5fM25KRFZlc0VYNE0zSm91RElEdG4tcThZNUJmMG1vM1laU0piak1zc2FGLXd6OHN4VVVCcEN4SmdDdEJfcGFRWi1CYjVmWi1DZmlZNXBxeWxjNDBldThscTE2cDR0SXNRQ09KR1FNWFBnMEpCOUZxcEt3UVM4NG5jYUhHR2ZoQ0RRZTlUSlYyelFJT2R3bzVjX3N0QjJxblAzZDdBdHJvVEllckZlX1E?oc=5",
+   "fonte": "Google Notícias · cível (Diário de Justiça)",
+   "oficial": false,
+   "areas": [],
+   "nota": 7,
+   "primeiro": "26/12 14:00",
+   "primeiro_ts": 1798304400.0,
+   "visto_coleta": "26/12 14:30",
+   "fontes": {
+    "Google Notícias · cível (Diário de Justiça)": "26/12 14:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNzU4Qk1Pai1sZzNZZXpfakY4MWZSYmRyYWZhRTJ3YVdfVHNtak1ZYnpWdldUVUJJQzRsMkwyNVpLU2JLWndNdVhxek1YeHBqeU41S2lrZ1hXWm5fM25KRFZlc0VYNE0zSm91RElEdG4tcThZNUJmMG1vM1laU0piak1zc2FGLXd6OHN4VVVCcEN4SmdDdEJfcGFRWi1CYjVmWi1DZmlZNXBxeWxjNDBldThscTE2cDR0SXNRQ09KR1FNWFBnMEpCOUZxcEt3UVM4NG5jYUhHR2ZoQ0RRZTlUSlYyelFJT2R3bzVjX3N0QjJxblAzZDdBdHJvVEllckZlX1E?oc=5"
+   ]
+  },
+  {
+   "titulo": "Justiça manda prender ex-vereador após desabamento com três mortos em Franco da Rocha (SP)",
+   "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-manda-prender-ex-vereador-apos-desabamento-com-tres-mortos-em-franco-da-rocha-sp.shtml",
+   "fonte": "Folha · Cotidiano",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 10:59",
+   "primeiro_ts": 1798207140.0,
+   "visto_coleta": "25/12 13:12",
+   "fontes": {
+    "Folha · Cotidiano": "25/12 10:59",
+    "Poder360": "25/12 14:30"
+   },
+   "links": [
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-manda-prender-ex-vereador-apos-desabamento-com-tres-mortos-em-franco-da-rocha-sp.shtml",
+    "https://www.poder360.com.br/poder-brasil/justica-manda-prender-ex-vereador-apos-desabamento-que-matou-3-em-sp/"
+   ]
+  },
+  {
+   "titulo": "Comprador recebe cobertura sem a piscina prevista e sem elevador até o piso superior, e o STJ revê o prazo para pedir indenização",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFctWFMwMzlUM09kbTFreDZOcFdJV0tILWNqdFYwV1BUeWY4YjlYdHE5SlgyM1A4RW9oLW01VVV4d25CVXF3MFRaNEdOTjU3REJodlAycWZOX0VmNFRkWHo1a2xycDdzUEhFRU1SV0NtZUlvNFV5ZVJzRElkVW5ocW9HUXVFWlBNTVE?oc=5",
+   "fonte": "Google Notícias · STJ (Crusoé)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 10:01",
+   "primeiro_ts": 1798203660.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · STJ (Crusoé)": "25/12 10:01",
+    "Google Notícias · cível (Crusoé)": "25/12 10:01"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFctWFMwMzlUM09kbTFreDZOcFdJV0tILWNqdFYwV1BUeWY4YjlYdHE5SlgyM1A4RW9oLW01VVV4d25CVXF3MFRaNEdOTjU3REJodlAycWZOX0VmNFRkWHo1a2xycDdzUEhFRU1SV0NtZUlvNFV5ZVJzRElkVW5ocW9HUXVFWlBNTVE?oc=5"
+   ]
+  },
+  {
+   "titulo": "TRF1 suspende licença e trava derrocamento do Pedral do Lourenção, no Tocantins",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2w4RzYyVDFmYWdxM3JoQkZLTXhuS2hub3JEOUozZlNmZEI0b3A3aGRzQm1Lc2ZubmJVc3dDOFUyb2tBVXJRVDByeHdJdGtHeUZabzgtNms5TkJpTXNGcDViSUtqWlllQnJfTHU1cGc0T251LV9DY2RYTHdZakpHeTdia1VxRnkzMmNWTXZaWV85ZkRrd2FPaHFJTTZSQTczMFlRWG1xZklIWFg3bFhZOXBkaGo1XzM1TUdEaA?oc=5",
+   "fonte": "Google Notícias · Tocantins (Diário do Pará)",
+   "oficial": false,
+   "areas": [
+    "tocantins"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 08:27",
+   "primeiro_ts": 1798198029.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · Tocantins (Diário do Pará)": "25/12 08:27",
+    "Google Notícias · Tocantins (Belém.com.br)": "25/12 18:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2w4RzYyVDFmYWdxM3JoQkZLTXhuS2hub3JEOUozZlNmZEI0b3A3aGRzQm1Lc2ZubmJVc3dDOFUyb2tBVXJRVDByeHdJdGtHeUZabzgtNms5TkJpTXNGcDViSUtqWlllQnJfTHU1cGc0T251LV9DY2RYTHdZakpHeTdia1VxRnkzMmNWTXZaWV85ZkRrd2FPaHFJTTZSQTczMFlRWG1xZklIWFg3bFhZOXBkaGo1XzM1TUdEaA?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnppcVZXNWNTdUwwcTlOMVFMekFkRktRV1EwdGs0bUFWNTR0WWxlRi1fUjNIOTNBaDQ0dGdZTzRzbGhLUUpsSlQ4RTRjQTFoOWxvTlA0bExWVHhhTUl1cUJ1dWdkVDZRbU94QmdzdjFyZEJzVmJpdHZpWEdSLTF3Q3ZfTTAtU0dLNzh5Vw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Justiça ordena que Light restabeleça energia no Rio em até 24 horas",
+   "link": "https://jovempan.com.br/brasil/justica-ordena-que-light-restabeleca-energia-no-rio-em-ate-24-horas/",
+   "fonte": "Jovem Pan",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 21:55",
+   "primeiro_ts": 1798246543.0,
+   "visto_coleta": "25/12 21:58",
+   "fontes": {
+    "Jovem Pan": "25/12 21:55",
+    "G1": "26/12 11:55"
+   },
+   "links": [
+    "https://jovempan.com.br/brasil/justica-ordena-que-light-restabeleca-energia-no-rio-em-ate-24-horas/",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/justica-da-prazo-para-light-restabelecer-energia-no-rio.ghtml"
+   ]
+  },
+  {
+   "titulo": "PGR pede saída de André Mendonça da relatoria do caso Banco Master no STF",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYks3SnlSSS1iZlhIYV9UbFRxZ0J1cHhjYzUzcGJhYWlFOEJHUmZpamZZUW8zNE1FYU1ZOXpVNVVKVmtsYjg5RVV5T2Utay15VzlxZnVxamRlbUlEUkFuTUtLT0Z0dHpsbEhFd1V0YWhtN21BOE5ZY2Z4UHBoQURodEVKaGxzRExmSjJzOUR0QmJVZjAzS2JoVEtIWFktOXlaVkRWUVU3U0M?oc=5",
+   "fonte": "Google Notícias · cível (Panorama da Bahia)",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "stf"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 09:37",
+   "primeiro_ts": 1798202220.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · cível (Panorama da Bahia)": "25/12 09:37",
+    "Google Notícias · cível (ClicRDC)": "25/12 11:15",
+    "Google Notícias · cível (www.plantaobrasil.net)": "25/12 14:04",
+    "Metrópoles": "26/12 11:15"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYks3SnlSSS1iZlhIYV9UbFRxZ0J1cHhjYzUzcGJhYWlFOEJHUmZpamZZUW8zNE1FYU1ZOXpVNVVKVmtsYjg5RVV5T2Utay15VzlxZnVxamRlbUlEUkFuTUtLT0Z0dHpsbEhFd1V0YWhtN21BOE5ZY2Z4UHBoQURodEVKaGxzRExmSjJzOUR0QmJVZjAzS2JoVEtIWFktOXlaVkRWUVU3U0M?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUQ4eWk3SGp0RDljZUtBclVxYWJWei1vaXNER0JfYm5MLXNQQ3NmSVFUeFhQZkl1UUZWcjlJRmVIbGFKQjRmQWJrYUlSc3JnZHNQWjVJU1lCOUNwQ0xhcERsalVfcHAxaTZTcFQxcDBNSExRRjd3aUNHN1VwLUQ0VkFIaWVkR05xcXUtTExiTUZnSUk?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaERSOU54c0RDQUhXczZlLVFsRnNaczBMeTZlRHVhWFZvbGFjSGZsaWw2THdSM2UyUVpFb1UyU3MyTHBHUGI4RjNsdkloNDlGUm1ZSlNlSW0wYVRCTjI1RmktVUZnS1d6b2l3RGU2WmFfcUxRV0J5Nkx3WmJibTRURk1JR2x6Y0lEcWRFbVh1clIzU0pwbGlkMC1DWnBWR0tYQ0g5YjZKMS1VQ2xTNXA2YW81N29pM3B0a0ZDb0xPb0R5NU9Zek8w?oc=5",
+    "https://www.metropoles.com/brasil/master-fachin-da-5-dias-para-mendonca-se-manifestar-sobre-relatoria-no-stf"
+   ]
+  },
+  {
+   "titulo": "DF – Justiça determina abastecimento diário de água no Condomínio Vitória, em Brazlândia, inclusive durante feriados e finais de semana",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdXdMaGk4WWlIMWNJNS1zTng1QTd4M1pRbHpNWVEtc3QwSXlyRVA5SjhURWJDRmJmZlFhUFlFTkpKNG4xc21rVTQ0blNPeEc3YnA3cDIyNVlXTmhCY0g0WkdlMVgya2RpcklDeWxWZ3pkaFdOVFJqV1pNalVkS2p6S3gxMGhUQlpIdkdMc0l2UEFOVGZFX2xYcFd2Sk1QQVJvV2liRk1HVDc4cTdGbnNiS0FZekFYQUZ1Q1JxbnhkeTVEOGRIQVo2emNJT3JrREcyTlQ5NV9UbmpTMHRRM0l4VE9YcTNSQjNBQVZON3oxNXhFbDZ2?oc=5",
+   "fonte": "Google Notícias · cível (Blog do Amarildo)",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 13:27",
+   "primeiro_ts": 1798216047.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · cível (Blog do Amarildo)": "25/12 13:27",
+    "Google Notícias · cível (Prensa Mercosur)": "26/12 08:34"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdXdMaGk4WWlIMWNJNS1zTng1QTd4M1pRbHpNWVEtc3QwSXlyRVA5SjhURWJDRmJmZlFhUFlFTkpKNG4xc21rVTQ0blNPeEc3YnA3cDIyNVlXTmhCY0g0WkdlMVgya2RpcklDeWxWZ3pkaFdOVFJqV1pNalVkS2p6S3gxMGhUQlpIdkdMc0l2UEFOVGZFX2xYcFd2Sk1QQVJvV2liRk1HVDc4cTdGbnNiS0FZekFYQUZ1Q1JxbnhkeTVEOGRIQVo2emNJT3JrREcyTlQ5NV9UbmpTMHRRM0l4VE9YcTNSQjNBQVZON3oxNXhFbDZ2?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOekhmalVFU1pYXzluZ09aUFh4ekFCV3NfS3Q1UngtTU02bm1Ga2FLeDFHQVM4MHc5Y1hOQTh2OGItSFlsRk9MamY5cTMwdkVBUzFWazQzcnNMd3pRWWlmTXJocGFJLXVfSkRSYjdNR0dITW5ETnMwTTBFb09UY3ZvOFQ3NFpCLWNGVkk1c0p5Y0sybm54VmYzM3lyQ2Q5Z3p6TmtSclpfWm9MV2F5S0k3V1A4N2hNNFdiTWg2UHB4dy1RenlJT3NwYlloYUVNaWIwSktPV2E3ck9iQ3JBZS1CS1poOTJWUDNQZk1lcURHeTB5QlJnajhCVlhMNGd4bXM?oc=5"
+   ]
+  },
+  {
+   "titulo": "Ex-assessor investigado por venda de sentenças com lobista de MT deixa prisão",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0Z1YWlkRmt4MHo4ODBZa3lXVEpIMXpzNy1Qc1h4ZmItVmN3aUp1cUVPLXJ0OURKa0djMmk3Tm4xZHJnbWYwTWoxMkxVcDdUTE1aM3l4QzZ6dFRObWtVOEgyRmdCYXZVQmJuVjkwNU5ZYmtkVmc5TFk1dnRHaEI5T194RVZnbmZXVmFFMHF4ZjV5Rzdyb1VVRmwzOHVFVWo0a2VZdW5ISnQ1NHVjOEswZW5QZXJLVFBnSDJjMXhR?oc=5",
+   "fonte": "Google Notícias · STJ (VG Notícias)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 12:02",
+   "primeiro_ts": 1798210920.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · STJ (VG Notícias)": "25/12 12:02",
+    "Google Notícias · STJ (Olhar Direto)": "25/12 17:27",
+    "Google Notícias · STJ (Midia Jur)": "26/12 09:49",
+    "Google Notícias · STJ (folha de mato grosso)": "26/12 12:15"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0Z1YWlkRmt4MHo4ODBZa3lXVEpIMXpzNy1Qc1h4ZmItVmN3aUp1cUVPLXJ0OURKa0djMmk3Tm4xZHJnbWYwTWoxMkxVcDdUTE1aM3l4QzZ6dFRObWtVOEgyRmdCYXZVQmJuVjkwNU5ZYmtkVmc5TFk1dnRHaEI5T194RVZnbmZXVmFFMHF4ZjV5Rzdyb1VVRmwzOHVFVWo0a2VZdW5ISnQ1NHVjOEswZW5QZXJLVFBnSDJjMXhR?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVzdVODFZb2YyZGhBR1BfTzl0NFB2S0FFWmdiblV6TUo3MmFkOWxKb3RSNXliaUx0MkpaNE00eXplcWQ4RG53MGFGc0VJaDMwOTR3VGoyRlYtTC0yQzJOamdGUjlSbFVWUU5nTTlWMERfME5NMk1Qa2puQVhjbWtaWjd5V1Vtem5IVVI0QkVjZ0JhaE9Zd0N6VGV4bGFLUGRHTEVPamFoODI2aEdIMkxhWlpTSDBxMUlEbXQ0aDI3ekxqbl9jcFhONVUtZVJXMlpaVm1aOW9FS2o3eTJPNUVoWXZBS3pZbkpNeXl6d1hHMlo?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1VaMW80T25qdk9ZZHhfMk9oMmlaeHl6N05MUFRYWWwzSDh4eTQwSDdkdldTNWpoTzU4aU1adF9zWDZCV3N0YXJHdFFvSm9ZdmQwWkpBWXpaSlBwME5FOGZXRjFzWjlFVTF2aTJjeDA4M2VjLXJFcDV5V3NqSFBaa0VuRy11Zjcwbkg2RTlqVzZWVkQ1ZXdKcENyQXVfR0FVNnI3Skp2MzBCMnpYdGtNN0E1VHNLbkp5c1lOdnlBSm1SdXpGbTJpbVRaVDdYUHJFZnZ5MVFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGFnbUExQ0JvZU1hTlZNY1p3NnFZWGpoRzFfQzBFYVB3RXJrWEh1Q1NnT21iUmNUR3BCUTItR3BuVnZpYkMzdXFCc2pjOG5kMVNHYWtpam5hMTFiSmxfR3RpZXoxVzM2V3l6dkZ4Z2trQ2h1Q1F3bzZvdW9nbVVQTHFDaTc5ZDh6Y2JfSmRiaWF5MnNnYTJETTVxOWtWZzVXWGVHN2hBd3QwX2V2X3h1UDNnVDQ1MjVzdEVRSkpKTGs2SGRVM1gzNlpn?oc=5"
+   ]
+  },
+  {
+   "titulo": "Sóstenes critica possível indicação de Marco Aurélio de Carvalho à Justiça",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVA2Tmk5RDNQX0pHY3FMUFp6dmlsRnZpM2pkUVlNYmlwQTd0VUZzbnh3V0lrV0o1VmRmd0NlQkE0OUpHSWhydEN3NFlqVkhBOHVhMlZBeWp3RU9DZjd1WUdjSEdMaThQNll5Q0ttZzVhX3pkLWNLd0t0Zk1lQTB6OGhXS1Q2ZEQ4TE5UTlR2aWZUdWJaenU2dDViWFhIOS1pV1hHODRXRnA1Zk5FVEhsRHBNYXdQc2E0QWc2dGpESEYxX1lZNUJoMy1icmlFd3M?oc=5",
+   "fonte": "Google Notícias · cível (Tribuna do Sertão)",
+   "oficial": false,
+   "areas": [],
+   "nota": 7,
+   "primeiro": "25/12 16:01",
+   "primeiro_ts": 1798225260.0,
+   "visto_coleta": "25/12 16:34",
+   "fontes": {
+    "Google Notícias · cível (Tribuna do Sertão)": "25/12 16:01",
+    "Google Notícias · cível (Bahia Notícias)": "25/12 19:00",
+    "Google Notícias · cível (Jornal Diário do Povo)": "25/12 19:02",
+    "Google Notícias · cível (PrimeiroJornal)": "25/12 19:51",
+    "Google Notícias · cível (Goiás 246)": "26/12 07:20"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVA2Tmk5RDNQX0pHY3FMUFp6dmlsRnZpM2pkUVlNYmlwQTd0VUZzbnh3V0lrV0o1VmRmd0NlQkE0OUpHSWhydEN3NFlqVkhBOHVhMlZBeWp3RU9DZjd1WUdjSEdMaThQNll5Q0ttZzVhX3pkLWNLd0t0Zk1lQTB6OGhXS1Q2ZEQ4TE5UTlR2aWZUdWJaenU2dDViWFhIOS1pV1hHODRXRnA1Zk5FVEhsRHBNYXdQc2E0QWc2dGpESEYxX1lZNUJoMy1icmlFd3M?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmc4bDJZNFNfaEZjSU5TVEhmSG1neWQ1LVJGeTBzX05MbWVrU1ZrcVhJNlVFRjhfSU40Z1M3dWFicFRYVS1yWnFrbXJfREhPSlljdk9oWWtPMTJxMVgwU21vOXpwaWVNaXMzMUxqV2JqQ291X2tGTkVwQV96NXBIOXNMblM3V3JGajU1Y3ZaazFkRHhEaGRQR0VCb2ctbXN0bWt5bDFtMnR4Z1JacDctOGpIeHBRZmE2ckNCelQ2Tm9wUEpPc2ZXYUs5RVNRb2kxSUE?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcEpGcmZoemtVaUhPWGhVYzJhd1poOVN3TGxjQ0FIbmdkV1V1R3NaQm00WUE3VEtqRUJPSHhoY2hhdzU0NE5fOWxpVG9nX3BNdThFZG9wdkMxSkNYcHQyUENDSEtmQ3lJOHV3Q1o5b2E1YW5yRkNDd2U4bkZpZ1didFp2bHMwOXE0NEp4dmU4Vkc1MndIaTU1RFlUZW9XeklXaTNrY19mY192Rnh0SFlQZjN0ZlhMQTdpc3BqR3RCaDNDdV9xT1U4MmhYNVFBRkR4SmFPQVlzbHlRdw?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjZSam5Oc29nS25mdV9jNmhrR0NUbTVmc3F5QTg5S0Zac194SU1CaEluM1RVcUNpc202Q2h6OGRTVmpUaHJFN1N4dzVUb18yQW9iby1kcUlIWlVOWENuZm00eUt1ekpQM0FIQVFEdHZweEpGaVpzSGJ2YlN4SnRyc3BnYTBHR1BOdWpCcDlOUmVMMUtLcXBrNlhEUmk0UE5vckhQVUdNVDZZemdTbGRLaG1MN3NPcXJlUDlzalp3LXRCaVQ3TnVkZXBlZlJPdw?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTlkeU05dElZdVdVMHRLMEtSM0NJZC03Vjg1S3NNb2sxUUNQQ3BaaEE5ZnNjX0N2STRONlNyZHctMWxOZzhCeEl1NmhqU25LUHp3WkE3Q1VNYU80Y3g5b1BmMzd3OVRoTG92M1k0RnlWVG00YWtuNlFkX2JnbU5MV0sycGZNQU5FWlhOY1ptWHRQZjhvVkRzZzZzMGw5Z3FTQmJxemVPanBwX0p5aExFWV9B?oc=5"
+   ]
+  },
+  {
+   "titulo": "TRF-1 manda soltar ex-assessor do STJ após mais de oito meses preso",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVlGYlZ2dHpJQmV3aHlNRVZDLUhFTkJZYWRmZDdkZ1Bzc2VNdFlRSzZxekNfSGx3UUUxMjRHMC1TMngwbG1MdlE0c2otUWE5ODlRcUJfb3lpT0tpUWFOc1J6eUZlZDZQbEgzZUtzVGh2My1COF9VMTBnUl9oYndNX2tLTUNLNk54ZDVKaE1oeG5KWmhSNEtrb1pYbC11QVdOOUZLNE40Q1MzMDhJQWdXRzdNWndzclgxZWVj?oc=5",
+   "fonte": "Google Notícias · STJ (Fatos de Mato Grosso)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 13:00",
+   "primeiro_ts": 1798214400.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (Diario de Cuiabá)": "25/12 13:00",
+    "Google Notícias · STJ (Brumado Urgente)": "25/12 16:59",
+    "Google Notícias · STJ (Estadão MT)": "25/12 18:03",
+    "Google Notícias · STJ (Fatos de Mato Grosso)": "26/12 06:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVlGYlZ2dHpJQmV3aHlNRVZDLUhFTkJZYWRmZDdkZ1Bzc2VNdFlRSzZxekNfSGx3UUUxMjRHMC1TMngwbG1MdlE0c2otUWE5ODlRcUJfb3lpT0tpUWFOc1J6eUZlZDZQbEgzZUtzVGh2My1COF9VMTBnUl9oYndNX2tLTUNLNk54ZDVKaE1oeG5KWmhSNEtrb1pYbC11QVdOOUZLNE40Q1MzMDhJQWdXRzdNWndzclgxZWVj?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclk2eWdqOGZPa3lBdk51RlMtMnhzS2lzcDA2bHowdDRSSWNHZlZqczVkekRham9fallOZW44cURSZU1YZFRDeWZLSW5qaVdaSUdvYVlxb2Jhc2h4QXQ0T0VXWmFsaXhBQ3VCMEFtT1JIZl9TSnJ4Q29LTFJOLXJDb0hhM24tUWRGc1AzWndKMmQ1ZUJ1THpDMWdmQkxEd1oyeDA5WmdMT1FFQ2tEY0k4UnpzN3c2V2hKN2pMSC1WWGNZQXBqTzY2emlmckRlM0E2?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0pBN2s2X2VNMXQ5UlFLeDJYSTJqNHF3RDZQT1NEQ19FeVVuOW1RVFZPNkxYWHZvOWRJcVJNX3ZteHlCRUE0azBkd3NqZGJ6ZTdZUUFaUjRIVXVtNElTeTRtcDhpcGtzLUhadGRjalBQYkJfYzh1cW5oNGJERHJzRnZPdWJSYjZPdTBZOXlBdkQzY0ZXZ3JKYnRxckYxWXNmb0lfb0xSSUZTVGV0RmExS3VvWDhscjdzRkQ3VzZZY0FkNWo4eVdSSA?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHJUUU1XYXlDYjRJT0ZpbVpqbDd3eV9pQUJ0RmdzVU5hN256VlZzS00ybDBGVlNrX1gzUkJJQ3pwRnJtTEJ4RVdURE9ac1R5MVQ4a1lacGZSWS1UM1FTRGRXYVgzdkd3ZnFFRG8zd0NXR1hnUmNGck5sVTFEMUVwc3I5UEw1cktKX2NRQ05uMDJ2R1ZDcXFqd1UyQWlqbWtNWk1CV3JOTTEtemNpRk5rbFBoY3pWX2NDN3hlemhVb1k3OUh6ZFpIRnI3cmU5Y2ZU?oc=5"
+   ]
+  },
+  {
+   "titulo": "Juliana Paes fica perto de receber indenização de R$ 69 mil em processo por uso indevido de imagem; ação se arrasta na Justiça desde 2013 contra empresa de Xanxerê, cidade de Santa Catarina",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQVHBHN2FWa09Ba0NIeUozejNkeE9ZTzJIVWxWbnUzN3VuN003ZVRrWmFFeXIzRTZaQmVjRFBXMWZRYzlxcEFhdExvSGdtVDhla29rOGIwNDdMTlc1SGxzbHRwSk8yUTZGRHc0eWdhWDlNWHM0dVdEa20yNFk3SWpPOGRmdmNjSmJIWnFGTHVBMzFvU2FDaUJSZW0xRjJBTVpKY0tSdDRVaXlkSnBUYUhhR0Q2ek41R0ZHRG1EWFRUWU56X3dlNXAzRjJ5Rnh4VXBzNG5ZeEJ2Tm5LUG1kQk0zTTFkd2RIWEo2UG54STR1YlYwbVB1Wi1sTWlTQlFCV2M3blpLaHRnTW51UFJUM3RjVUFaeFBMdUExNS1nYkNmQWLSAaYCQVVfeXFMTXFVM2g4SmNOakRUM19Dd292bVpQMTg2WGRYQ3V4T0lFNUNjZHA4aFM1N1VyV1NVZTBRSWJodkh3SlVLQjBaUVVUem16WmxZeGpQRlQ4cFk1OFowYlFnWTJjWUlNUW8xYi1nZGlWMkFQMDVua2lMaHdNTUMyNEhNdHRlQzNwOWh4dGJVaGNuc2FLNU5kR3VMcG5TTEwzUGh5dVBmdTVNUXF6TmVHZ3NUSklGWDFQZmNSSkhadDFGSEdHc3JSdlpPYzZnM2Y3NlFMUDI2U1Q3MmtXVUNiREpiRUw1WHN0Z05aLVpYSHY5RFJvVV9qWVZfX3UtZ3Z5RWI0ZUQyUmQ0Qmp4MldXX3E3RGotZ2xqRWlTRUVrVUg2cTQ0NDlsOHlB?oc=5",
+   "fonte": "Google Notícias · cível (Purepeople)",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "26/12 00:00",
+   "primeiro_ts": 1798254000.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · cível (Tua Rádio)": "26/12 00:00",
+    "Google Notícias · STJ (O GLOBO)": "26/12 05:00",
+    "Google Notícias · cível (Purepeople)": "26/12 08:31",
+    "Google Notícias · cível (Terra)": "26/12 08:51"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxQVHBHN2FWa09Ba0NIeUozejNkeE9ZTzJIVWxWbnUzN3VuN003ZVRrWmFFeXIzRTZaQmVjRFBXMWZRYzlxcEFhdExvSGdtVDhla29rOGIwNDdMTlc1SGxzbHRwSk8yUTZGRHc0eWdhWDlNWHM0dVdEa20yNFk3SWpPOGRmdmNjSmJIWnFGTHVBMzFvU2FDaUJSZW0xRjJBTVpKY0tSdDRVaXlkSnBUYUhhR0Q2ek41R0ZHRG1EWFRUWU56X3dlNXAzRjJ5Rnh4VXBzNG5ZeEJ2Tm5LUG1kQk0zTTFkd2RIWEo2UG54STR1YlYwbVB1Wi1sTWlTQlFCV2M3blpLaHRnTW51UFJUM3RjVUFaeFBMdUExNS1nYkNmQWLSAaYCQVVfeXFMTXFVM2g4SmNOakRUM19Dd292bVpQMTg2WGRYQ3V4T0lFNUNjZHA4aFM1N1VyV1NVZTBRSWJodkh3SlVLQjBaUVVUem16WmxZeGpQRlQ4cFk1OFowYlFnWTJjWUlNUW8xYi1nZGlWMkFQMDVua2lMaHdNTUMyNEhNdHRlQzNwOWh4dGJVaGNuc2FLNU5kR3VMcG5TTEwzUGh5dVBmdTVNUXF6TmVHZ3NUSklGWDFQZmNSSkhadDFGSEdHc3JSdlpPYzZnM2Y3NlFMUDI2U1Q3MmtXVUNiREpiRUw1WHN0Z05aLVpYSHY5RFJvVV9qWVZfX3UtZ3Z5RWI0ZUQyUmQ0Qmp4MldXX3E3RGotZ2xqRWlTRUVrVUg2cTQ0NDlsOHlB?oc=5",
+    "https://news.google.com/rss/articles/CBMihwNBVV95cUxOTzNOYXNRLUhFWXdCUlE1SENPTFp4dmg2MGM4OURrWWh6M2g3a0NoMnhURDNuNG5taGZvSERpUFVDUWhsUXljQ05HUFpaTVJ1WnFfTUZueDB1ZUtIemRDTWRxa2tITDltdFJNdnBqQ0RmZEZWaV9qWU1GeG9oTWxtOUh3RllNVW9aMzhMbTI2ekpxa2pzMXBhT29uTHRQUlVSNDlSeDdQbXRHUjRUdWswS2hlTnpiM3pTMUdMVzR2S21WOHdJckdYbndxaTl6OVluRWNxSkI5SkNBUm1LNFNuZm1Ja1NlWXpkMTBURW9MM3lSNW5VSEY0N1FKTncxYWZpdzIzSkVZY2l0dm5TYjNvc3BxbmhVb2puWkt0N0ZCZ2pfQXl0dHdHSXNGZjQ3UTBVQWlxaThIMlF4ZHVIS2lzY0NmS0trYUJ2UzVzb1lTcDk2Q0xPaEtMcV9fNEFLUEJXVmN2Z3BEZlZ3OGlCNDBGQXM3bXFpNWp2Q3NpQ1JqSEI0ZWhfQVVR?oc=5",
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbDNXUnZNRnNXSS1wZzg5VXdhbVJYY3o2dW04aURYUkcyaVdnbjlOQkhWSC04TEw3MzZqcWY1aW9BaXgtaVRLcUExdW9WWW5BR1QyNDVZLTc5RFhYY2tPbzdyckZBbHZMMEdJenBFaWNFS2RQYkI1ZXZzTDdBaVgzMEFKWDU5dVktcHVhYUhtc2c5Y2RjWDU5ejJta00xUGR0ZEtNUTd0aWxrOFVVOGlPdnNjU0RvdlBXdk9iOWFDczl0VXR5Ujl3TXlEMENSWkZjUmQ3TnFtZG1IWWZaODJ1SS1FN3FVUFI5TFJUekUzQjZNbTZJYVF4dGlRZzVkVFhfTW8yZlk3aGxyZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTGFUTkJOZ05nWVNnY3NxR0dhUkhlQ281VjFoVE5lcEdUT2MycWNpbElKSTFBdDE3amU2TEZENmhQVE9CZGhQVUViMC10WFZwa2lXWklReVRSdDRydW11a25KaU1zbXdxYjBjREg3OFRwNjJ5WGtPN3ZzTzNPM3hXRWlGSlUyX0tWUVRadEpVZExHTEdVYUppa19naU83SFNlWHpVdFZxMGhRdEZIcm9TNkZWWUwxNEtEaURIbkJ1V01PS25GN0g3WjVQdHZLaEZoYjVBVkZNMjlqeXNnbUNJS1dnYURCWTNncnc?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYzhhVGpwdVBMbEgtOUl2OVpOS0FDM2VOajdmYVp2NDN3MUNRdHRrVjRSc3pCZnBuUDNBOVd6ZGxKb3RFYzg1bjVvMlhBSTZsUjR5c05tYmNZSktfalVXQl9JMVJLRWYwekx4UGF0YTI3cTdCbWlsbFFiWk5iTG5memhPMGZaRXdoZ0lBa3hkb1l0bDMycGVYVjRHUjBVSW1ac3czRnBtal9raGUxdzRYOXZOMW1vcjN5RkJHbFRybDVnOXQydW45b19lT3hZZTBkUEtGSmo0bjfSAecBQVVfeXFMUDZPYWQ5NFB6Ql9zVHVGN3JieU5uQlFhZ3NQRmlsRGFNaklodkZtdUhDNXdib1l0QTVhREN1VHpxSmdOMVVYUFVTNWZKZ2toVlowYkExYjZ4cGYzUzFLS2U4Tjd6OUJ1YUcteGdnY0NxN1poenVXcFdpQ3BoU2NpYVg3TlVmOXhuT3YySVhwT1o3UXB2Y1lsVExYY2dOaXpsMER0V20wTHRGUndBV3I1Vmd2ZEJDUnlLYlc2R0NSR1FFeDVXdS12b1pLaWpDeDhLSkZPSFkxMl9YUGFPNnJTM0FMRlBQQllZ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Carreta carregada com engradados de cerveja capota e cai de ribanceira em MG",
+   "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/carreta-carregada-com-engradados-de-cerveja-capota-e-cai-de-ribanceira-em-mg.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "26/12 15:59",
+   "primeiro_ts": 1798311557.0,
+   "visto_coleta": "26/12 16:11",
+   "fontes": {
+    "G1": "26/12 15:59"
+   },
+   "links": [
+    "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/carreta-carregada-com-engradados-de-cerveja-capota-e-cai-de-ribanceira-em-mg.ghtml"
+   ]
+  },
+  {
+   "titulo": "Homem é preso após deixar mulher com rosto desfigurado e tentar atacar técnica de enfermagem com uma faca, diz polícia",
+   "link": "https://g1.globo.com/go/goias/noticia/2026/12/26/homem-e-preso-apos-deixar-mulher-com-rosto-desfigurado-e-tentar-atacar-tecnica-de-enfermagem-com-uma-faca-diz-policia.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "26/12 16:10",
+   "primeiro_ts": 1798312247.0,
+   "visto_coleta": "26/12 16:21",
+   "fontes": {
+    "G1": "26/12 16:10"
+   },
+   "links": [
+    "https://g1.globo.com/go/goias/noticia/2026/12/26/homem-e-preso-apos-deixar-mulher-com-rosto-desfigurado-e-tentar-atacar-tecnica-de-enfermagem-com-uma-faca-diz-policia.ghtml"
+   ]
+  },
+  {
+   "titulo": "Justiça suspende obra de R$ 1 bilhão no Rio Tocantins",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHdYQXU2eGc5X2paai1GQjF5cDZtNDNLWUU1bzZhUFlTa3VfbFgxZEkyam9rNEFBY0NiTllBazNacEFfdTFtamV5ajZMNzBQRVVaZ3VnUGI5MDFhaERhVFp5QTRZS2dtcGZHOEh4SFJMZkRjQjkwNU1abmNlb1NoNkR2VWNBV1FIdllyV25TX1M5aGZwc1U2NmNPb05FZDhwUGc?oc=5",
+   "fonte": "Google Notícias · Tocantins (DOL)",
+   "oficial": false,
+   "areas": [
+    "tocantins"
+   ],
+   "nota": 7,
+   "primeiro": "25/12 09:06",
+   "primeiro_ts": 1798200364.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · Tocantins (DOL)": "25/12 09:06",
+    "Google Notícias · Tocantins (Estado do Pará Online)": "26/12 16:07"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHdYQXU2eGc5X2paai1GQjF5cDZtNDNLWUU1bzZhUFlTa3VfbFgxZEkyam9rNEFBY0NiTllBazNacEFfdTFtamV5ajZMNzBQRVVaZ3VnUGI5MDFhaERhVFp5QTRZS2dtcGZHOEh4SFJMZkRjQjkwNU1abmNlb1NoNkR2VWNBV1FIdllyV25TX1M5aGZwc1U2NmNPb05FZDhwUGc?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxORS1tRFNnRTdWcW9aZnV2UXpNaE12enhqUVhJcVdpMFBRMFRzYVN1YTlQaURKRXJoT0ZJOTN4UXU2bF9pRXphZExHTHY4YTR2WlpwTC16MnZIaTd1bWxNUS10LWROMDhZcUgzQXY1MmpCWU5fWmxzVXZJUF9WbElNa1BjeWh6dXJvTFZvaVpwa0xFWWl3eVNv?oc=5"
+   ]
+  },
+  {
+   "titulo": "Ex-marido cobra aluguel da ex-mulher que ficou na casa dele com os filhos e descobre que, para o STJ, ela não precisa pagar",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdnFsZDI1SC1WaVVuLVFuWlFBMW12V3MwOHBRd3FjcXFSa3h1anlNQnRwV2pFSGtjZnY5MTB4UDNZS1J6LWdNanZOTFN4TUtZU1hZakNONjJ2b2xDdGIwaHZrclFNUlVKSUV5dVhxb0NraXlCOFhWTnRGWkM3X2VtNE9OZnVaYnpBSzZ6b1RUeS0ycWMweUI2Tl9rUlUySkk3Q09MYkZWTmVMY2dMSlh3MVFsQzktM3hNbEdoRG9seTJOVHVXNE5YQm96YVgzZDRwdkZia2pVYjhmM2lSckR1REJOQS05cWM1UGgxXw?oc=5",
+   "fonte": "Google Notícias · STJ (Portal 6)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 13:15",
+   "primeiro_ts": 1798301706.0,
+   "visto_coleta": "26/12 13:39",
+   "fontes": {
+    "Google Notícias · STJ (Portal 6)": "26/12 13:15",
+    "Google Notícias · cível (Portal 6)": "26/12 13:15"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdnFsZDI1SC1WaVVuLVFuWlFBMW12V3MwOHBRd3FjcXFSa3h1anlNQnRwV2pFSGtjZnY5MTB4UDNZS1J6LWdNanZOTFN4TUtZU1hZakNONjJ2b2xDdGIwaHZrclFNUlVKSUV5dVhxb0NraXlCOFhWTnRGWkM3X2VtNE9OZnVaYnpBSzZ6b1RUeS0ycWMweUI2Tl9rUlUySkk3Q09MYkZWTmVMY2dMSlh3MVFsQzktM3hNbEdoRG9seTJOVHVXNE5YQm96YVgzZDRwdkZia2pVYjhmM2lSckR1REJOQS05cWM1UGgxXw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Neta usa biometria facial da avó para financiar moto de R$ 26 mil em Cuiabá; Justiça nega suspender cobrança",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOUtTd0xpajJabk9IV25qVVBweTJ2aXg3WjlQemQwQWU5akQ1NU1JZXpRUW1NbUxQWl9fM01YQ0xGcGw2UENFWExJRUNpbkxYNG1USVUyWFFlMFd3SzROMnYwZEZvcUJJeFc4dHJXX185Z2ZKTzNHVDNwSlk0UllyVHBFUko0Sm9lLVI0RGs2eFNRdmVZeDY5VUY5ZTNBTHZESUdfY2VJRGRNM19TckZ3UkxRMUl2SllrZFV0aW04OUxFWEFjcm5MNjZhXzBtRi1kMjZhTGdWdGM2M0VyS2F0T2k1c2c2LTVueXVZ?oc=5",
+   "fonte": "Google Notícias · cível (Olhar Direto)",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 15:02",
+   "primeiro_ts": 1798308120.0,
+   "visto_coleta": "26/12 16:01",
+   "fontes": {
+    "Google Notícias · cível (Olhar Direto)": "26/12 15:02"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOUtTd0xpajJabk9IV25qVVBweTJ2aXg3WjlQemQwQWU5akQ1NU1JZXpRUW1NbUxQWl9fM01YQ0xGcGw2UENFWExJRUNpbkxYNG1USVUyWFFlMFd3SzROMnYwZEZvcUJJeFc4dHJXX185Z2ZKTzNHVDNwSlk0UllyVHBFUko0Sm9lLVI0RGs2eFNRdmVZeDY5VUY5ZTNBTHZESUdfY2VJRGRNM19TckZ3UkxRMUl2SllrZFV0aW04OUxFWEFjcm5MNjZhXzBtRi1kMjZhTGdWdGM2M0VyS2F0T2k1c2c2LTVueXVZ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Motorista embriagado invade contramão em rodovia, mata casal de jovens no Natal e é preso em MS",
+   "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/26/motorista-embriagado-invade-contramao-em-rodovia-mata-casal-de-jovens-no-natal-e-e-preso-em-ms.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 14:55",
+   "primeiro_ts": 1798307757.0,
+   "visto_coleta": "26/12 15:10",
+   "fontes": {
+    "G1": "26/12 14:55"
+   },
+   "links": [
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/26/motorista-embriagado-invade-contramao-em-rodovia-mata-casal-de-jovens-no-natal-e-e-preso-em-ms.ghtml"
+   ]
+  },
+  {
+   "titulo": "\"Bolsonaro jamais ficaria contra filhos”, diz Carlos após polêmica no Natal",
+   "link": "https://www.metropoles.com/colunas/grande-angular/bolsonaro-jamais-ficaria-contra-filhos-diz-carlos-apos-polemica-no-natal",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 15:00",
+   "primeiro_ts": 1798308045.0,
+   "visto_coleta": "26/12 15:10",
+   "fontes": {
+    "Metrópoles": "26/12 15:00"
+   },
+   "links": [
+    "https://www.metropoles.com/colunas/grande-angular/bolsonaro-jamais-ficaria-contra-filhos-diz-carlos-apos-polemica-no-natal"
+   ]
+  },
+  {
+   "titulo": "Justiça condena instituto a indenizar homem trans por discriminação em hospital de Goiânia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm5qdnlDZE9rYVk5aUhQSFNZamNnTVFtMTJjRXhvcEtsMWVWckRWQ2lDa0ROSjQ3MDgxU1NiTkpqSFBMVnFsdzRXTXJEYjdjcFhJa0J4aklFNy0yQWZnYXpVUU5UZHpVaENFTXVnYmRzUFZ2R21DRk1rWDJKTkN4SzhlRnIyc1dmU3YybXdLTWRPckNUeGRHMFlaVTV1cUJIM1lZWEdR?oc=5",
+   "fonte": "Google Notícias · cível (Jornal Metropolitan)",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 12:48",
+   "primeiro_ts": 1798300137.0,
+   "visto_coleta": "26/12 13:09",
+   "fontes": {
+    "Google Notícias · cível (Jornal Metropolitan)": "26/12 12:48",
+    "Google Notícias · cível (Instagram)": "26/12 14:06"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm5qdnlDZE9rYVk5aUhQSFNZamNnTVFtMTJjRXhvcEtsMWVWckRWQ2lDa0ROSjQ3MDgxU1NiTkpqSFBMVnFsdzRXTXJEYjdjcFhJa0J4aklFNy0yQWZnYXpVUU5UZHpVaENFTXVnYmRzUFZ2R21DRk1rWDJKTkN4SzhlRnIyc1dmU3YybXdLTWRPckNUeGRHMFlaVTV1cUJIM1lZWEdR?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TU1Q5aFZTRHZyNllpREdmZTdlSGxvdHNEUlgxcWI5RWJCTlZtaGJhOXgwMS1OcFZmYUJHUk1icnFaZFhkZk41UFNOdjJUNGhPQmc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Dupla é presa suspeita de invadir casa com faca, agredir e fazer morador refém e roubar carro na véspera de Natal em Sorocaba",
+   "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/dupla-e-presa-suspeita-de-invadir-casa-com-faca-agredir-e-fazer-morador-refem-e-roubar-carro-na-vespera-de-natal-em-sorocaba.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 14:50",
+   "primeiro_ts": 1798307449.0,
+   "visto_coleta": "26/12 15:00",
+   "fontes": {
+    "G1": "26/12 14:50"
+   },
+   "links": [
+    "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/dupla-e-presa-suspeita-de-invadir-casa-com-faca-agredir-e-fazer-morador-refem-e-roubar-carro-na-vespera-de-natal-em-sorocaba.ghtml"
+   ]
+  },
+  {
+   "titulo": "“Terror dos Gringos” vende amendoim por R$ 79.500 para turista filipino na praia de Copacabana e é preso pela polícia do Rio",
+   "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/terror-dos-gringos-vende-amendoim-por-r-79-500-para-turista-filipino-na-praia-de-copacabana-e-preso-pela-policia-do-rio/",
+   "fonte": "CNN Brasil",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 14:48",
+   "primeiro_ts": 1798307323.0,
+   "visto_coleta": "26/12 15:10",
+   "fontes": {
+    "CNN Brasil": "26/12 14:48"
+   },
+   "links": [
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/terror-dos-gringos-vende-amendoim-por-r-79-500-para-turista-filipino-na-praia-de-copacabana-e-preso-pela-policia-do-rio/"
+   ]
+  },
+  {
+   "titulo": "Retrospectiva 2026: OAB atua contra aumento de impostos e defende segurança jurídica na reforma tributária",
+   "link": "http://www.oab.org.br/noticia/64984/retrospectiva-2026-oab-atua-contra-aumento-de-impostos-e-defende-seguranca-juridica-na-reforma-tributaria",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [],
+   "nota": 6,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "OAB": "26/12 12:29"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/64984/retrospectiva-2026-oab-atua-contra-aumento-de-impostos-e-defende-seguranca-juridica-na-reforma-tributaria"
+   ]
+  },
+  {
+   "titulo": "Retrospectiva 2026: CFOAB amplia oportunidades para a jovem advocacia",
+   "link": "http://www.oab.org.br/noticia/64983/retrospectiva-2026-cfoab-amplia-oportunidades-para-a-jovem-advocacia",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [],
+   "nota": 6,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "OAB": "26/12 12:29"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/64983/retrospectiva-2026-cfoab-amplia-oportunidades-para-a-jovem-advocacia",
+    "http://www.oab.org.br/noticia/64991/retrospectiva-2026-oab-amplia-defesa-das-prerrogativas-e-fortalece-garantias-da-advocacia-nos-tribunais"
+   ]
+  },
+  {
+   "titulo": "Corregedoria Nacional da OAB realiza correição na seccional do Rio Grande do Sul",
+   "link": "http://www.oab.org.br/noticia/64996/corregedoria-nacional-da-oab-realiza-correicao-na-seccional-do-rio-grande-do-sul",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [],
+   "nota": 6,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "OAB": "26/12 12:29"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/64996/corregedoria-nacional-da-oab-realiza-correicao-na-seccional-do-rio-grande-do-sul"
+   ]
+  },
+  {
+   "titulo": "OAB defende aprimoramento dos procedimentos previdenciários para reduzir judicialização em reunião do Observatório do CJF",
+   "link": "http://www.oab.org.br/noticia/64990/oab-defende-aprimoramento-dos-procedimentos-previdenciarios-para-reduzir-judicializacao-em-reuniao-do-observatorio-do-cjf",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [],
+   "nota": 6,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "OAB": "26/12 12:29"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/64990/oab-defende-aprimoramento-dos-procedimentos-previdenciarios-para-reduzir-judicializacao-em-reuniao-do-observatorio-do-cjf"
+   ]
+  },
+  {
+   "titulo": "Câmara de Palmas aprova Lei de Diretrizes Orçamentárias com previsão de R$ 2,9 bilhões",
+   "link": "https://conexaoto.com.br/2026/12/22/camara-de-palmas-aprova-lei-de-diretrizes-orcamentarias-com-previsao-de-r-29-bilhoes",
+   "fonte": "Conexão Tocantins",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "congresso"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conexão Tocantins": "26/12 12:29"
+   },
+   "links": [
+    "https://conexaoto.com.br/2026/12/22/camara-de-palmas-aprova-lei-de-diretrizes-orcamentarias-com-previsao-de-r-29-bilhoes"
+   ]
+  },
+  {
+   "titulo": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV211a25iSzdkWEgyakx0VkxQd20zQW5tOEV2SHU2YWtraUZja0JJM0p6eTZLVWZPTW96SFJaZllsa3g2LXZvQ3FSQlRYU1hkY0NXa3B1TkdpRXZUNmthRWlUZTlCMjBEc2tPcFFQaWNSZUxSY3RWQ09PcHhYdjViT0k3MWR1UXFaVGx0MmVscnc2akd6N09nWnNPRQ?oc=5",
+   "fonte": "Google Notícias · STJ (Grupo Portal de Notícias)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 14:19",
+   "primeiro_ts": 1798305585.0,
+   "visto_coleta": "26/12 14:30",
+   "fontes": {
+    "Google Notícias · STJ (Grupo Portal de Notícias)": "26/12 14:19"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV211a25iSzdkWEgyakx0VkxQd20zQW5tOEV2SHU2YWtraUZja0JJM0p6eTZLVWZPTW96SFJaZllsa3g2LXZvQ3FSQlRYU1hkY0NXa3B1TkdpRXZUNmthRWlUZTlCMjBEc2tPcFFQaWNSZUxSY3RWQ09PcHhYdjViT0k3MWR1UXFaVGx0MmVscnc2akd6N09nWnNPRQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Leilão de imóveis em 2027 supera 100% do CDI com o ITBI do STJ Tema 1.113?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVB5VkNhZE1US0JrRTJGeW1VREdrcGZxaUJTQzZsUVZnUUY0NUgtZGU1N2JxRXp6RmhhTTNHX1ZlNGpVNjBaZ2ZmdzdUR0NYRHBGUWtsZHQ4bjAtaFRFVWdBVmxFeDd0akFyMW9qaWNRN3NmTGpVNzVLNV9sVy1FY2pvamI3dU5oOHdNWjlXMm95T2lvbkpRczZwY2VyOXBqb0lXY0lCNEc?oc=5",
+   "fonte": "Google Notícias · STJ (PIRANOT)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 02:50",
+   "primeiro_ts": 1798264200.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (PIRANOT)": "26/12 02:50",
+    "Google Notícias · cível (PIRANOT)": "26/12 02:50"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVB5VkNhZE1US0JrRTJGeW1VREdrcGZxaUJTQzZsUVZnUUY0NUgtZGU1N2JxRXp6RmhhTTNHX1ZlNGpVNjBaZ2ZmdzdUR0NYRHBGUWtsZHQ4bjAtaFRFVWdBVmxFeDd0akFyMW9qaWNRN3NmTGpVNzVLNV9sVy1FY2pvamI3dU5oOHdNWjlXMm95T2lvbkpRczZwY2VyOXBqb0lXY0lCNEc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Operação Tatuí encontra 387 garrafas e engradados enterrados ou escondidos na Praia de Copacabana",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/operacao-encontra-garrafas-e-engradados-enterrados-ou-escondidos-na-praia-de-copacabana.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 09:57",
+   "primeiro_ts": 1798289823.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "G1": "26/12 09:57",
+    "CNN Brasil": "26/12 11:24"
+   },
+   "links": [
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/operacao-encontra-garrafas-e-engradados-enterrados-ou-escondidos-na-praia-de-copacabana.ghtml",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-tatui-agentes-acham-garrafas-e-engradados-enterrados-na-areia-de-copacabana-show-encontro-de-natal-ocorre-neste-sabado/"
+   ]
+  },
+  {
+   "titulo": "Curado da tuberculose, tributado de novo? O que a lei quer dizer com ‘ativa’",
+   "link": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "25/12 17:35",
+   "primeiro_ts": 1798230923.0,
+   "visto_coleta": "25/12 17:55",
+   "fontes": {
+    "Conjur": "25/12 17:35",
+    "Google Notícias · STJ (Consultor Jurídico)": "25/12 17:35"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjRfRjdfbUpHSXRjdW55V3M0Tm56R2FYYVhFNFNTb0g0QnBDcXBUWjdwNTFHM2NZVHcwZmR1akxpUUZzQjRlaTgyejZlNGw5R1FNZkF5VnpYNnhUNlpsZGdvZkk2dzFjdFk3bWFkZTdFODBINnBLQXNwMC1EZ1p1OFdYN3U1dktBZXlzbHJ6LXFYMURSVW1zMFZzcUdyZmFOWDRkbFRxVmtHdms?oc=5"
+   ]
+  },
+  {
+   "titulo": "Súmula 468 do STJ: o que a Fazenda pode revisar e o que deve preservar",
+   "link": "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 6,
+   "primeiro": "25/12 13:33",
+   "primeiro_ts": 1798216415.0,
+   "visto_coleta": "25/12 13:52",
+   "fontes": {
+    "Conjur": "25/12 13:33"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/"
+   ]
+  },
+  {
+   "titulo": "Dino vota contra responsabilização automática de investidor por dívida trabalhista",
+   "link": "https://conjur.com.br/2026-dez-26/dino-vota-contra-responsabilizacao-automatica-de-investidor-por-divida-trabalhista/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 08:53",
+   "primeiro_ts": 1798285998.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conjur": "26/12 08:53"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/dino-vota-contra-responsabilizacao-automatica-de-investidor-por-divida-trabalhista/"
+   ]
+  },
+  {
+   "titulo": "Mudança em regra de conselho profissional pode retroagir em favor de réu",
+   "link": "https://conjur.com.br/2026-dez-26/com-norma-que-libera-cirurgia-a-especialista-turma-barra-acao-penal/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 08:23",
+   "primeiro_ts": 1798284194.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conjur": "26/12 08:23"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-26/com-norma-que-libera-cirurgia-a-especialista-turma-barra-acao-penal/"
+   ]
+  },
+  {
+   "titulo": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml",
+   "fonte": "G1 · Política",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 08:21",
+   "primeiro_ts": 1798284074.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "G1 · Política": "26/12 08:21",
+    "Jovem Pan": "26/12 10:08"
+   },
+   "links": [
+    "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml",
+    "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/"
+   ]
+  },
+  {
+   "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+   "fonte": "G1 · Economia",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 05:00",
+   "primeiro_ts": 1798272000.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "G1 · Economia": "26/12 05:00"
+   },
+   "links": [
+    "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml"
+   ]
+  },
+  {
+   "titulo": "Suspeito de ameaçar ex-companheira com medida protetiva é preso em Palmas",
+   "link": "https://gazetadocerrado.com.br/policia/suspeito-de-ameacar-ex-companheira-com-medida-protetiva-e-preso-em-palmas/",
+   "fonte": "Gazeta do Cerrado",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "civel",
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 08:16",
+   "primeiro_ts": 1798283760.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Gazeta do Cerrado": "26/12 08:16"
+   },
+   "links": [
+    "https://gazetadocerrado.com.br/policia/suspeito-de-ameacar-ex-companheira-com-medida-protetiva-e-preso-em-palmas/"
+   ]
+  },
+  {
+   "titulo": "Devedor que não paga depois de esgotadas as outras cobranças pode ter o nome incluído em cadastro nacional de bens bloqueados, decide seção do STJ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUJkYWVRekhhV1VUdjlERURQU1NJdUlhYjVFYWIySmx5NVdkLW9VVkFCSWJrbWFxTmgxMlNMSkRoaXRXOTZRb2RlYW9GbGNXb28xdmdUS0ZBT2NFMHZxVFVkQTdDWVVXS19LM0VUYnkwVEVUNW9mYnVVaklndkFES2FkZlFhTGpoR3NPUndWWFhoZVZGY3ZWdFRtVFVkd3liM05qMmphTGE4UVAtWTdhTHRVZFBhcjBwMGp6TEpncw?oc=5",
+   "fonte": "Google Notícias · STJ (O Antagonista)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 09:33",
+   "primeiro_ts": 1798288380.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (O Antagonista)": "26/12 09:33"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUJkYWVRekhhV1VUdjlERURQU1NJdUlhYjVFYWIySmx5NVdkLW9VVkFCSWJrbWFxTmgxMlNMSkRoaXRXOTZRb2RlYW9GbGNXb28xdmdUS0ZBT2NFMHZxVFVkQTdDWVVXS19LM0VUYnkwVEVUNW9mYnVVaklndkFES2FkZlFhTGpoR3NPUndWWFhoZVZGY3ZWdFRtVFVkd3liM05qMmphTGE4UVAtWTdhTHRVZFBhcjBwMGp6TEpncw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Férias CLT 2027: Venda de 10 Dias (0% IR/INSS), 13º Salário & Hora Extra + DSR | DATAX 3.0",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHRMUE9KT0Y0eTVzQ21OcE1xVUNwSnpCZEZ0eU9WOFEzc1hqY3FkYkJibXNyT1hqbzhDcE42QlA1NG5rTEk1UDFEaTJHLURTLTF5Y1FobTlxQTRuQml6SXZGM0hMcnRDTXhDX1JyZS1pUnhGdktJZkNpSl81VWpmYjAwMGpsSHp6QjJNeW9IUXBxRkJveFp1T0t2RFd6MDdtMUpkNElodm9wSTU1NHRFMFlQVQ?oc=5",
+   "fonte": "Google Notícias · STJ (PIRANOT)",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 05:50",
+   "primeiro_ts": 1798275000.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (PIRANOT)": "26/12 05:50",
+    "Google Notícias · cível (PIRANOT)": "26/12 05:50"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHRMUE9KT0Y0eTVzQ21OcE1xVUNwSnpCZEZ0eU9WOFEzc1hqY3FkYkJibXNyT1hqbzhDcE42QlA1NG5rTEk1UDFEaTJHLURTLTF5Y1FobTlxQTRuQml6SXZGM0hMcnRDTXhDX1JyZS1pUnhGdktJZkNpSl81VWpmYjAwMGpsSHp6QjJNeW9IUXBxRkJveFp1T0t2RFd6MDdtMUpkNElodm9wSTU1NHRFMFlQVQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Herdeiro pede a venda dos imóveis que divide com a família e o STJ afasta a exigência de registrar a partilha antes da ação",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUVXVzg2clU4ajU4aFpOZ2VXVl9IY0d5bDFPdWVPbHBfN2Z1ZVdQR3hhV0ZLVi16aXk5c0JNQVJXQWJSMkNyaTlNUUxCdVRpTU9UaVJ4WlBnaUhCNDR6WnlwcXhOQVFnWkt5Sndsa01rbUJKYTBRNnRxSGs3elJSVGl3?oc=5",
+   "fonte": "Google Notícias · STJ (Crusoé)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 6,
+   "primeiro": "26/12 09:39",
+   "primeiro_ts": 1798288740.0,
+   "visto_coleta": "26/12 14:30",
+   "fontes": {
+    "Google Notícias · STJ (Crusoé)": "26/12 09:39",
+    "Google Notícias · cível (Crusoé)": "26/12 09:39"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUVXVzg2clU4ajU4aFpOZ2VXVl9IY0d5bDFPdWVPbHBfN2Z1ZVdQR3hhV0ZLVi16aXk5c0JNQVJXQWJSMkNyaTlNUUxCdVRpTU9UaVJ4WlBnaUhCNDR6WnlwcXhOQVFnWkt5Sndsa01rbUJKYTBRNnRxSGs3elJSVGl3?oc=5"
+   ]
+  },
+  {
+   "titulo": "26.dez.2026 Juiz suspende execução de royalties de franquia sem garantia do juízo Magistrado considerou que os valores foram apurados unilateralmente pela franqueadora e que as constrições patrimoniais poderiam comprometer o funcionamento da unidade franqueada.",
+   "link": "https://www.migalhas.com.br/quentes/470990/juiz-suspende-execucao-de-royalties-de-franquia-sem-garantia-do-juizo",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [],
+   "nota": 5,
+   "primeiro": "26/12 15:10",
+   "primeiro_ts": 1798308656.3861294,
+   "visto_coleta": "26/12 15:10",
+   "fontes": {
+    "Migalhas": "26/12 15:10"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/470990/juiz-suspende-execucao-de-royalties-de-franquia-sem-garantia-do-juizo"
+   ]
+  },
+  {
+   "titulo": "Maçonaria suspende presidente de novo mesmo com decisão do \"mundo profano\"",
+   "link": "https://www.metropoles.com/colunas/grande-angular/maconaria-suspende-presidente-de-novo-mesmo-com-decisao-do-mundo-profano",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [],
+   "nota": 5,
+   "primeiro": "26/12 14:58",
+   "primeiro_ts": 1798307899.0,
+   "visto_coleta": "26/12 15:10",
+   "fontes": {
+    "Metrópoles": "26/12 14:58"
+   },
+   "links": [
+    "https://www.metropoles.com/colunas/grande-angular/maconaria-suspende-presidente-de-novo-mesmo-com-decisao-do-mundo-profano"
+   ]
+  },
+  {
+   "titulo": "CFOAB lamenta morte de Maria Nazareth Ferro Blasi, advogada com registro mais antigo em atuação em Santa Catarina",
+   "link": "http://www.oab.org.br/noticia/64995/cfoab-lamenta-morte-de-maria-nazareth-ferro-blasi-advogada-com-registro-mais-antigo-em-atuacao-em-santa-catarina",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [],
+   "nota": 5,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "OAB": "26/12 12:29"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/64995/cfoab-lamenta-morte-de-maria-nazareth-ferro-blasi-advogada-com-registro-mais-antigo-em-atuacao-em-santa-catarina"
+   ]
+  },
+  {
+   "titulo": "26.dez.2026 Morre, aos 92 anos, a advogada e jornalista Sílvia Pinto de Lara Resende Pioneira na advocacia e no jornalismo, foi consultora legislativa do Senado Federal e acompanhou de perto a história política de Brasília.",
+   "link": "https://www.migalhas.com.br/quentes/471207/morre-aos-92-anos-a-advogada-silvia-pinto-de-lara-resende",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "congresso"
+   ],
+   "nota": 5,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Migalhas": "26/12 12:29"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471207/morre-aos-92-anos-a-advogada-silvia-pinto-de-lara-resende"
+   ]
+  },
+  {
+   "titulo": "Filha tenta vender a casa do pai e cobrar aluguel da madrasta e descobre que, para o STJ, a viúva pode continuar morando no imóvel sem pagar",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONFlpaXJEZFJBaE5kSFBpZUFtY3NzcXhkT3A2RW5iYy1EZ2J4QTVaTFcwbFJwTlZtOUJSSWZ1bk80aHZtYjFVenFjNHM0aThzUUQtQ2xTTVRWU0xtRExCSWQyUnJkaTZQT3F1bGl2QUp4OVozVWRxc3VQaWthX1FGLTZpcUlMUldJSW5aanBzZzRrZUxuSngzenZ0djZkLVhEUl9kcVJGU3M5eHJnN2FlSWlPa1NfT1NMelRyMm5yU0hTUXRVODFGdUV6R0Y2dEM3TXJER01iVU9pbEdzeFFuWFlYWWhaVm1lM0dNQlVmUklGUVl1dlZUd3JaTDJmcG5sbGpJ?oc=5",
+   "fonte": "Google Notícias · STJ (Portal 6)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 5,
+   "primeiro": "26/12 02:15",
+   "primeiro_ts": 1798262134.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (Portal 6)": "26/12 02:15",
+    "Google Notícias · cível (Portal 6)": "26/12 02:15"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxONFlpaXJEZFJBaE5kSFBpZUFtY3NzcXhkT3A2RW5iYy1EZ2J4QTVaTFcwbFJwTlZtOUJSSWZ1bk80aHZtYjFVenFjNHM0aThzUUQtQ2xTTVRWU0xtRExCSWQyUnJkaTZQT3F1bGl2QUp4OVozVWRxc3VQaWthX1FGLTZpcUlMUldJSW5aanBzZzRrZUxuSngzenZ0djZkLVhEUl9kcVJGU3M5eHJnN2FlSWlPa1NfT1NMelRyMm5yU0hTUXRVODFGdUV6R0Y2dEM3TXJER01iVU9pbEdzeFFuWFlYWWhaVm1lM0dNQlVmUklGUVl1dlZUd3JaTDJmcG5sbGpJ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Carreta invade igreja, destrói salão principal e motorista é preso em MS; VÍDEO",
+   "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/25/carreta-invade-igreja-destroi-salao-principal-e-motorista-e-preso-em-ms-video.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 19:10",
+   "primeiro_ts": 1798236653.0,
+   "visto_coleta": "25/12 19:16",
+   "fontes": {
+    "G1": "25/12 19:10"
+   },
+   "links": [
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/25/carreta-invade-igreja-destroi-salao-principal-e-motorista-e-preso-em-ms-video.ghtml"
+   ]
+  },
+  {
+   "titulo": "Mulher aciona 'Botão do Pânico' após ameaça e ex-companheiro é preso em Palmas",
+   "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/25/mulher-aciona-botao-do-panico-apos-ameaca-e-ex-companheiro-e-preso-em-palmas.ghtml",
+   "fonte": "G1 · Tocantins",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "civel",
+    "penal"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 18:32",
+   "primeiro_ts": 1798234355.0,
+   "visto_coleta": "25/12 18:36",
+   "fontes": {
+    "G1 · Tocantins": "25/12 18:32",
+    "G1": "25/12 18:32"
+   },
+   "links": [
+    "https://g1.globo.com/to/tocantins/noticia/2026/12/25/mulher-aciona-botao-do-panico-apos-ameaca-e-ex-companheiro-e-preso-em-palmas.ghtml"
+   ]
+  },
+  {
+   "titulo": "Vizinho reclama de objetos lançados sobre seu imóvel e caso no STJ mostra quem pode responder sem identificar o apartamento",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bVl1VXUzS0NhMWc4VllqVlJWSjZuUWhrcEoxMTRIYi11VU5KZWVpc3lLUGVQU3ZUUGJkSVI1TGdvcnlfN0oyRWFIUzV3bnZOenhtZTVBOHFsbG5qa1RBVmxsM0ZyMlg4TWxPbk5DMHF3QVNnM0syUC1zNkRKVFk?oc=5",
+   "fonte": "Google Notícias · STJ (Crusoé)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 17:25",
+   "primeiro_ts": 1798230300.0,
+   "visto_coleta": "25/12 18:36",
+   "fontes": {
+    "Google Notícias · STJ (Crusoé)": "25/12 17:25",
+    "Google Notícias · cível (Crusoé)": "25/12 17:25"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bVl1VXUzS0NhMWc4VllqVlJWSjZuUWhrcEoxMTRIYi11VU5KZWVpc3lLUGVQU3ZUUGJkSVI1TGdvcnlfN0oyRWFIUzV3bnZOenhtZTVBOHFsbG5qa1RBVmxsM0ZyMlg4TWxPbk5DMHF3QVNnM0syUC1zNkRKVFk?oc=5"
+   ]
+  },
+  {
+   "titulo": "Mulher é agredida na frente dos filhos no Natal e suspeito é preso em Boa Vista",
+   "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/25/mulher-e-agredida-na-frente-dos-filhos-no-natal-e-suspeito-e-preso-em-boa-vista.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "penal"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 13:10",
+   "primeiro_ts": 1798215009.0,
+   "visto_coleta": "25/12 13:12",
+   "fontes": {
+    "G1": "25/12 13:10"
+   },
+   "links": [
+    "https://g1.globo.com/rr/roraima/noticia/2026/12/25/mulher-e-agredida-na-frente-dos-filhos-no-natal-e-suspeito-e-preso-em-boa-vista.ghtml",
+    "https://g1.globo.com/go/goias/noticia/2026/12/25/homem-mata-a-ex-na-frente-dos-filhos-na-vespera-de-natal-em-goias.ghtml",
+    "https://g1.globo.com/rr/roraima/noticia/2026/12/25/suspeito-de-matar-mulher-a-facadas-durante-comemoracao-de-natal-e-preso-em-flagrante-em-rr.ghtml",
+    "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/25/mulher-e-morta-pelo-namorado-no-interior-de-sp.ghtml"
+   ]
+  },
+  {
+   "titulo": "Idosa de 72 anos com pneumonia grave consegue leito de UTI em Palmas após intervenção da Justiça",
+   "link": "https://gazetadocerrado.com.br/tocantins/idosa-de-72-anos-com-pneumonia-grave-consegue-leito-de-uti-em-palmas-apos-intervencao-da-justica/",
+   "fonte": "Gazeta do Cerrado",
+   "oficial": false,
+   "areas": [
+    "tocantins"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 09:56",
+   "primeiro_ts": 1798203396.0,
+   "visto_coleta": "25/12 19:06",
+   "fontes": {
+    "Gazeta do Cerrado": "25/12 09:56",
+    "Google Notícias · Tocantins (Gazeta do Cerrado)": "25/12 09:56"
+   },
+   "links": [
+    "https://gazetadocerrado.com.br/tocantins/idosa-de-72-anos-com-pneumonia-grave-consegue-leito-de-uti-em-palmas-apos-intervencao-da-justica/",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNUhSak1kRHZMVmNSRm53NGV2emg5eFVWZEhodzV1dzhqdjQyd0R2Uk9FYnNKZC1FUFJKcTZicnFTLXBDdjVtU0s0MmZMcTJPbTJHZ19DTTFCOUlkQkJOVzlBcG82eFNRbGpZRHhhQkVVUzVBNDhlV2I4T010OFJ3UDE0VE5uTHp2d2dPSl9hWFFtRzBCNEswdC1zNHlwMzQyMlpObGxXWUlpU1F2VU5nRk1iMTg2QlF3dDJBSm53NVo2bmhtSHZFSWZNN3ZYZ1EtVWpYWA?oc=5",
+    "https://gazetadocerrado.com.br/tocantins/justica-determina-transferencia-de-idosa-com-pneumonia-grave-para-leito-de-uti-em-palmas/",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR0E1WmNrc1dTY2JjYktGWjNmUU5nR2hnY3ZhSjh3aXRsSFo3ZjgxZVhuZzEzaXJJYnp2UjFtUW5SdXJsTmkwVlhBUTdzUVdDT0ltaVdXeGdTWkNsbWY1dVJDckFQc0xTbUpwZ1VCaEhNenpsRWRxNjB4RmNoUVhxYmJodUVpZWxOZVZjbnNHcEpWbm9uQUlrTE5KdVNxV2NBM2ZkVE9xY3o4Y2o5ODMtQjJZcEd2YVBrRHQxS3hQOTNWYVBlLTlDb1Rn?oc=5"
+   ]
+  },
+  {
+   "titulo": "STJ nega soltar chefe de gabinete do TCE e manda Sejus verificar condições da penitenciária",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQW5odTlGNTluc2RwQVk5cldORTBDRGhRMEVZLUo2V3I0ZmdSckVJQ0tVNWtWUEpDZ2d2ZXMwLXdjZlc0N05ybE5nQXZ1LTdld0t0SkVPTzB0djg3dVlSNXVPVHJwMk5Td0pZQXpRZV95SHZ2aUpDTVl6aHVSMHVnSWM0LXlheDhUWnJ3UG5nV2MtcXhXR3NLSTVvSExHd2tfSmZxXzdyeGxnU29OTDRCS3hPcWFWVklMTzVVUVBMMl9jdUNGeWwwdnRB?oc=5",
+   "fonte": "Google Notícias · STJ (Repórter MT)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 09:38",
+   "primeiro_ts": 1798202280.0,
+   "visto_coleta": "25/12 13:32",
+   "fontes": {
+    "Google Notícias · STJ (VG Notícias)": "25/12 09:38",
+    "Google Notícias · STJ (Repórter MT)": "25/12 11:51",
+    "Google Notícias · cível (Repórter MT)": "25/12 11:51"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQW5odTlGNTluc2RwQVk5cldORTBDRGhRMEVZLUo2V3I0ZmdSckVJQ0tVNWtWUEpDZ2d2ZXMwLXdjZlc0N05ybE5nQXZ1LTdld0t0SkVPTzB0djg3dVlSNXVPVHJwMk5Td0pZQXpRZV95SHZ2aUpDTVl6aHVSMHVnSWM0LXlheDhUWnJ3UG5nV2MtcXhXR3NLSTVvSExHd2tfSmZxXzdyeGxnU29OTDRCS3hPcWFWVklMTzVVUVBMMl9jdUNGeWwwdnRB?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVlp1TXdQVkNORVlMdzQ4OUFKczZFQzBUWU5YUU52UGI1VVpiYnlGVnQxYk9peXJSaTJ6WmNYRTZLSmNDaFN4Vy1QYjBfUUdHV2NnbTJaYl9wMkp5c2I3cGI0MjFlbDBWYTVxa2FuRW1FZ2FTbEJpQm1PQ0VTRm1QNERRT0JyeVpwajFodmZraElBMWFhYmY1em1uNkV2RkR4OU9hZDhGZzRrMUhwQTQ1Mzc1b3RfV0tkcWRKY3huallVUGlLblpiaDBFMGJMSDJO?oc=5"
+   ]
+  },
+  {
+   "titulo": "Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml",
+   "fonte": "Folha · Poder",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "stf"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 23:00",
+   "primeiro_ts": 1798250400.0,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Folha · Poder": "25/12 23:00",
+    "Poder360": "26/12 11:14",
+    "CNN Brasil": "26/12 11:47"
+   },
+   "links": [
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml",
+    "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha/",
+    "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-stf-cai-para-40-positiva-e-de-26/"
+   ]
+  },
+  {
+   "titulo": "Empresa do Simples pode restituir ISS sem provar que assumiu encargo",
+   "link": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 08:23",
+   "primeiro_ts": 1798197793.0,
+   "visto_coleta": "25/12 13:12",
+   "fontes": {
+    "Conjur": "25/12 08:23",
+    "Google Notícias · STJ (O Cafezinho)": "26/12 11:45"
+   },
+   "links": [
+    "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcnp3LWRqM2VRWWFsUWxfYlE1V00zRkMxbFFtaWVlQXJuUXZBS3FuaXE2UnN0eEtjOHJKRkozbV80ZFQzN2g2Rzc1eG5uMk9MMDI3NFNaNUptUzVPX1RWZFAxazJaWjBSbFZnLWVTMUpRR0VOMXJHb0YxdVB5RzV3VVRvR01mbU9xTzk2UjR3bkdRMktTSWxZUC11QTFnV1lWbG5KNHhTbWg4dXBH0gGyAUFVX3lxTE93bFlKWHBPSGppLXpNOVJwUi14TTQzX1ptSXJmVHpyRVNhelFXakhVekZ5LUJuTG8tYTV5M3ZmT3BiZUpReE5Bd0cyWEU4N2JqN3dTTng3aThEd1l5d3JRV3BEUWtxNDkwbUZDUDRLVXZNWmtUT1BtRXEwOWIxd1V3YlZyRnFUdUNfRXNqNExkY1AxRWlQaTloVU9MTjdWMmVTSmd3NzQ4ZEdTOE45MEdvSGc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Polícia Federal indicia Sérgio Ricardo e mais cinco por crimes investigados na Operação Tomada de Contas",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXp4dnZtT1VhdVlWaHRyNF9HMVNzaWpmbDJpWHlMOUl4YldkNkV2RksteDk0ZHhzUUE0eUdKcFg5b0tEdDdTcHl2clhEc1FYTXFlb2h4R0M3Mm9ITmZ6REl6b291VmFTSHV5WXpRTVpScjYyelNNRHgwcVR3Q0w5WlZrYjJfV2sxRlhPSXlrQTNjNXl6b0VIcC15anRaSlVkcGpncDVCb2UyQmJTSXBRZDFjLTlXV0hJNEZJX2liUmlfX1hsTEE?oc=5",
+   "fonte": "Google Notícias · STJ (O Livre)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 5,
+   "primeiro": "25/12 16:00",
+   "primeiro_ts": 1798225200.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "Google Notícias · STJ (O Livre)": "25/12 16:00",
+    "Google Notícias · STJ (Veja Bem MT)": "25/12 21:08",
+    "Google Notícias · STJ (Olhar Direto)": "26/12 12:42"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXp4dnZtT1VhdVlWaHRyNF9HMVNzaWpmbDJpWHlMOUl4YldkNkV2RksteDk0ZHhzUUE0eUdKcFg5b0tEdDdTcHl2clhEc1FYTXFlb2h4R0M3Mm9ITmZ6REl6b291VmFTSHV5WXpRTVpScjYyelNNRHgwcVR3Q0w5WlZrYjJfV2sxRlhPSXlrQTNjNXl6b0VIcC15anRaSlVkcGpncDVCb2UyQmJTSXBRZDFjLTlXV0hJNEZJX2liUmlfX1hsTEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTAxX1JTWEswbjJNdWtCbEdBOVk4Y2YyWGR0M2JCQUktbU1wUVVhZTAyQTlTS1l2M211WllBZnRXOWZVOWtMaXlwZ2FCcXdJMjRTREZkeUhMa0llX2x3MUxEWFFYTkpZYjVPRnZsR1hDVDhGWTl0cTlkaUNvNHFVNG5rcGRNS043Y01yZkR3VnVncndhRWRJbXA0UV94a0pHUW9BY1dFR1VDXzlnc2k0MjJWdjExRF82WFNr?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDRSSnAtbk9XQkltSWtaMUNwSE9OUHJOcFBPZXBaRDVnZzI2WXBOQmp0S1gxRVVZUDZvQnVNR2hlcm5jVnk2ZkJYeFR5a1RGNjZyU1ktc3JPWWRNUHNVTGhkTW15OExfdEhfdHQwMzFqS293RkJRS090VVlIU29nOFRfMFhKM29SVzNuN1d0Z19EQ3BYYTFLRWNzWQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Quatro crianças são encontradas sozinhas em apartamento por vários dias em Porto Velho; mãe é presa",
+   "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/26/criancas-sao-encontradas-sozinhas-em-apartamento-por-varios-dias-em-ro-mae-e-presa.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 13:15",
+   "primeiro_ts": 1798301736.0,
+   "visto_coleta": "26/12 13:29",
+   "fontes": {
+    "G1": "26/12 13:15"
+   },
+   "links": [
+    "https://g1.globo.com/ro/rondonia/noticia/2026/12/26/criancas-sao-encontradas-sozinhas-em-apartamento-por-varios-dias-em-ro-mae-e-presa.ghtml"
+   ]
+  },
+  {
+   "titulo": "Operação da Polícia Militar tem reforço aéreo e apreende granadas em Volta Redonda",
+   "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/26/operacao-da-policia-militar-tem-reforco-aereo-e-apreende-granadas-em-volta-redonda.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 13:03",
+   "primeiro_ts": 1798301001.0,
+   "visto_coleta": "26/12 13:09",
+   "fontes": {
+    "G1": "26/12 13:03"
+   },
+   "links": [
+    "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/26/operacao-da-policia-militar-tem-reforco-aereo-e-apreende-granadas-em-volta-redonda.ghtml"
+   ]
+  },
+  {
+   "titulo": "Operação na Terra Yanomami destrói motores, balsa e causa prejuízo de R$ 4,5 milhões ao garimpo ilegal em RR",
+   "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/operacao-na-terra-yanomami-destroi-motores-balsa-e-causa-prejuizo-de-r-45-milhoes-ao-garimpo-ilegal-em-rr.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 12:52",
+   "primeiro_ts": 1798300351.0,
+   "visto_coleta": "26/12 12:59",
+   "fontes": {
+    "G1": "26/12 12:52"
+   },
+   "links": [
+    "https://g1.globo.com/rr/roraima/noticia/2026/12/26/operacao-na-terra-yanomami-destroi-motores-balsa-e-causa-prejuizo-de-r-45-milhoes-ao-garimpo-ilegal-em-rr.ghtml"
+   ]
+  },
+  {
+   "titulo": "Homem é preso suspeito de tentar matar o irmão com golpes de enxada e foice em Pedras de Maria da Cruz",
+   "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/26/homem-e-preso-suspeito-de-tentar-matar-o-irmao-com-golpes-de-enxada-e-foice-em-pedras-de-maria-da-cruz.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 12:58",
+   "primeiro_ts": 1798300711.0,
+   "visto_coleta": "26/12 13:09",
+   "fontes": {
+    "G1": "26/12 12:58"
+   },
+   "links": [
+    "https://g1.globo.com/mg/grande-minas/noticia/2026/12/26/homem-e-preso-suspeito-de-tentar-matar-o-irmao-com-golpes-de-enxada-e-foice-em-pedras-de-maria-da-cruz.ghtml"
+   ]
+  },
+  {
+   "titulo": "Homem é preso no Natal suspeito de estuprar adolescente de 13 anos no extremo sul da Bahia",
+   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/homem-preso-na-bahia.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 12:43",
+   "primeiro_ts": 1798299832.0,
+   "visto_coleta": "26/12 12:49",
+   "fontes": {
+    "G1": "26/12 12:43"
+   },
+   "links": [
+    "https://g1.globo.com/ba/bahia/noticia/2026/12/26/homem-preso-na-bahia.ghtml",
+    "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/26/homem-de-31-anos-e-morto-a-facadas-na-noite-de-natal-em-birigui-suspeito-foi-preso.ghtml",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/26/adolescente-de-16-anos-e-morta-com-golpe-de-canivete-no-natal-e-marido-e-preso-em-ms.ghtml"
+   ]
+  },
+  {
+   "titulo": "Cão policial Muralha morre durante queima de fogos de artifício em Belém",
+   "link": "https://g1.globo.com/pa/para/noticia/2026/12/26/cao-policial-muralha-morre-durante-queima-de-fogos-de-artificio-em-belem.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 12:33",
+   "primeiro_ts": 1798299206.0,
+   "visto_coleta": "26/12 12:39",
+   "fontes": {
+    "G1": "26/12 12:33"
+   },
+   "links": [
+    "https://g1.globo.com/pa/para/noticia/2026/12/26/cao-policial-muralha-morre-durante-queima-de-fogos-de-artificio-em-belem.ghtml"
+   ]
+  },
+  {
+   "titulo": "26.dez.2026 TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
+   "link": "https://www.migalhas.com.br/quentes/470463/trf-4-contribuicao-individual-ao-inss-nao-afasta-salario-maternidade",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Migalhas": "26/12 12:29"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/470463/trf-4-contribuicao-individual-ao-inss-nao-afasta-salario-maternidade"
+   ]
+  },
+  {
+   "titulo": "O indulto de Natal e a pena que o juiz não aplicou",
+   "link": "https://conexaoto.com.br/2026/12/24/o-indulto-de-natal-e-a-pena-que-o-juiz-nao-aplicou",
+   "fonte": "Conexão Tocantins",
+   "oficial": false,
+   "areas": [],
+   "nota": 4,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conexão Tocantins": "26/12 12:29"
+   },
+   "links": [
+    "https://conexaoto.com.br/2026/12/24/o-indulto-de-natal-e-a-pena-que-o-juiz-nao-aplicou"
+   ]
+  },
+  {
+   "titulo": "Prefeitura define 1º de janeiro como nova data para adesão à Aposentadoria Incentivada",
+   "link": "https://conexaoto.com.br/2026/12/23/prefeitura-define-1o-de-janeiro-como-nova-data-para-adesao-a-aposentadoria-incentivada",
+   "fonte": "Conexão Tocantins",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 4,
+   "primeiro": "26/12 12:29",
+   "primeiro_ts": 1798298941.201239,
+   "visto_coleta": "26/12 12:29",
+   "fontes": {
+    "Conexão Tocantins": "26/12 12:29"
+   },
+   "links": [
+    "https://conexaoto.com.br/2026/12/23/prefeitura-define-1o-de-janeiro-como-nova-data-para-adesao-a-aposentadoria-incentivada"
+   ]
+  }
+ ]
+}
