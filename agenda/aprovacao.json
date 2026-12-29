@@ -354,6 +354,18 @@
    "impressao": "dae06cb232606c87a6b397be2f7b9a53f9d807aa0646b140ce7d3fae09a8b6d8",
    "por": "agente da ronda",
    "em": "2026-12-26T10:17:22Z"
+  },
+  "2026-12-29-0900-feed-stj850": {
+   "sha": "97f920e8b21aa2c8aef848544a5d1affcf84e338",
+   "impressao": "7b2ef846f399b988b007d3f951044c52c1ecf2fedfa2710a3327276e0282db8f",
+   "por": "agente da ronda",
+   "em": "2026-12-29T10:17:13Z"
+  },
+  "2026-12-29-0905-story-fachin": {
+   "sha": "97f920e8b21aa2c8aef848544a5d1affcf84e338",
+   "impressao": "8a02987883700dbca745c5a321847bb445556c2b520625d8a12b1749de5f755b",
+   "por": "agente da ronda",
+   "em": "2026-12-29T10:17:13Z"
   }
  }
 }
