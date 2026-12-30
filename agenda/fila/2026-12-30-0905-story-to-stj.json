@@ -2,10 +2,9 @@
  "tipo": "story",
  "quando": "2026-12-30T12:05:00Z",
  "expira": "2026-12-30T18:00:00Z",
- "sha": "a2f4d1a9816354a29ddc235e86ae597655f8a30b",
+ "sha": "468933845da84ac1dca414c772749471ade7b4bf",
  "pasta": "2026-12-30/feed",
  "imagens": [
-  "to-stj-desembargadoras-story.jpg"
- ],
- "segurar": "revisor: Terceira foto (direita): não foi possível confirmar que é da desembargadora Jacqueline Adorno; só há a legenda coletiva da montagem da imprensa. O retrato oficial com o nome dela no TJTO (https://www.tjto.jus.br/institucional/magistratura/desembargadores/perfil-desembargadora-jacqueline-adorno) é outra foto (toga, cabelo solto). Trocar pelo retrato oficial do TJTO e ajustar o crédito.; Ajuste: rostos começam acima de y 250 (ficam sob o cabeçalho do story) e o crédito está em y 1860, abaixo da zona segura de 1550."
+  "to-stj-desembargadoras-v2-story.jpg"
+ ]
 }
