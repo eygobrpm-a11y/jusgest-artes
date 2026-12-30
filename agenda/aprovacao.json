@@ -360,6 +360,18 @@
    "impressao": "8a02987883700dbca745c5a321847bb445556c2b520625d8a12b1749de5f755b",
    "por": "agente da ronda",
    "em": "2026-12-29T10:17:13Z"
+  },
+  "2026-12-30-0900-feed-cnpj-prazo": {
+   "sha": "a2f4d1a9816354a29ddc235e86ae597655f8a30b",
+   "impressao": "48a1fb745967d1b0ed5e7fade8b77cf66c9118e0b1c4bd093e75b6e4872abe52",
+   "por": "agente da ronda",
+   "em": "2026-12-30T10:21:59Z"
+  },
+  "2027-01-05-1700-2d-reforma-honorario": {
+   "sha": "9d05cdf33a28d1fda93cc67c467ec2ffcb197f45",
+   "impressao": "b571a08b920b871453b0bfd39a2ebc42c532c972c0635507d32af9f06b09deb2",
+   "por": "thread Revisar tudo antes de publicar",
+   "em": "2026-12-23T02:16:18Z"
   }
  }
 }
