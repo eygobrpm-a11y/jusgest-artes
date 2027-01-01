@@ -1,0 +1,10 @@
+{
+ "tipo": "story",
+ "quando": "2027-01-01T12:05:00Z",
+ "expira": "2027-01-01T20:00:00Z",
+ "sha": "f2aa53cd0f4480ba2b1615c7bd50b8f51c59ce41",
+ "pasta": "2027-01-01/feed",
+ "imagens": [
+  "fux-turmas-story.jpg"
+ ]
+}
