@@ -390,6 +390,18 @@
    "impressao": "cc01a0b397261245b9564c965124d96d81b1f36f3431037fb9fafafc17f21c87",
    "por": "agente da ronda",
    "em": "2026-12-31T10:20:49Z"
+  },
+  "2027-01-01-0900-feed-teto-juizado": {
+   "sha": "f2aa53cd0f4480ba2b1615c7bd50b8f51c59ce41",
+   "impressao": "671a6f18c13fb67d060cc92cb06ea5046e564fca88fb156cf066f06acc606806",
+   "por": "agente da ronda",
+   "em": "2027-01-01T10:16:17Z"
+  },
+  "2027-01-01-0905-story-fux-turmas": {
+   "sha": "f2aa53cd0f4480ba2b1615c7bd50b8f51c59ce41",
+   "impressao": "a8e83d11d1994c1b51e1f981ff4239dcb9d29a2e83c8fa844e44d59092476797",
+   "por": "agente da ronda",
+   "em": "2027-01-01T10:15:49Z"
   }
  }
 }
