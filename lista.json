@@ -1,0 +1,1656 @@
+{
+ "atualizado": "02/01 14:18",
+ "atualizado_ts": 1798910288.663209,
+ "erros": [
+  "STF: HTTP Error 403: Forbidden",
+  "TJTO: HTTP Error 403: Forbidden"
+ ],
+ "itens_por_fonte": {
+  "STJ": 104,
+  "STF": 0,
+  "TJTO": 0,
+  "OAB": 10,
+  "Senado": 15,
+  "Câmara": 20,
+  "Câmara · Direito e Justiça": 10,
+  "Agência Brasil · Justiça": 10,
+  "Agência Brasil": 10,
+  "Migalhas": 10,
+  "Conjur": 10,
+  "JOTA": 25,
+  "G1": 100,
+  "G1 · Política": 100,
+  "G1 · Economia": 100,
+  "Folha · Poder": 100,
+  "Folha · Cotidiano": 100,
+  "Estadão · Política": 20,
+  "Poder360": 10,
+  "Metrópoles": 20,
+  "CNN Brasil": 60,
+  "Jovem Pan": 10,
+  "G1 · Tocantins": 100,
+  "Conexão Tocantins": 40,
+  "Gazeta do Cerrado": 10,
+  "Atitude Tocantins": 10
+ },
+ "fatos": [
+  {
+   "titulo": "Vitória da OAB: sancionada lei que garante sustentação oral em habeas corpus",
+   "link": "http://www.oab.org.br/noticia/65003/vitoria-da-oab-sancionada-lei-que-garante-sustentacao-oral-em-habeas-corpus",
+   "fonte": "OAB",
+   "oficial": true,
+   "areas": [
+    "congresso"
+   ],
+   "nota": 17,
+   "primeiro": "02/01 12:57",
+   "primeiro_ts": 1798905440.5638082,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "OAB": "02/01 12:57",
+    "Conexão Tocantins": "02/01 12:57"
+   },
+   "links": [
+    "http://www.oab.org.br/noticia/65003/vitoria-da-oab-sancionada-lei-que-garante-sustentacao-oral-em-habeas-corpus",
+    "https://conexaoto.com.br/2026/12/29/por-iniciativa-de-dorinha-sustentacao-oral-no-julgamento-de-habeas-corpus-passa-a-ser-assegurada-pelo-cpp"
+   ]
+  },
+  {
+   "titulo": "Fachin quer reunião de comissão para mudar regimento sobre liminares",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/fachin-quer-reuniao-de-comissao-para-mudar-regimento-sobre-liminares",
+   "fonte": "Agência Brasil · Justiça",
+   "oficial": true,
+   "areas": [
+    "stf"
+   ],
+   "nota": 11,
+   "primeiro": "02/01 09:46",
+   "primeiro_ts": 1798894007.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "CNN Brasil": "02/01 09:46",
+    "G1 · Política": "02/01 09:47",
+    "Jovem Pan": "02/01 10:46",
+    "Conjur": "02/01 11:45",
+    "Agência Brasil · Justiça": "02/01 11:54",
+    "Metrópoles": "02/01 12:17",
+    "Folha · Poder": "02/01 12:33"
+   },
+   "links": [
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/fachin-quer-reuniao-de-comissao-para-mudar-regimento-sobre-liminares",
+    "https://conjur.com.br/2027-jan-02/fachin-sugere-reuniao-para-discutir-propostas-de-alteracao-do-regimento/",
+    "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/proposta-de-fux-divide-stf-e-fachin-quer-reuniao-para-debater-mundancas-no-regimento.shtml",
+    "https://www.metropoles.com/colunas/manoela-alcantara/fachin-quer-reuniao-com-moraes-kassio-e-fux-sobre-mudancas-em-regimento",
+    "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/"
+   ]
+  },
+  {
+   "titulo": "Presidente do STJ nega liberdade a advogado preso em esquema de tráfico de maconha em sofás",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaWpjVnhNNmJZOUhGQ3ZOU2NTaUdScXN4blFCZzhlRTc1QUNQQzM0MEJxZE9PNjM5bzRONk5Rb0VkU3VXOXFBeXpmVFo3Wl91WjlLU2pkaGhNX3VWUTRNYXluVEJiT3R1d0Y4b0gtc0lBWl9DbEhBLVVSOGpRNld2NHhXQjJzM2dFTGJIeWs5Yk5ZaUlYck1yTFV4UTF6WHJ0OWc0QUpYYTZ5Ym1ud2VKcXU3emlpRDZCSkMyeGxPVzRndGM4SzlQUTluNE5rd2dVeG1DTktLb01DZDllcHhnOXM2LXVVMDdCNlctelFoYw?oc=5",
+   "fonte": "Google Notícias · STJ (Estadão)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 11,
+   "primeiro": "02/01 06:44",
+   "primeiro_ts": 1798883040.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Tribuna do Norte)": "02/01 06:44",
+    "Google Notícias · STJ (Diário Político)": "02/01 09:31",
+    "Google Notícias · STJ (Estadão)": "02/01 12:04"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaWpjVnhNNmJZOUhGQ3ZOU2NTaUdScXN4blFCZzhlRTc1QUNQQzM0MEJxZE9PNjM5bzRONk5Rb0VkU3VXOXFBeXpmVFo3Wl91WjlLU2pkaGhNX3VWUTRNYXluVEJiT3R1d0Y4b0gtc0lBWl9DbEhBLVVSOGpRNld2NHhXQjJzM2dFTGJIeWs5Yk5ZaUlYck1yTFV4UTF6WHJ0OWc0QUpYYTZ5Ym1ud2VKcXU3emlpRDZCSkMyeGxPVzRndGM4SzlQUTluNE5rd2dVeG1DTktLb01DZDllcHhnOXM2LXVVMDdCNlctelFoYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUtQSXhmS1FwVXFZRGY3RzhlODBIbGY4TkFxLWFDaXk5M0FHUGp4TnExNDE1a3pvamlDU2tJRXpwZjU4LS1JVktmdnlZTzlBYWxnbjBEU2NwaFdadWcyN0paQTdoLWdEaFZrNlpTRC1oU1U0cFhtTDdLaEctM0Jjc1I2Q1YxOEJYVzcyODVCSUVzNGtKQWxKcV9jTUtzWjdDdGpPalJia3lMOHJ0Z29mVEQwQnFzem9YUG1pRkh6dnF2WUdIRGJjSjZiWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkxYelNfdS0wMXRyMU1ELTRUYm9tazRsOWo1TDlEWVpoOXhsM2ViNDFiQ1c2QTZ2RGU2bTNLdXp6YnpxQzhxZGdjUGxVQjZOQlBuMU93alB1b2l3TDVZOGpnbG40LVR3MS16bk1ZeWRqMTRKYWNZSkF1WjNQNjQ2UFZaQ1JNNU11MmRYLWhOZ2ZHcXAtYXNtLUxGbEkwUmFMajVVOTZITF9Pam9kRmhQVE9oYUJqOS1Oems5ODBvZ1JDb1AtNmFMVTVkMm91Zw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Brasil condena novos ataques dos EUA e de Israel contra o Irã",
+   "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2027-01/brasil-condena-novos-ataques-dos-eua-e-de-israel-contra-o-ira",
+   "fonte": "Agência Brasil",
+   "oficial": true,
+   "areas": [],
+   "nota": 11,
+   "primeiro": "02/01 11:45",
+   "primeiro_ts": 1798901143.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "CNN Brasil": "02/01 11:45",
+    "Jovem Pan": "02/01 11:48",
+    "G1": "02/01 11:50",
+    "G1 · Política": "02/01 11:50",
+    "Agência Brasil": "02/01 12:49"
+   },
+   "links": [
+    "https://g1.globo.com/politica/noticia/2027/01/02/brasil-condena-retomada-de-ataques-dos-eua-ao-ira-violacao-ao-direito-internacional.ghtml",
+    "https://www.cnnbrasil.com.br/politica/brasil-condena-ataques-dos-eua-e-israel-contra-ira-e-diz-que-nao-ha-solucao-militar-para-o-conflito/",
+    "https://jovempan.com.br/politica/brasil-condena-ataques-dos-eua-e-de-israel-contra-o-ira-flagrante-violacao-ao-direito-internacional/",
+    "https://www.cnnbrasil.com.br/internacional/cuba-condena-ataques-de-eua-e-israel-ao-ira-voltam-a-levar-morte-e-destruicao/",
+    "https://agenciabrasil.ebc.com.br/internacional/noticia/2027-01/brasil-condena-novos-ataques-dos-eua-e-de-israel-contra-o-ira"
+   ]
+  },
+  {
+   "titulo": "1.jan.2027 Novo modelo de custas do STJ começa a valer hoje; saiba como calcular Sistemática considera a natureza das ações e seu conteúdo econômico para definir os valores cobrados.",
+   "link": "https://www.migalhas.com.br/quentes/471391/novo-modelo-de-custas-do-stj-comeca-a-valer-hoje-saiba-como-calcular",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 10,
+   "primeiro": "01/01 10:07",
+   "primeiro_ts": 1798808820.0,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "Google Notícias · STJ (Migalhas)": "01/01 10:07",
+    "Conjur": "01/01 13:45",
+    "Google Notícias · STJ (Consultor Jurídico)": "01/01 13:45",
+    "Migalhas": "01/01 14:03"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471391/novo-modelo-de-custas-do-stj-comeca-a-valer-hoje-saiba-como-calcular",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEVYdlFkYTQwS2ptTTFMelI1b1lIUmwtc3J6NHVmSmRWTjBBOFlrdFRBTTNMYlg1MVJwWGZranpHcEo2aUNKSXB0WGNJNXB3NUpwY2RiMWc5Rm5hSXpOMVBzYlMyeGtOZ2hTWmVFVy1nVzdNQktacFhnUmR3cFdLTUZTdUdrNnJnbFJoNmVQRnpmWVlmNGNYZm8yTTVEa21uLVUxRFFtREUzTlJsTnFMWQ?oc=5",
+    "https://conjur.com.br/2027-jan-01/novas-custas-comecam-a-valer-no-stj-veja-como-calcular-e-fazer-o-pagamento/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnBjNmc3dTZoc3JLc0Ztd3dwZVF4V1hEcXVIYjVJbjUyV1M1LThsSC1LeVRMVUZ4bWNDQTJBRS1zcEl2TTNodmVSYjlId250MHhQU2xDNlE4RWRfRzU0YzY5Q0pPZjVTdzJndkFxOGNGa1ZqRXJlNGM1aW96VC0xT1BIdVQ1bTlKdUkyM3FvRmNvcHlnOXQ3dlBIRnl1Szk2NFJ1ZTh0UU5INWswVUE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Mulher é enforcada, agredida com socos e arremessada contra carro por companheiro no TO; VÍDEO",
+   "link": "https://g1.globo.com/to/tocantins/noticia/2027/01/02/mulher-e-enforcada-agredida-com-socos-e-arremessada-contra-carro-por-companheiro-no-to-video.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "penal"
+   ],
+   "nota": 10,
+   "primeiro": "02/01 11:34",
+   "primeiro_ts": 1798900452.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 11:34",
+    "G1 · Tocantins": "02/01 11:34"
+   },
+   "links": [
+    "https://g1.globo.com/to/tocantins/noticia/2027/01/02/mulher-e-enforcada-agredida-com-socos-e-arremessada-contra-carro-por-companheiro-no-to-video.ghtml"
+   ]
+  },
+  {
+   "titulo": "2.jan.2027 TST: Caixa indenizará bancário por corte de horas extras reconhecidas em juízo 6ª turma do TST aplicou tese vinculante segundo a qual o reconhecimento judicial do trabalho extraordinário não afasta indenização por sua supressão.",
+   "link": "https://www.migalhas.com.br/quentes/470769/tst-caixa-indenizara-por-corte-de-horas-extras-reconhecidas-em-juizo",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 9,
+   "primeiro": "02/01 07:07",
+   "primeiro_ts": 1798884439.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Google Notícias · cível (Migalhas)": "02/01 07:07",
+    "Migalhas": "02/01 12:57"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/470769/tst-caixa-indenizara-por-corte-de-horas-extras-reconhecidas-em-juizo",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUG1URVhsOHpWM3l3RXM5VXZibXNsX240NTFRZVBuZ01Ia3RlTVZCa1ZxVlZoeEM4NjF5Q0F6OXpXcEFJay1SX2t2eVl4MXV4SHJxZDVndUdNYzlGRXV4eV9US1pxS3ZMNWNoQWFyM19Hc0xtVVNtNVd5YzFYOUExQkJNZ2h4VlVrQzJ1cEVXM2g5YmRtVkEzWnVzUDVMVldROFhGSkpSYjhwMXBPYTBOSA?oc=5"
+   ]
+  },
+  {
+   "titulo": "STJ autoriza mulher a interromper gestação de feto com Síndrome de Edwards",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/stj-autoriza-mulher-a-interromper-gestacao-de-feto-com-sindrome-de-edwards",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 9,
+   "primeiro": "01/01 15:04",
+   "primeiro_ts": 1798826640.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Google Notícias · STJ (Diário do Centro do Mundo)": "01/01 15:04",
+    "Google Notícias · STJ (Instagram)": "01/01 22:00",
+    "Google Notícias · STJ (Portal 98 FM Natal)": "02/01 08:45",
+    "Google Notícias · STJ (Metrópoles)": "02/01 11:53",
+    "Metrópoles": "02/01 11:53",
+    "Google Notícias · STJ (PAIPEE -)": "02/01 12:58"
+   },
+   "links": [
+    "https://www.metropoles.com/colunas/manoela-alcantara/stj-autoriza-mulher-a-interromper-gestacao-de-feto-com-sindrome-de-edwards",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2tvM3ByTFhVTDhGeWEtZElhOHpDWndFQzlXY0hlOHRrdW9sTEt6UDFBVVc4RUVLanNpc09jUl8zWUZwczlSN0paQUZhMGU5WmZvdEdSZHZLc3FzdHJBT2tnSy1hVXhiZXhKdE9xUzZKWWpwS0NtcUN3WG5BUi1YbVZUUjVYZ3ZqRjB3TlVfR2d5TzZiSGx0Z2JhOFZQY29RSXR6c1A4bGx6dmp5amxWU01zb3JCRHlKaUhpT3FtWFA1V0dYZGc?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWXBMa1E0RWZxajZSaUxlZWxKamF5VDk5dG9VYm0xMUtIYThFV05hN1NqWEJuam52anF3aFl1LU5CQmtybldKSVZfR2ZrSmxrdUNjWDFrYXd5Y0piSW9GTS0xOFZtWW5rQ1FaUGZKNXZSeUZaQ3RPYnZNNnM1Z1ZGNkl1NGlId3ZUQUhBVWVhWk1DNVFIV3pXRzk2aE5PNG5uUzdock13clBWRjhMOVFXLXVOam1TM3YtTHEzUTk2aHZ3T0xoM244bzl0ZVdqNDhmVHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTLUw5VzVvY0RVZFlPLV9xMGcxSk9BanFpR2VKRUNua3VSTXN2cmZPdVBMeTJSNm4zRTB3UENjYVBMYnVVOXpXVnlJRzVZZVNWTHc?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVEdRdV8zckdkT0U5aFZVdmZMUWNoSDFsYmxacjRsVFdFUE9rdnc1SFVoMzEzR1gxaHd3SElMY3NJUTlqdF9oalJzalRQT0lyQjJGaS11b1RMMEVfUWlhakFfeTI0Y0xFWVotMW51VEw1ZHcwSHd3YW5hcTE5Y2lCR1BOSllrNDF6SDlPSG14dlg2bmlhbnJreUl5ZUtoMjF4aklBQi15alZpOUZDS2IzX0tmNUdITFFOc0tUWVFzWVdmLXNUVGc?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVFZUU9JcFRzWGVPcEVITEV5WG9PVm4taTVjaDlFNGF4T3pvSng4cXZWMFlheG04NXNBUVY3RVdBdG9hVkE3RjR3WGY2blBxamdTMDNVYlRJR3lIczJVaXRmY2lqQm40NDVUOE5ySHNIMndkZzFFYjJBZkpwZUFpQkJ2YmZMSkN4Y3hrTUJYekhmT3hScFlnd0NuOHViQUk3NEpDNXJJNG5ueU5u?oc=5"
+   ]
+  },
+  {
+   "titulo": "Órgãos cobram na Justiça que governo do Tocantins pague repasses obrigatórios; entenda",
+   "link": "https://g1.globo.com/to/tocantins/noticia/2027/01/01/orgaos-cobram-na-justica-que-governo-do-tocantins-pague-repasses-obrigatorios-entenda.ghtml",
+   "fonte": "G1 · Tocantins",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "civel"
+   ],
+   "nota": 9,
+   "primeiro": "01/01 20:22",
+   "primeiro_ts": 1798845771.0,
+   "visto_coleta": "01/01 20:27",
+   "fontes": {
+    "G1 · Tocantins": "01/01 20:22",
+    "G1": "01/01 20:22",
+    "Google Notícias · Tocantins (G1)": "01/01 20:22",
+    "Google Notícias · Tocantins (Jornal Primeira Página)": "02/01 10:23"
+   },
+   "links": [
+    "https://g1.globo.com/to/tocantins/noticia/2027/01/01/orgaos-cobram-na-justica-que-governo-do-tocantins-pague-repasses-obrigatorios-entenda.ghtml",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVUVYbmtIYXAyTFo2WHVONVBUZUsxZDZuM2pfZEU1a2dQRmd1MUNFcmtEeXNlMy13dFNHWUNaLXJ4bndCZlZ3Z0NLU3hybnFDVEZ0c2JlYTVtaFBhcFpCaTJ0Rko5TDVGaWhmaERzNjVXNDRlM0ZuU013UHJFVE02OVpndUF1TlozbjJDN2FMS2doWXRkYUJzTHRDdVVRYjJWVEJKNEtveXRMcnk4T3VyOWU5Q0gyaFhYNU9PVEN4bzZIOHFrTjFCS2VPX1RQZmVoWFR2TEpkYU5VdzVJ0gHrAUFVX3lxTFB1d3l6VlM5OVQ5REtNVUtSRzJvaTVFbHFwZTNhMk1aeXcya3ZjekJmOVJGc1NyYTJHbUZmdmlWNWpHUk9qdHBVQi1XMnY3MThVb2YxLWp5MzlCOTVqMFVhQ1lCWV93V1VKdHRDVnpHVVU3bW1sWE9aUk4tS3dIeVFSbC1RcnpteldqZFh6ZXNxSk9EQW5tNDQzVHRXU1Y4OUJlQnktckpGcWwzLVVicUMzUjN0aGtaMEF0S3h5VTVmZnNwQjE5dVRkTTR0ckJJbmFSYjlyXzQxeThVR3doWkJ6eWVoUktrQ0lIV0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVkJnOHdMOEhpYzhjVFNIeDh5SWNJTEtSQVJ3aUZJbENhT1RWRjJlVGhkUkVCc2R1cjA3MFFRMVdVb3k3S0RLYW1Ic01DYTlnckZFa1pwVmdYUk1jM0JzWWp5NEVVRUJyR195LVBXNXZ0bnB0SFUyUjhiQ1Q4Z183NGJlQjFnVnBwcmRBVl9OVHU5UTRSOEFtdWQ3ZXRlcHJ4Mk5IRUFBM01NYldGZHVPMTlPclQwWU1ibWFEbVRDekhBbEtZUndfLUh30gHPAUFVX3lxTFBVZnVJdTBVQ2xITXF2eFRLZzhFQ09vTWZScWFlSkFqbkRXWlJoaDNzQ0pLb0R2RmdYR2YteXVFeUdINnNEYkVIYlBKMkRjVVhURVpfVnNsOTloM1gwSk01eDZhaE0tbk1nbVZoWmJrMENVZ3h3dDZSaWVwNGpWR3NPWTA1VS1pS0ZyeUlKRS1QaWI0bHJpc3pQaC1majAwa2hxcDFuVmMyRzZUMGM0bl81elM3NHlEVW52TjhxclA4U1dJbWtQbGEwcWpPME1Tcw?oc=5"
+   ]
+  },
+  {
+   "titulo": "SEM PIX: Justiça do Tocantins determina que BRB libere movimentação do salário de servidora em até 24 horas; banco poderá pagar multa de R$ 500 por dia",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPc3l4bG9DZEdITkdHaE5URlBXMnZueVVmQzlnOHVwZkE1UlNXY2t0NU8xVVdNUzB4MGtnQnU3QnlHMU1ZNFZleExWT29YamtienpEU2tlS2Q4bEV4cXJPSi1lSGRwSWxoM21aZFVqbXZVOE1MV2pWRURLV19JSld3Rk5IcXVOc19fUVRzbGhZMzBsSWd5X1ZDZVpIZ1hOZVIwR2ZONS15RjlEOWJJYzV5dkVNTFRPQlpnWjA2cFR2d2lsdHY5dzduNFQwcUFDUkstOWR3aWxTblRTQThGTnRvbWNXUVZNblV1Xzh2Z1c0cEtVRklONl9zQUpQVHZDRmN4cDA0ZkktLWlrRnlXSjhnUjA0UWFPaTNFU2RvQWZQRG0zWDFoTWg0UlFvUQ?oc=5",
+   "fonte": "Google Notícias · cível (Sou de Palmas)",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "civel"
+   ],
+   "nota": 9,
+   "primeiro": "01/01 16:32",
+   "primeiro_ts": 1798831922.0,
+   "visto_coleta": "01/01 17:05",
+   "fontes": {
+    "Google Notícias · cível (Sou de Palmas)": "01/01 16:32",
+    "Google Notícias · Tocantins (Sou de Palmas)": "01/01 16:32",
+    "Google Notícias · cível (AF Notícias)": "01/01 23:07",
+    "Google Notícias · Tocantins (AF Notícias)": "01/01 23:07",
+    "Google Notícias · cível (Ultima Hora Online)": "02/01 07:06",
+    "Google Notícias · cível (T1 Notícias)": "02/01 08:36",
+    "Google Notícias · Tocantins (T1 Notícias)": "02/01 08:36"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPc3l4bG9DZEdITkdHaE5URlBXMnZueVVmQzlnOHVwZkE1UlNXY2t0NU8xVVdNUzB4MGtnQnU3QnlHMU1ZNFZleExWT29YamtienpEU2tlS2Q4bEV4cXJPSi1lSGRwSWxoM21aZFVqbXZVOE1MV2pWRURLV19JSld3Rk5IcXVOc19fUVRzbGhZMzBsSWd5X1ZDZVpIZ1hOZVIwR2ZONS15RjlEOWJJYzV5dkVNTFRPQlpnWjA2cFR2d2lsdHY5dzduNFQwcUFDUkstOWR3aWxTblRTQThGTnRvbWNXUVZNblV1Xzh2Z1c0cEtVRklONl9zQUpQVHZDRmN4cDA0ZkktLWlrRnlXSjhnUjA0UWFPaTNFU2RvQWZQRG0zWDFoTWg0UlFvUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlZuaGlYM3NjMXRHTXEtS0c1cm5oeGtRekMwU19ZVnpEbWUzTEhacGdRdmF0S1Q1TkotOG1rS2FzWmFuWFRBYVFZS0V6QnhIUlJ3bWJmaXFndmh6djFZRGxIUERrWmpKdEkyVG1jUDlPYzhGR2lYV1FzNHEwREJsakZlSERTeENWZXRON0dYZi1hSmJnc2xkaXNfbmVicW1WaVFQYkhYNFp0aEllNmRDblhGZFJCVWgySVVlUmhHa3NGQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSG5GQlFld2dLbm5oejVUUy1PdkZ3Wmg2V19IblhWcndpTG5vdUNkSDg3NXR5cm9FalRyVVNudzM1LVZiSjdBTGRnZFZIRDlCSWJZZGJTWm5yek9JSkNtOUcyY1lYN1BEVHpQa1ZVYUtaOVkyVk5UMXN6U3ktLWFiQ0xGSWltdHNEWW9BcDU1djd4OW1zMnkxZnZNNTVkTTEyM1VYYm4wVkJyUjNFYmVfNzV1ajhMOE1LNWlFSmdPakhQTHUxazZUX2dPaGVHNlZjSHljQnF5d0dfd3pfTkRva2o5Z3JRYmhNd0E?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGVPYU4yZ3drOC04SGExZ2hQaGxoa1IxSXpmd0VxbVNCNjZCb1hXOHFJUkVvcXgxVGRGWnpXSDRvYXFFeW5GaTZtT2RGTHJQUGZMVDdQa3M1SzBIUFpzem5rNERETkQzRE5OU0lKZ2lYY21XTmhoXzFiYjYwOTdkamgwZUNXUU92SV9fZFA0N2RMaDZBMHNiM19UYTJaRWVSVzdmV0Z2ME5sOEZzNEVrZmRSdUsxMEs4djZESnVwUGV0ZjA5alE?oc=5"
+   ]
+  },
+  {
+   "titulo": "2.jan.2027 Fachin suspende pagamento de R$ 1,2 bilhão em precatórios no TRF-1 Ministro determinou que o tribunal preste esclarecimentos sobre a expedição dos títulos.",
+   "link": "https://www.migalhas.com.br/quentes/471397/fachin-suspende-pagamento-de-r-1-2-bilhao-em-precatorios-no-trf-1",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 8,
+   "primeiro": "02/01 12:57",
+   "primeiro_ts": 1798905440.5638082,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Migalhas": "02/01 12:57"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471397/fachin-suspende-pagamento-de-r-1-2-bilhao-em-precatorios-no-trf-1"
+   ]
+  },
+  {
+   "titulo": "2.jan.2027 Advogado criminalista é baleado em frente à própria casa no ES Familiares suspeitam que o crime esteja relacionado à atuação profissional.",
+   "link": "https://www.migalhas.com.br/quentes/471394/advogado-criminalista-e-baleado-em-frente-a-propria-casa-no-es",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 8,
+   "primeiro": "02/01 12:57",
+   "primeiro_ts": 1798905440.5638082,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Migalhas": "02/01 12:57"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471394/advogado-criminalista-e-baleado-em-frente-a-propria-casa-no-es"
+   ]
+  },
+  {
+   "titulo": "STJ autoriza aborto após laudos apontarem inviabilidade do feto e riscos à saúde da gestante",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdmpVVGJvOWVVbEFMQzdtT0JaX1JkX0N0aDRoS09qRDhCeG5aMEtJRjdjbXpOQXVfSEFkZ3BmR3doT01tVnpOdl96YnVHQTJJVF9UR3pRWVRWZUM4ajR5dDdvZjI0Wk1rbHFMZk1aYmlqUmJxRno5Wm5yMGhiY05MYWw5VmdENEdBRmNDS0dDQUtSME9SUHpGT01Yd0N6emZTMVJvRWUtMVdUUm9zcmRqSnJWTllnRGM1Z3o3UFhPeGlmOUt1Y01xYkFPNndVMjNXQzYzQURaYkdpdzNOVXlZT1pxRV9ZQkYxYlBLbVJoczY?oc=5",
+   "fonte": "Google Notícias · STJ (Estadão)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 8,
+   "primeiro": "02/01 12:46",
+   "primeiro_ts": 1798904767.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Estadão)": "02/01 12:49"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdmpVVGJvOWVVbEFMQzdtT0JaX1JkX0N0aDRoS09qRDhCeG5aMEtJRjdjbXpOQXVfSEFkZ3BmR3doT01tVnpOdl96YnVHQTJJVF9UR3pRWVRWZUM4ajR5dDdvZjI0Wk1rbHFMZk1aYmlqUmJxRno5Wm5yMGhiY05MYWw5VmdENEdBRmNDS0dDQUtSME9SUHpGT01Yd0N6emZTMVJvRWUtMVdUUm9zcmRqSnJWTllnRGM1Z3o3UFhPeGlmOUt1Y01xYkFPNndVMjNXQzYzQURaYkdpdzNOVXlZT1pxRV9ZQkYxYlBLbVJoczY?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR0xRdG1TeDVQMDZNUXBPSk9RV09zR1g3T0tleDdHVXhKT1RaUkJ6ZzRwMWQ1OEczWjlfY2drSFp1RnR5RlRMaVZqZVN2dTBDVXQxRUJROEdGME9LMWs3VW5NenBVSThUa2E3Ty1qZ3hjaG9OQmNGUmRMaUdQcFFXY2N3SkRXOE1ad0pVTGVPNDlfRE1ORlliZnIzQWFONGVPazNHejUxZG9HbHNPV3B2X2gySC1iemRQa2ZZQXNjckNnV1l1dHNMZDZvNDRHWWtUdDcxbFNCa2VVU1g2OVJLZWZ3ZlpJZ9IB6wFBVV95cUxQNUU1NV9feEJLQ0VKM0FZc1BNNjZyMGlBMjJoYUk2QXI4YkExUkNQN3Q2Y1hhbHNHdFFxcmZxd2JJNkNVS0JmS2x2V3pmZzBrNXhVbHV2Nnd1cUFYcVNoeWZxVkVWczlPVkpMcjVnWUhRdjB3eG4tbEVIbDNfdHhGc0NBX0UyVUdPa01qSHduZTJ0dU8zMXJoM2tydkV1bjV4bVp4LS1IdzQ4d1BMNUJGaFlaSTNtdUhOTXVSZnBDRjVMci0yLWFWc0N2TnhyeXh5eGFpWW0ybTR4Q01zeW5hWWJQNXRBeW5fUnJJ?oc=5"
+   ]
+  },
+  {
+   "titulo": "O Tema 1.396 do STJ e o risco de um pedágio processual ao consumidor",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-tema-1-396-do-stj-e-o-risco-de-um-pedagio-processual-ao-consumidor",
+   "fonte": "JOTA",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 8,
+   "primeiro": "01/01 05:00",
+   "primeiro_ts": 1798790446.0,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "JOTA": "01/01 05:00",
+    "Google Notícias · STJ (JOTA Info)": "01/01 05:00",
+    "Google Notícias · cível (JOTA Info)": "01/01 05:00"
+   },
+   "links": [
+    "https://www.jota.info/opiniao-e-analise/artigos/o-tema-1-396-do-stj-e-o-risco-de-um-pedagio-processual-ao-consumidor",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZi1YTmVpbXBjaUY1VHdhcmVjTmVmODRpdzhFVG90S01wSDdBUzE0aVBWTkxUa3pZRFhEaldCZEVzRjkyc2Yyb2Vra2VfVTZUX1F2UHNkenh4ZjlXcUFlYjlIQUNhRlU4b0ROYTBwSDl4UGZkX1BJMlp6cTFRNG1Ec19FUlRzUFFwQUt5OUppSDA4bmVndzdycEY2bnBJX1ExbFpXLThwbGZhdE5ZRUdpS0lWbmZlX3c?oc=5"
+   ]
+  },
+  {
+   "titulo": "Pensão já pode sair da sentença com valor pronto para o caso de desemprego, decide o STJ",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFhEcXh4SE1lNlpGNVUzNnpxV3JBTFktRGRqUzNWeE1hbTlxc2czQVE0dnhkVW5BdTJMak9Ea0tfcUVZVkt2VUo2R3piU1hUSVVtOGxmN3ZhRy1WbGgweEpNTWVzazNjb3NrNEwxd0lFVnM2dXZfUkNaTG55V1BSTzhjZWd4N2czNHZ5Z1U5SHI0SVB6ZExZUTB6MHYwZ2VDVWtUTFRrVHpnaS1saWMyUHUwbjNyS1hDVVRjN1F4Ry1mN1dtRnhmX1MxSQ?oc=5",
+   "fonte": "Google Notícias · STJ (Ultima Hora Online)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 8,
+   "primeiro": "02/01 07:11",
+   "primeiro_ts": 1798884712.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Ultima Hora Online)": "02/01 07:11",
+    "Google Notícias · cível (Ultima Hora Online)": "02/01 07:11"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFhEcXh4SE1lNlpGNVUzNnpxV3JBTFktRGRqUzNWeE1hbTlxc2czQVE0dnhkVW5BdTJMak9Ea0tfcUVZVkt2VUo2R3piU1hUSVVtOGxmN3ZhRy1WbGgweEpNTWVzazNjb3NrNEwxd0lFVnM2dXZfUkNaTG55V1BSTzhjZWd4N2czNHZ5Z1U5SHI0SVB6ZExZUTB6MHYwZ2VDVWtUTFRrVHpnaS1saWMyUHUwbjNyS1hDVVRjN1F4Ry1mN1dtRnhmX1MxSQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Filha de militar vence União por unanimidade no STJ após revisão de vantagem concedida oito anos antes, enquanto tribunal suspende processos em todo o Brasil para decidir se governo pode voltar a revisar benefícios após a morte do militar",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcVVtZkp5aWE3eVN3VnFjbWp6LU5EYUhkUkVEeE5qcVdSMEg3RnJKSEQ2d1J0UzZMT2RhUjg5QmJ1Vy0taVY2ZDJQZ3VmeFlKSlNtRWcyQm1QRFpIVzdBeTRSTXhVTkx3Q19KTlBacVNPTktNVWpna3VydUV0YnM2Vi1ZUWoyZHY4TWw4UlV1bUtROVdoTlpKQ3lPQzVPOFBIX1JldTNjQzlVVERWdDVsNUVMbTFfUzNqeGxxbE1yZThnU0RzZ1B3UllDczFqaWVaZXVsRnkxem15NF9DM0N6ZUFMYzFTU08yMUNYMDJoT24yYTgzVm04YUlpMV9TX09OeWVteGVjaUc4SGJMZ2F4aTc1c2VPRkZKMmpIUlVVODc5SzVQRFhmaFV3VUdDMHZFWExVcUFBcFhwWi1tbFgtYnpqTzFZTVUtaHRCOU9tYWFXajhXcU1hdTM1YzhGWURIZFRiSQ?oc=5",
+   "fonte": "Google Notícias · STJ (Revista Sociedade Militar)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 8,
+   "primeiro": "02/01 04:22",
+   "primeiro_ts": 1798874520.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Revista Sociedade Militar)": "02/01 04:22",
+    "Google Notícias · cível (Revista Sociedade Militar)": "02/01 04:22"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcVVtZkp5aWE3eVN3VnFjbWp6LU5EYUhkUkVEeE5qcVdSMEg3RnJKSEQ2d1J0UzZMT2RhUjg5QmJ1Vy0taVY2ZDJQZ3VmeFlKSlNtRWcyQm1QRFpIVzdBeTRSTXhVTkx3Q19KTlBacVNPTktNVWpna3VydUV0YnM2Vi1ZUWoyZHY4TWw4UlV1bUtROVdoTlpKQ3lPQzVPOFBIX1JldTNjQzlVVERWdDVsNUVMbTFfUzNqeGxxbE1yZThnU0RzZ1B3UllDczFqaWVaZXVsRnkxem15NF9DM0N6ZUFMYzFTU08yMUNYMDJoT24yYTgzVm04YUlpMV9TX09OeWVteGVjaUc4SGJMZ2F4aTc1c2VPRkZKMmpIUlVVODc5SzVQRFhmaFV3VUdDMHZFWExVcUFBcFhwWi1tbFgtYnpqTzFZTVUtaHRCOU9tYWFXajhXcU1hdTM1YzhGWURIZFRiSQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Importador perde direito a indenização se não contestar erro em carga em 10 dias",
+   "link": "https://conjur.com.br/2027-jan-02/importador-perde-direito-a-indenizacao-se-nao-contestar-carga-em-10-dias/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "02/01 10:33",
+   "primeiro_ts": 1798896831.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Conjur": "02/01 10:33"
+   },
+   "links": [
+    "https://conjur.com.br/2027-jan-02/importador-perde-direito-a-indenizacao-se-nao-contestar-carga-em-10-dias/"
+   ]
+  },
+  {
+   "titulo": "Justiça mantém prisão de piloto de lancha envolvida em acidente que matou goleiro do Santos e outras 3 pessoas em Búzios",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/justica-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos-e-outras-3-pessoas-em-buzios.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "01/01 15:38",
+   "primeiro_ts": 1798828714.0,
+   "visto_coleta": "01/01 15:44",
+   "fontes": {
+    "G1": "01/01 15:38",
+    "Metrópoles": "01/01 15:58",
+    "CNN Brasil": "01/01 17:30",
+    "Jovem Pan": "01/01 17:30",
+    "Folha · Cotidiano": "01/01 18:50",
+    "Google Notícias · cível (O Chefão da Notícia)": "02/01 10:38"
+   },
+   "links": [
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/justica-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos-e-outras-3-pessoas-em-buzios.ghtml",
+    "https://www.metropoles.com/sao-paulo/justica-mantem-prisao-de-piloto-de-lancha-apos-morte-de-goleiro-do-santos",
+    "https://jovempan.com.br/brasil/justica-mantem-prisao-do-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-diogenes/",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-mantem-prisao-de-piloto-de-lancha-apos-acidente-que-matou-goleiro-diogenes-e-outras-tres-pessoas-em-buzios-rj/",
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/justica-do-rio-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos.shtml",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa3dYRWRGVmI0Yk9Ca0hmRTBXaEpMOURXbGxydkF6ZzdGYnF0Yl9xNHRzQWZkcWdBYzBrb0ExYmIzWjFKb2hCdEp5cnBCbGtlTmxMNm95TFdISllpdGZZVDdMT0xkUGFyM21LTzVNb0lBdXRNNG1yVUszNlFIMkdWc18wZ0RuVlhDck1oWTVqQk5kZ0wtazFKbVpiT05iYzVmVERucUF2TGt2OW1RYTVjenBzanZGNEtvam4yaUo2TGxrbXZUempFck94eGFHZVVIZ3c?oc=5"
+   ]
+  },
+  {
+   "titulo": "STJ nega pedido para que líder do PCC retorne a hospital psiquiátrico",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/stj-nega-pedido-para-que-lider-do-pcc-retorne-a-hospital-psiquiatrico.shtml",
+   "fonte": "Folha · Poder",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 7,
+   "primeiro": "01/01 15:00",
+   "primeiro_ts": 1798826400.0,
+   "visto_coleta": "01/01 15:03",
+   "fontes": {
+    "Folha · Poder": "01/01 15:00",
+    "Google Notícias · STJ (Folha de S.Paulo)": "01/01 15:00",
+    "Google Notícias · STJ (Vero Notícias)": "01/01 16:15",
+    "Google Notícias · STJ (Brasil 247)": "01/01 16:51",
+    "Google Notícias · STJ (Diário do Estado)": "01/01 17:42"
+   },
+   "links": [
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/stj-nega-pedido-para-que-lider-do-pcc-retorne-a-hospital-psiquiatrico.shtml",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFZGbldHM2M3c0x6MVZ0LURTdXAyUTM2UVB5WHk4VDR3OFFQRElGYk5zRjhjNGE0Z0xmQVVwVzUxbHF1NFFvWEtuOThDckFpVHFVdmZHZHR6aVFHMFR6MU9SZGlZYWZPX1R3V0doUzlqcUZuUDhiZTlJVFJjY1dQRFhlZ2NCa2hmV1lDV1p1LXY2MTBqczEtbFlsam00Zld1ekJtVXJBbWdsTWZIVm51cExWeXBaMXZwNVlfenVZcDcwd2IzYU9R?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVplTXViQU96eHh0MWFWd0lSY1lvT1ZRaE95U0xya3QwT0VQaWM5WjNvakpHQ2VqbFRILXdlVTVNd3ZlZ0JkWW5DVjRQMEFzc3RZUXB1N0pEUHBYUjFfdFhJZVFScGJyUHVCV0lLam9yRGk3RkNuUmFiVzlkcVAzZGpJSTI2SDFzd2pqZzFNV042SURSN214UDdnaWdxXzgyWXhj?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHlUcWlid0JLTWYtbHJnSFB1MmxqeUhsQUttd29nNzhXc0hvX2x4bE9OZi0yODd1SGw3WnYydFQ1YjNlTDEzbDhCRkVKTF9sc19WTXV4bWQxZHBQczZTUzJiQ2dsblBrM3pmdGhLU19tRjFLSFRLTEd1emNkd1hDZDlrMTAzSWliT1JET09RVDBiekV1amwyaTVmSUFZc25hYVR5Uw?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXlSX1JWdkQwN1lVUVFSS3ZOaWQyVFhSb1hFUU1DT2NlelNvekliZ2ZsNjVSSTlqd3VtZnp2Ynd4dnhNc3I5ak04SHFJSWhCbENpQ09MbldzcWppcVE2UG5zUXpweWpQLWJYMXRVRFNaZ2x0b3ZZaXQ5QnBTOHlSdXllYkpydUZwYThYWWd5OVlGVDlibnRTMw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
+   "fonte": "Folha · Poder",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 7,
+   "primeiro": "01/01 12:50",
+   "primeiro_ts": 1798818654.0,
+   "visto_coleta": "01/01 14:53",
+   "fontes": {
+    "Poder360": "01/01 12:50",
+    "Folha · Poder": "01/01 14:46",
+    "Migalhas": "01/01 15:34",
+    "Jovem Pan": "01/01 16:26"
+   },
+   "links": [
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
+    "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/",
+    "https://www.migalhas.com.br/quentes/471393/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-monocraticas",
+    "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/"
+   ]
+  },
+  {
+   "titulo": "Caso Eloá: Lindemberg tinha autorização da Justiça para estar em Bertioga",
+   "link": "https://www.metropoles.com/sao-paulo/caso-eloa-lindemberg-tinha-autorizacao-da-justica-para-estar-em-bertioga",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "02/01 13:23",
+   "primeiro_ts": 1798906986.0,
+   "visto_coleta": "02/01 13:27",
+   "fontes": {
+    "Metrópoles": "02/01 13:23"
+   },
+   "links": [
+    "https://www.metropoles.com/sao-paulo/caso-eloa-lindemberg-tinha-autorizacao-da-justica-para-estar-em-bertioga"
+   ]
+  },
+  {
+   "titulo": "Trump diz que operação no Irã continuará; Casa Branca desconversa sobre situação atual do líder iraniano",
+   "link": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "02/01 14:01",
+   "primeiro_ts": 1798909260.0,
+   "visto_coleta": "02/01 14:08",
+   "fontes": {
+    "G1": "02/01 14:01"
+   },
+   "links": [
+    "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml"
+   ]
+  },
+  {
+   "titulo": "Médico é preso suspeito de agredir mulher durante primeiro encontro em BH",
+   "link": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/02/medico-e-preso-suspeito-de-agredir-mulher-durante-primeiro-encontro-em-bh.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "penal"
+   ],
+   "nota": 7,
+   "primeiro": "02/01 14:14",
+   "primeiro_ts": 1798910044.0,
+   "visto_coleta": "02/01 14:18",
+   "fontes": {
+    "G1": "02/01 14:14"
+   },
+   "links": [
+    "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/02/medico-e-preso-suspeito-de-agredir-mulher-durante-primeiro-encontro-em-bh.ghtml"
+   ]
+  },
+  {
+   "titulo": "Moradores do Leme, no Rio de Janeiro, passam Réveillon sem luz e acionam Justiça",
+   "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/moradores-do-leme-no-rio-de-janeiro-passam-reveillon-sem-luz-e-acionam-justica.shtml",
+   "fonte": "Folha · Cotidiano",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "02/01 14:07",
+   "primeiro_ts": 1798909620.0,
+   "visto_coleta": "02/01 14:18",
+   "fontes": {
+    "Folha · Cotidiano": "02/01 14:07"
+   },
+   "links": [
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/moradores-do-leme-no-rio-de-janeiro-passam-reveillon-sem-luz-e-acionam-justica.shtml"
+   ]
+  },
+  {
+   "titulo": "Sobrinho de Michael Schumacher será deserdado por “ingratidão extrema”",
+   "link": "https://www.metropoles.com/vida-e-estilo/sobrinho-de-michael-schumacher-sera-deserdado-por-ingratidao-extrema",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 7,
+   "primeiro": "02/01 14:06",
+   "primeiro_ts": 1798909575.0,
+   "visto_coleta": "02/01 14:18",
+   "fontes": {
+    "Metrópoles": "02/01 14:06"
+   },
+   "links": [
+    "https://www.metropoles.com/vida-e-estilo/sobrinho-de-michael-schumacher-sera-deserdado-por-ingratidao-extrema"
+   ]
+  },
+  {
+   "titulo": "EUA adotam cautela sobre possível morte de aiatolá e não explicam suposto ataque iraniano com fentanil",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-adotam-cautela-sobre-possivel-morte-de-aiatola-e-nao-explicam-suposto-ataque-iraniano-com-fentanil.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 13:12",
+   "primeiro_ts": 1798906324.0,
+   "visto_coleta": "02/01 13:17",
+   "fontes": {
+    "G1": "02/01 13:12"
+   },
+   "links": [
+    "https://g1.globo.com/mundo/noticia/2027/01/02/eua-adotam-cautela-sobre-possivel-morte-de-aiatola-e-nao-explicam-suposto-ataque-iraniano-com-fentanil.ghtml"
+   ]
+  },
+  {
+   "titulo": "STJ admite controle judicial da cláusula arbitral diante de indícios de incapacidade civil",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeTJ0SnZDZko2V3V6TTF3Uk1iM1c2eXpaZmlVNEpKYnJzT3dYUFVoZ25NWUxzaEVKbV9MbmlXb0dFWC1wLTZmeE13SXcxNlZ1R0xPUzNnMHhqaEgwVGNhQjNEWl9wUmswNnoxUnVlc2I5S3pET0pQbHRUNHJUMHlqSmlFbFVjbERyMmxkZ3pLOEEzeWN6aGNFZUE0eVRDWHdhNUwzSHlwMU50dFExZkZxTEgzVEdyX3g1OWg3djdmNkh4RE5OeXFndnp3NlAydw?oc=5",
+   "fonte": "Google Notícias · STJ (Conteúdo Jurídico)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 13:11",
+   "primeiro_ts": 1798906260.0,
+   "visto_coleta": "02/01 14:08",
+   "fontes": {
+    "Google Notícias · STJ (Conteúdo Jurídico)": "02/01 13:11"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeTJ0SnZDZko2V3V6TTF3Uk1iM1c2eXpaZmlVNEpKYnJzT3dYUFVoZ25NWUxzaEVKbV9MbmlXb0dFWC1wLTZmeE13SXcxNlZ1R0xPUzNnMHhqaEgwVGNhQjNEWl9wUmswNnoxUnVlc2I5S3pET0pQbHRUNHJUMHlqSmlFbFVjbERyMmxkZ3pLOEEzeWN6aGNFZUE0eVRDWHdhNUwzSHlwMU50dFExZkZxTEgzVEdyX3g1OWg3djdmNkh4RE5OeXFndnp3NlAydw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Homem atira pela janela ao perceber aproximação da PM e acaba preso em Simonésia",
+   "link": "https://g1.globo.com/mg/vales-mg/noticia/2027/01/02/homem-atira-pela-janela-ao-perceber-aproximacao-da-pm-e-acaba-preso-em-simonesia.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 13:06",
+   "primeiro_ts": 1798905973.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "G1": "02/01 13:06"
+   },
+   "links": [
+    "https://g1.globo.com/mg/vales-mg/noticia/2027/01/02/homem-atira-pela-janela-ao-perceber-aproximacao-da-pm-e-acaba-preso-em-simonesia.ghtml"
+   ]
+  },
+  {
+   "titulo": "Famílias de detentos denunciam falta de água em presídio de Sorocaba; SAP nega",
+   "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/02/familias-de-detentos-denunciam-falta-de-agua-em-presidio-de-sorocaba-sap-nega.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 13:07",
+   "primeiro_ts": 1798906079.0,
+   "visto_coleta": "02/01 13:17",
+   "fontes": {
+    "G1": "02/01 13:07"
+   },
+   "links": [
+    "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/02/familias-de-detentos-denunciam-falta-de-agua-em-presidio-de-sorocaba-sap-nega.ghtml"
+   ]
+  },
+  {
+   "titulo": "Trio é preso por tentativa de furto a casa em Mogi; suspeito exibia 'treinamento' nas redes",
+   "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2027/01/02/trio-e-preso-por-tentativa-de-furto-a-casa-em-mogi-suspeito-exibia-treinamento-nas-redes.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 13:06",
+   "primeiro_ts": 1798906002.0,
+   "visto_coleta": "02/01 13:17",
+   "fontes": {
+    "G1": "02/01 13:06"
+   },
+   "links": [
+    "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2027/01/02/trio-e-preso-por-tentativa-de-furto-a-casa-em-mogi-suspeito-exibia-treinamento-nas-redes.ghtml"
+   ]
+  },
+  {
+   "titulo": "2.jan.2027 Moro nega interferência na atuação de juízes e critica apuração do CNJ Em nota, governador reafirmou que prender e manter presos será a política de Estado no novo governo.",
+   "link": "https://www.migalhas.com.br/quentes/471396/moro-nega-interferencia-na-atuacao-de-juizes-e-critica-apuracao-do-cnj",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:57",
+   "primeiro_ts": 1798905440.5638082,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Migalhas": "02/01 12:57"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471396/moro-nega-interferencia-na-atuacao-de-juizes-e-critica-apuracao-do-cnj"
+   ]
+  },
+  {
+   "titulo": "Policial penal é presa após matar cunhada com tiro acidental em Salvador",
+   "link": "https://g1.globo.com/ba/bahia/noticia/2027/01/02/policial-penal-e-presa-apos-matar-pessoa-com-tiro-acidental-em-salvador.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:48",
+   "primeiro_ts": 1798904938.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 12:48"
+   },
+   "links": [
+    "https://g1.globo.com/ba/bahia/noticia/2027/01/02/policial-penal-e-presa-apos-matar-pessoa-com-tiro-acidental-em-salvador.ghtml"
+   ]
+  },
+  {
+   "titulo": "Menino de 4 anos morre após cair do 5º andar em MG; pai é investigado",
+   "link": "https://www.metropoles.com/minas-gerais/menino-de-4-anos-morre-apos-cair-do-5o-andar-em-mg-pai-e-investigado",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:52",
+   "primeiro_ts": 1798905139.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Metrópoles": "02/01 12:52"
+   },
+   "links": [
+    "https://www.metropoles.com/minas-gerais/menino-de-4-anos-morre-apos-cair-do-5o-andar-em-mg-pai-e-investigado"
+   ]
+  },
+  {
+   "titulo": "Helicóptero da PM flagra perseguição com \"cavalo de pau\" e suspeito preso",
+   "link": "https://www.metropoles.com/sao-paulo/helicoptero-da-pm-flagra-perseguicao-com-cavalo-de-pau-e-suspeito-preso",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:51",
+   "primeiro_ts": 1798905113.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Metrópoles": "02/01 12:51"
+   },
+   "links": [
+    "https://www.metropoles.com/sao-paulo/helicoptero-da-pm-flagra-perseguicao-com-cavalo-de-pau-e-suspeito-preso"
+   ]
+  },
+  {
+   "titulo": "Homem é expulso de festa, esfaqueia jovem enquanto dormia e é preso no interior de Roraima",
+   "link": "https://g1.globo.com/rr/roraima/noticia/2027/01/02/homem-e-expulso-de-festa-e-esfaqueia-jovem-enquanto-dormia-e-e-preso-no-interior-de-roraima.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:53",
+   "primeiro_ts": 1798905202.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "G1": "02/01 12:53"
+   },
+   "links": [
+    "https://g1.globo.com/rr/roraima/noticia/2027/01/02/homem-e-expulso-de-festa-e-esfaqueia-jovem-enquanto-dormia-e-e-preso-no-interior-de-roraima.ghtml"
+   ]
+  },
+  {
+   "titulo": "Crime de porte de arma com numeração raspada absorve o de disparo ilegal",
+   "link": "https://conjur.com.br/2027-jan-02/crime-de-porte-de-arma-com-numeracao-raspada-absorve-o-de-disparo-ilegal/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:30",
+   "primeiro_ts": 1798903843.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Conjur": "02/01 12:30"
+   },
+   "links": [
+    "https://conjur.com.br/2027-jan-02/crime-de-porte-de-arma-com-numeracao-raspada-absorve-o-de-disparo-ilegal/"
+   ]
+  },
+  {
+   "titulo": "Homem é preso por maus-tratos a cadela no Rio; Nina foi salva por um morador em situação de rua",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2027/01/02/homem-e-preso-por-maus-tratos-a-cadela-no-rio.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:36",
+   "primeiro_ts": 1798904219.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 12:36"
+   },
+   "links": [
+    "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2027/01/02/homem-e-preso-por-maus-tratos-a-cadela-no-rio.ghtml"
+   ]
+  },
+  {
+   "titulo": "Caso Eloá: Lindemberg deixa a prisão temporariamente após nova decisão",
+   "link": "https://www.metropoles.com/sao-paulo/caso-eloa-lindemberg-deixa-a-prisao-temporariamente-apos-nova-decisao",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:13",
+   "primeiro_ts": 1798902797.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Metrópoles": "02/01 12:13"
+   },
+   "links": [
+    "https://www.metropoles.com/sao-paulo/caso-eloa-lindemberg-deixa-a-prisao-temporariamente-apos-nova-decisao"
+   ]
+  },
+  {
+   "titulo": "Suspeito de matar foragido da Paraíba na véspera de Ano Novo é preso com pistola no Acre",
+   "link": "https://g1.globo.com/ac/acre/noticia/2027/01/02/suspeito-de-matar-foragido-da-paraiba-na-vespera-de-ano-novo-e-preso-com-pistola-no-acre.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 11:28",
+   "primeiro_ts": 1798900124.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 12:24"
+   },
+   "links": [
+    "https://g1.globo.com/ac/acre/noticia/2027/01/02/suspeito-de-matar-foragido-da-paraiba-na-vespera-de-ano-novo-e-preso-com-pistola-no-acre.ghtml",
+    "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/02/homem-e-preso-suspeito-de-matar-cachorro-a-tiros-no-taquaril-em-bh.ghtml"
+   ]
+  },
+  {
+   "titulo": "Trump diz que os recentes ataques contra o Irã fizeram a “Operação Epic Fury” parecer pequena",
+   "link": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-os-recentes-ataques-contra-o-ira-fizeram-a-operacao-epic-fury-parecer-pequena/",
+   "fonte": "CNN Brasil",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 12:00",
+   "primeiro_ts": 1798902015.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "CNN Brasil": "02/01 12:00"
+   },
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/trump-diz-que-os-recentes-ataques-contra-o-ira-fizeram-a-operacao-epic-fury-parecer-pequena/"
+   ]
+  },
+  {
+   "titulo": "Nova lei atualiza atribuições e define requisitos para papiloscopistas da Polícia Civil do Tocantins",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZHBacjZIRzRHcHBfTnVZYkNkR0FhOGJibXJKZEJNMnczM2dGbUhjbXFHZzBkY0JUcDJENGFzSjVCY3FCYmpjN18yWFpROUZvMVZrZEYxTnB1Y2JXYWxxbmJKc2JiRk01ZEJCTjVsTDBNN19ReVBWUm9HcmNHeHFFTy1KTGVMZUt3enFMMDZZdmhQWVdFVUtsSDI4c1BmQklFX0o5UjZteGVkZ19yZ0pLQWxUZHBoX1RqWGdaR3BJNG1seVlSTkRXNEpzWjdrdw?oc=5",
+   "fonte": "Google Notícias · Tocantins (AF Notícias)",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "01/01 10:54",
+   "primeiro_ts": 1798811640.0,
+   "visto_coleta": "01/01 18:35",
+   "fontes": {
+    "Google Notícias · Tocantins (AF Notícias)": "01/01 10:54"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZHBacjZIRzRHcHBfTnVZYkNkR0FhOGJibXJKZEJNMnczM2dGbUhjbXFHZzBkY0JUcDJENGFzSjVCY3FCYmpjN18yWFpROUZvMVZrZEYxTnB1Y2JXYWxxbmJKc2JiRk01ZEJCTjVsTDBNN19ReVBWUm9HcmNHeHFFTy1KTGVMZUt3enFMMDZZdmhQWVdFVUtsSDI4c1BmQklFX0o5UjZteGVkZ19yZ0pLQWxUZHBoX1RqWGdaR3BJNG1seVlSTkRXNEpzWjdrdw?oc=5"
+   ]
+  },
+  {
+   "titulo": "Quem assume o poder no Irã em caso de morte do líder supremo?",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/quem-assume-o-poder-no-ira-em-caso-de-morte-do-lider-supremo.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 11:56",
+   "primeiro_ts": 1798901805.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 11:56"
+   },
+   "links": [
+    "https://g1.globo.com/mundo/noticia/2027/01/02/quem-assume-o-poder-no-ira-em-caso-de-morte-do-lider-supremo.ghtml"
+   ]
+  },
+  {
+   "titulo": "Homem é preso por tráfico e crime ambiental em Viseu",
+   "link": "https://g1.globo.com/pa/para/noticia/2027/01/02/cinco-pessoas-sao-presas-por-trafico-de-drogas-em-viseu.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 11:51",
+   "primeiro_ts": 1798901492.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 11:51"
+   },
+   "links": [
+    "https://g1.globo.com/pa/para/noticia/2027/01/02/cinco-pessoas-sao-presas-por-trafico-de-drogas-em-viseu.ghtml"
+   ]
+  },
+  {
+   "titulo": "Homem é preso suspeito de abusar de duas crianças e tentar afogá-las na Praia do Francês, em AL",
+   "link": "https://g1.globo.com/al/alagoas/noticia/2027/01/02/homem-e-preso-suspeito-de-abusar-de-duas-criancas-e-tentar-afoga-las-na-praia-do-frances-em-al.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 11:44",
+   "primeiro_ts": 1798901059.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 11:44"
+   },
+   "links": [
+    "https://g1.globo.com/al/alagoas/noticia/2027/01/02/homem-e-preso-suspeito-de-abusar-de-duas-criancas-e-tentar-afoga-las-na-praia-do-frances-em-al.ghtml"
+   ]
+  },
+  {
+   "titulo": "PM apreende mais de 6 kg de maconha e outras drogas em Açailândia",
+   "link": "https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2027/01/02/pm-apreende-mais-de-6-kg-de-maconha-e-outras-drogas-em-acailandia.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 11:25",
+   "primeiro_ts": 1798899951.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 11:25"
+   },
+   "links": [
+    "https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2027/01/02/pm-apreende-mais-de-6-kg-de-maconha-e-outras-drogas-em-acailandia.ghtml"
+   ]
+  },
+  {
+   "titulo": "STJ determina que Norte Energia forneça água e alimentos a aldeias indígenas do Pará",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTWpwUnBuUE9lYm01UkxVSkFqdzZtMDRNeXVJRjdJcU5hRGVYWW1qLUZnTEExbjRILXo5VjZ0WDJMblRBNE9lSmhWSlphaGlLWnVxTTRUbU1CRWZaMklSNEc3UVVWOHV1bHNYQi1sOFJ2Sk5DNHdTNE5YUVA4R0V3SzZ2UFFxNllEVHg0M09KQXJqTEp3ckdGLVdscUQ3RWpabDlvdHhUZm95eU9wRk40djhCcmJ3M2puZ0NSWW5pUFlPMUtjVWp0Y0hEWGY0VWEtY2tyZ0ZHV3dqTlJG0gHrAUFVX3lxTE9IazBJR01ud19BVHpKNjZDUWlIcklRX01BQUNMS3d1MXJPTVlHTmxpQXZCb0c2dWxna0hTbmpaRzRINzFCUVhITEpyTS1na0prNWo0VG9KSDZJWVdTVlh5cGtTRHhGejRXM1JPWkFxMjRSVXJnUkdYVWM2YmtyX2ZOaUcxdHhCd1FWd0k1cGdCYnNBMF96S1dTWDNpa1lpVG96ek93UmtFRm9yS0x2ZVJSUHZnckNISmZwYnBXMFZhWDB2X3A3ZUlCVG16eHpoRFBGVGJianNVRkFzby1uRjJqZ3laanQ0akJhSG8?oc=5",
+   "fonte": "Google Notícias · STJ (Valor Econômico)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 10:00",
+   "primeiro_ts": 1798894800.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Portal Amazônia)": "02/01 10:00",
+    "Google Notícias · STJ (Valor Econômico)": "02/01 11:17"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTWpwUnBuUE9lYm01UkxVSkFqdzZtMDRNeXVJRjdJcU5hRGVYWW1qLUZnTEExbjRILXo5VjZ0WDJMblRBNE9lSmhWSlphaGlLWnVxTTRUbU1CRWZaMklSNEc3UVVWOHV1bHNYQi1sOFJ2Sk5DNHdTNE5YUVA4R0V3SzZ2UFFxNllEVHg0M09KQXJqTEp3ckdGLVdscUQ3RWpabDlvdHhUZm95eU9wRk40djhCcmJ3M2puZ0NSWW5pUFlPMUtjVWp0Y0hEWGY0VWEtY2tyZ0ZHV3dqTlJG0gHrAUFVX3lxTE9IazBJR01ud19BVHpKNjZDUWlIcklRX01BQUNMS3d1MXJPTVlHTmxpQXZCb0c2dWxna0hTbmpaRzRINzFCUVhITEpyTS1na0prNWo0VG9KSDZJWVdTVlh5cGtTRHhGejRXM1JPWkFxMjRSVXJnUkdYVWM2YmtyX2ZOaUcxdHhCd1FWd0k1cGdCYnNBMF96S1dTWDNpa1lpVG96ek93UmtFRm9yS0x2ZVJSUHZnckNISmZwYnBXMFZhWDB2X3A3ZUlCVG16eHpoRFBGVGJianNVRkFzby1uRjJqZ3laanQ0akJhSG8?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WEdkUFlLcWJyM09EWmpEcGlfNkhhUkx3MmxmX3M5TWxCTjhDWk1DaHdRaF9BUmw1R2VLMmRKUnotcnI1Tk1USmpEUWN5QlA0TzZqa0k0NXk1RlB5ZWwtZmFIV2o5QUJKOVY2TWxranlZWlhQUmxN?oc=5"
+   ]
+  },
+  {
+   "titulo": "Caiu no golpe da falsa central? STJ diz que o banco nem sempre paga a conta",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG1YUmFuRXVqSGdzay04VE1KYXJuSkh5aVZlMkM3WGt3X2tON0M4Ym96YzB0MFMxc1RZR0FrMEl5QVlDYjdjLTI0NDJnU1kwclctb180dTJwOUV4RHR6c1gzWmxqenNsbUVxVm9nUFBfVWZvUzlDU21aUVYtdWt1ZVZVMFRuOUw1bVJJOGFkU0IxTTdpSDhldFNqMDBNejZFNk5sZlNPZGtub1VTTjJMU3lINUw4Z3lzakE?oc=5",
+   "fonte": "Google Notícias · STJ (Ultima Hora Online)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "civel",
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 07:07",
+   "primeiro_ts": 1798884430.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Ultima Hora Online)": "02/01 07:07",
+    "Google Notícias · cível (Ultima Hora Online)": "02/01 07:07"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG1YUmFuRXVqSGdzay04VE1KYXJuSkh5aVZlMkM3WGt3X2tON0M4Ym96YzB0MFMxc1RZR0FrMEl5QVlDYjdjLTI0NDJnU1kwclctb180dTJwOUV4RHR6c1gzWmxqenNsbUVxVm9nUFBfVWZvUzlDU21aUVYtdWt1ZVZVMFRuOUw1bVJJOGFkU0IxTTdpSDhldFNqMDBNejZFNk5sZlNPZGtub1VTTjJMU3lINUw4Z3lzakE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Juiz manda advogado explicar comando oculto para IA em petição",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUk1Y04tbTV3Q2dBVEwwTkE1SFNxVlV2Nk5PODhxQmN4ZDlHYmdKdXhpSzlZeko1cXp0N0d4UVA5SGhwdHNsNXhzNFJsRmNOMTA0anZRM3h4SlVIenNBcExfSm9oNmFIS1ZqUUJQUTRTdW1hcUNRalc2aEFXbmNjNzZsdGdqSFlmV1Q3SEZKZWRNeUZtaGFiWk5mRVZ0cHYzOWZibnBBcUU?oc=5",
+   "fonte": "Google Notícias · STJ (Migalhas)",
+   "oficial": false,
+   "areas": [],
+   "nota": 6,
+   "primeiro": "02/01 05:45",
+   "primeiro_ts": 1798879559.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Migalhas)": "02/01 05:45",
+    "Google Notícias · cível (Migalhas)": "02/01 05:45"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUk1Y04tbTV3Q2dBVEwwTkE1SFNxVlV2Nk5PODhxQmN4ZDlHYmdKdXhpSzlZeko1cXp0N0d4UVA5SGhwdHNsNXhzNFJsRmNOMTA0anZRM3h4SlVIenNBcExfSm9oNmFIS1ZqUUJQUTRTdW1hcUNRalc2aEFXbmNjNzZsdGdqSFlmV1Q3SEZKZWRNeUZtaGFiWk5mRVZ0cHYzOWZibnBBcUU?oc=5"
+   ]
+  },
+  {
+   "titulo": "GCN: Procurado por dívida de pensão é preso em rodoviária de Franca",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkdJa0Z4TG1Ub2pBNC12SEVoTmJERVo3RnVhWVBBQk4xY2gxX2huRjlLUGItRGgwOEJpLVh0OUVodGpDQ19sd0tJT2RmcmoyZ2Fod2FnMFZhaTdzMmNKRXJCek1CNlgzN1cwTEhfT01qbXg1U1hHZ3BKU3JNcHZsck9zdWtJbEpuMlMyVk5HemU4Rk9VU2lBdkdzRjU3T2NBSGV0ZDBYbFVfc1JKTGVVX0tLWnpTVlRjRzF3Q1FuckJKeUZsT04yb05FSQ?oc=5",
+   "fonte": "Google Notícias · cível (sampi.net.br)",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 11:39",
+   "primeiro_ts": 1798900755.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · cível (sampi.net.br)": "02/01 11:39"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkdJa0Z4TG1Ub2pBNC12SEVoTmJERVo3RnVhWVBBQk4xY2gxX2huRjlLUGItRGgwOEJpLVh0OUVodGpDQ19sd0tJT2RmcmoyZ2Fod2FnMFZhaTdzMmNKRXJCek1CNlgzN1cwTEhfT01qbXg1U1hHZ3BKU3JNcHZsck9zdWtJbEpuMlMyVk5HemU4Rk9VU2lBdkdzRjU3T2NBSGV0ZDBYbFVfc1JKTGVVX0tLWnpTVlRjRzF3Q1FuckJKeUZsT04yb05FSQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Câmeras de segurança registram agressão contra mulher e homem acaba preso em Araguaína",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUU4SUdRTkwtSGdRU3JCQ0NtTlJaa3R2Z2gyRjc0ZUhBRURVZ19HQTBwci02bmJuc0toM19NWjcxbXA1eFVSZ3lNWThVZEJGa1RfNVA2NDllVlM2U3VfQUgtQ2x6UXc4Sy14SGx3ZVdoMEFNTTBwRkhrVUlEejRDWFB0NVp0VVZWQUo1OVVZYjBuUTA2WmhwcXpEOW1DM1pOUjNCaENESWlEaExHbXBNdA?oc=5",
+   "fonte": "Google Notícias · Tocantins (Portal Agora Tocantins)",
+   "oficial": false,
+   "areas": [
+    "tocantins",
+    "penal"
+   ],
+   "nota": 6,
+   "primeiro": "02/01 08:00",
+   "primeiro_ts": 1798887605.0,
+   "visto_coleta": "02/01 13:37",
+   "fontes": {
+    "Google Notícias · Tocantins (Portal Agora Tocantins)": "02/01 08:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUU4SUdRTkwtSGdRU3JCQ0NtTlJaa3R2Z2gyRjc0ZUhBRURVZ19HQTBwci02bmJuc0toM19NWjcxbXA1eFVSZ3lNWThVZEJGa1RfNVA2NDllVlM2U3VfQUgtQ2x6UXc4Sy14SGx3ZVdoMEFNTTBwRkhrVUlEejRDWFB0NVp0VVZWQUo1OVVZYjBuUTA2WmhwcXpEOW1DM1pOUjNCaENESWlEaExHbXBNdA?oc=5"
+   ]
+  },
+  {
+   "titulo": "2.jan.2027 Plano deverá custear tratamento de beneficiária apesar de contrato antigo TJ/SP entendeu que antiguidade do contrato não justificava recusa de procedimento necessário ao tratamento da paciente.",
+   "link": "https://www.migalhas.com.br/quentes/471039/plano-devera-custear-tratamento-apesar-de-contrato-antigo",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 5,
+   "primeiro": "02/01 13:07",
+   "primeiro_ts": 1798906046.3700066,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Migalhas": "02/01 13:07"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/471039/plano-devera-custear-tratamento-apesar-de-contrato-antigo"
+   ]
+  },
+  {
+   "titulo": "Reitores criticam veto de Lula e veem incertezas em verbas de universidades",
+   "link": "https://www.metropoles.com/brasil/reitores-criticam-veto-de-lula-e-veem-incertezas-em-verbas-de-universidades",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "congresso"
+   ],
+   "nota": 5,
+   "primeiro": "02/01 13:03",
+   "primeiro_ts": 1798905827.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Metrópoles": "02/01 13:03"
+   },
+   "links": [
+    "https://www.metropoles.com/brasil/reitores-criticam-veto-de-lula-e-veem-incertezas-em-verbas-de-universidades"
+   ]
+  },
+  {
+   "titulo": "2.jan.2027 TJ/SP valida lei que obriga cinemas a exibir vídeos contra violência a idosos Órgão Especial considerou proporcional a obrigação de exibir conteúdo educativo por pelo menos 30 segundos em São José do Rio Preto/SP.",
+   "link": "https://www.migalhas.com.br/quentes/470770/tj-sp-valida-lei-sobre-videos-contra-violencia-a-idosos-nos-cinemas",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [],
+   "nota": 5,
+   "primeiro": "02/01 12:57",
+   "primeiro_ts": 1798905440.5638082,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "Migalhas": "02/01 12:57"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/470770/tj-sp-valida-lei-sobre-videos-contra-violencia-a-idosos-nos-cinemas"
+   ]
+  },
+  {
+   "titulo": "Morre homem esfaqueado após briga por pagamento de programa sexual em Jundiaí",
+   "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/morre-homem-esfaqueado-apos-briga-por-pagamento-de-programa-sexual-em-jundiai.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 5,
+   "primeiro": "01/01 19:57",
+   "primeiro_ts": 1798844239.0,
+   "visto_coleta": "01/01 20:06",
+   "fontes": {
+    "G1": "01/01 19:57"
+   },
+   "links": [
+    "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/morre-homem-esfaqueado-apos-briga-por-pagamento-de-programa-sexual-em-jundiai.ghtml"
+   ]
+  },
+  {
+   "titulo": "Mônica Bergamo: Presidente do STJ concede salvo-conduto para grávida interromper gestação de feto inviável",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRjU4NjJmVEtPZHlsOUNFQWhXcVlpQUlPM0t1UkFMTmpWeVR1MVlLdEhZNXdYMkh0T3FaZHFZY0x5YUNFVTNZU0VSWDZ0RWVkdVIxOHNqU3FIb3U3SUVrUDNTOEo3Vi1PTUNaWkVDdkhGVkJPODNOZHVlN3pKdEtLNTJqVXp3WHRQYUlNcUtFZzh3MXNzTFRTMUoyVy1DeXF1R3R2Tlh3Nmh3RUMyTW8tbUhtVm9aSk5RTWtXaW1ob2pBS3VKX01rWFZEcldmVWVkZXJ0UXgyY3NNT1M4UTNrVmRnaDI4VUJoNGx6eg?oc=5",
+   "fonte": "Google Notícias · STJ (Folha de S.Paulo)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 5,
+   "primeiro": "01/01 14:32",
+   "primeiro_ts": 1798824720.0,
+   "visto_coleta": "01/01 15:03",
+   "fontes": {
+    "Google Notícias · STJ (Folha de S.Paulo)": "01/01 14:32",
+    "Google Notícias · STJ (Diário do Centro do Mundo)": "01/01 15:04",
+    "Google Notícias · STJ (redeutv.com.br)": "01/01 15:10"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRjU4NjJmVEtPZHlsOUNFQWhXcVlpQUlPM0t1UkFMTmpWeVR1MVlLdEhZNXdYMkh0T3FaZHFZY0x5YUNFVTNZU0VSWDZ0RWVkdVIxOHNqU3FIb3U3SUVrUDNTOEo3Vi1PTUNaWkVDdkhGVkJPODNOZHVlN3pKdEtLNTJqVXp3WHRQYUlNcUtFZzh3MXNzTFRTMUoyVy1DeXF1R3R2Tlh3Nmh3RUMyTW8tbUhtVm9aSk5RTWtXaW1ob2pBS3VKX01rWFZEcldmVWVkZXJ0UXgyY3NNT1M4UTNrVmRnaDI4VUJoNGx6eg?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVEdRdV8zckdkT0U5aFZVdmZMUWNoSDFsYmxacjRsVFdFUE9rdnc1SFVoMzEzR1gxaHd3SElMY3NJUTlqdF9oalJzalRQT0lyQjJGaS11b1RMMEVfUWlhakFfeTI0Y0xFWVotMW51VEw1ZHcwSHd3YW5hcTE5Y2lCR1BOSllrNDF6SDlPSG14dlg2bmlhbnJreUl5ZUtoMjF4aklBQi15alZpOUZDS2IzX0tmNUdITFFOc0tUWVFzWVdmLXNUVGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmZKVDlUdXJROHl2bjF1cUlVUnJnanlVQW5oTDA1VzUxbXdRU2xYeVN4VVF4VGVzZmx5QVNBVm9xVTRQcVpPaVdyUWg5OUNZUGI4QXVoczl6Qi0xR0xuNDM0anlna1FiUTZnT3dVZUtxNHZYWGp1WXh5VjhUREx1Mm5uWG1HMk1SdUwzWHlzUk5PdjRjZmpYem5RNG1ZemtucG0zQ1dHd2NMYlRRSzdPdktOdw?oc=5"
+   ]
+  },
+  {
+   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+   "fonte": "JOTA",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 5,
+   "primeiro": "01/01 10:10",
+   "primeiro_ts": 1798809000.0,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "JOTA": "01/01 10:10",
+    "Google Notícias · STJ (JOTA Info)": "01/01 10:10"
+   },
+   "links": [
+    "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnJUai0wTm81ZGJuQlNTWTN1a1hHQmtIajk2QUY2dTNpYXoyS0Z5NWhZc3AtS1ljakNvOW9TNDM2TE5CU2h3bWZVNW84RmVTWlZEVnJjU2gzTjdDNzFOZ2tVX2xYMU0tR0VjTnVaYkYwX0pCR01CeW16Vk50eEFTQW96TWNQWVNRUXFHTURSTFdFblduN3FsZmtTWmx5aXBvQjUzNUJjeWVQUHpvb2dqUmJGWFJJLXdORXJ0X3lYX3BmRlNKdXlrdXR3?oc=5"
+   ]
+  },
+  {
+   "titulo": "Moraes assume STF e 5 ministros deixam tribunais em 2027",
+   "link": "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-5-ministros-deixam-tribunais-em-2027/",
+   "fonte": "Poder360",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 5,
+   "primeiro": "01/01 14:00",
+   "primeiro_ts": 1798822829.0,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "Poder360": "01/01 14:00",
+    "Google Notícias · STJ (Poder360)": "01/01 14:02",
+    "Google Notícias · STJ (ON - Opinião e Notícia)": "02/01 07:01"
+   },
+   "links": [
+    "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-5-ministros-deixam-tribunais-em-2027/",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWElCTDFTSmE2Y0wxVHB5b185c1Jmd0x4T05jR2FnZ2JvZUdnTUZXN0JHdDZQdE1zTU9uUWhhTm80dWtHWnRwQkN4R2dwSEtOeU5TT2tfS1VBMlJkRWU4V0tjV29hZ2ZMQlJFcHpwX0pJTk1qaGJQVzlpdEFuY1ZBOGpLN3NWRXNRZkUzc0ZHNndZT1NLOTlqNUtqU2R1Y1hB?oc=5",
+    "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-4-ministros-deixam-tribunais-em-2027/",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelVWQ1BwQlloUlRqUnY4YkYweVpmQW4yUWV4d1ZBNkNCWDBjMGlLTHZGdWtoYkVrdkc1U3VHNXBVXzk3SWQtV1J5OVA2TVdKZ2RIZkNQejZLVnJKY0ZuNWdIUzhDd3ZYTjV3Q0NKektZVFFySGgzZG45a0VMU1F0RUtsOGdHT29uaWpUVlJsUVZkNFduRVVmTFdvcThhcWVP?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMWk4YzhFNHJzWmJUZ2ZzcU5DM25uN25ud291OVZzTnZUdTYxX1JBT0ZIUTNrODV5TGhZMnZ1NVB1UHVoUHhTV1dTa0Z5V2RpOTFRbFdVQUU4eEtvelkwWGg5ajBlWnAzdVdQb2x4cDY5VkQwaHBtb2tCRG9wY2hsSndZNmRZdUxtOXlkbUQ1NW5wVWtvRWtwVWJKcEl3UUlReVc1UnBzUXRCRjZRU1VvbTFPbi1zTTJqcjNEdm16a0M?oc=5"
+   ]
+  },
+  {
+   "titulo": "TJTO indefere pedidos de liminares sobre duodécimos da Assembleia, TCE e do Ministério Público",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDBhOGdpb2Nxa2N1RnI5U0JpNmc4d3dmWlViZl9XTjRuUnhDaGZJNmkxTnVwMVZGSlpNZUtRQmRnblJfU3E3cVBpcmp6M1N1cmQyNFlocTM5RXRaZTRKX0xPYXU2eFlrQjZQaVJ3Slp6SDFzVzJ3aEEtRHBCcURIUGhYQUJ1a2JsMUk3eVVZdmg5elZ2NEEzSDJuVUxCQTBrajNWX3lBUzJmUU9nZUV6MFFGT0ptaEptOFE?oc=5",
+   "fonte": "Google Notícias · Tocantins (Portal Agora Tocantins)",
+   "oficial": false,
+   "areas": [
+    "tocantins"
+   ],
+   "nota": 5,
+   "primeiro": "01/01 13:12",
+   "primeiro_ts": 1798819935.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · Tocantins (Tribuna do Povo)": "01/01 13:12",
+    "Google Notícias · Tocantins (Portal Agora Tocantins)": "01/01 16:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDBhOGdpb2Nxa2N1RnI5U0JpNmc4d3dmWlViZl9XTjRuUnhDaGZJNmkxTnVwMVZGSlpNZUtRQmRnblJfU3E3cVBpcmp6M1N1cmQyNFlocTM5RXRaZTRKX0xPYXU2eFlrQjZQaVJ3Slp6SDFzVzJ3aEEtRHBCcURIUGhYQUJ1a2JsMUk3eVVZdmg5elZ2NEEzSDJuVUxCQTBrajNWX3lBUzJmUU9nZUV6MFFGT0ptaEptOFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb0lpbENHd0F2LVhobGV3VERuQ3pnTDlnMWh5QUU1MWw3RElPdS1KWXNBVHpJS21lcWpjNThxZjZfWjJ1U1VIakxxUkEzOXZ6N3NqUjBEVllPU1o4SE9LQmxNNjR1RVZsNlR1TDFkWFhjVFBQOS1fSFFKa082VTNoNTZ0NXJsMEpvVHhWTzF3eGJlNVBnemc0NlhaSHBsd2NCUWREajlmN2tDRHNpaHdoWFA0TFhxUzFWVUc0dzAyVDNmbDgwcXR2a2VFTlpTeXhic1NSMTRNM2V0eEVmdkRpQlJUMGNHOE8zazdGeWZpX1pGQ19GWXNMamNJdmFoYklNakE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Entra em vigor lei do Reino Unido que proíbe venda de cigarros a nascidos a partir de 2009",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/lei-reino-unido-proibe-venda-cigarros-nascidos-a-partir-de-2009.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [],
+   "nota": 5,
+   "primeiro": "01/01 21:44",
+   "primeiro_ts": 1798850645.0,
+   "visto_coleta": "01/01 21:57",
+   "fontes": {
+    "G1": "01/01 21:44",
+    "Metrópoles": "02/01 13:17"
+   },
+   "links": [
+    "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/lei-reino-unido-proibe-venda-cigarros-nascidos-a-partir-de-2009.ghtml",
+    "https://www.metropoles.com/colunas/claudia-meireles/nova-lei-no-reino-unido-proibe-venda-de-cigarro-a-nascidos-a-partir-de-2009"
+   ]
+  },
+  {
+   "titulo": "Justiça decreta prisão de dois suspeitos envolvidos no assassinato de empresário em Itumbiara",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmV4d21ybmJuUy1XSGJoRGZXb3VJNFZVU1V4SW9NU1Y4eEZfV203by0yVHlyQzdZSlIxWGdBOTlveFEzeWJPMkpwaDBfUzJaSU5QeUUxVmQxaG5Sc3VVNnNmaGNZR05ibEVxRzBYSGxJcEloQXlYR1ZSR0JFZ045Nk81WkYxVUJZUGJXaTV2b0c2ZGsyU0NBVUR2RWtNYUJUb0hRVTNLQUF1dzV2MFk2OVVvYjhMaFZJQUJrS3RUenZFSUp5T29rLXpYUmNuenB4?oc=5",
+   "fonte": "Google Notícias · Tocantins (O Popular)",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 11:09",
+   "primeiro_ts": 1798898984.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · Tocantins (O Popular)": "02/01 11:09"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmV4d21ybmJuUy1XSGJoRGZXb3VJNFZVU1V4SW9NU1Y4eEZfV203by0yVHlyQzdZSlIxWGdBOTlveFEzeWJPMkpwaDBfUzJaSU5QeUUxVmQxaG5Sc3VVNnNmaGNZR05ibEVxRzBYSGxJcEloQXlYR1ZSR0JFZ045Nk81WkYxVUJZUGJXaTV2b0c2ZGsyU0NBVUR2RWtNYUJUb0hRVTNLQUF1dzV2MFk2OVVvYjhMaFZJQUJrS3RUenZFSUp5T29rLXpYUmNuenB4?oc=5"
+   ]
+  },
+  {
+   "titulo": "Mulher é presa suspeita de esfaquear homem após bebê ser atingida por lata durante discussão em MT",
+   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2027/01/02/mulher-e-presa-suspeita-de-esfaquear-homem-apos-bebe-ser-atingida-por-lata-durante-discussao-em-mt.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 11:03",
+   "primeiro_ts": 1798898605.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 11:03"
+   },
+   "links": [
+    "https://g1.globo.com/mt/mato-grosso/noticia/2027/01/02/mulher-e-presa-suspeita-de-esfaquear-homem-apos-bebe-ser-atingida-por-lata-durante-discussao-em-mt.ghtml"
+   ]
+  },
+  {
+   "titulo": "Homem fica ferido após ser agredido por grupo e esfaqueado nas costas em Boa Vista",
+   "link": "https://g1.globo.com/rr/roraima/noticia/2027/01/02/homem-fica-ferido-apos-ser-agredido-por-grupo-e-esfaqueado-nas-costas-em-boa-vista.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 10:59",
+   "primeiro_ts": 1798898350.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 10:59"
+   },
+   "links": [
+    "https://g1.globo.com/rr/roraima/noticia/2027/01/02/homem-fica-ferido-apos-ser-agredido-por-grupo-e-esfaqueado-nas-costas-em-boa-vista.ghtml"
+   ]
+  },
+  {
+   "titulo": "Justiça cancela empréstimos consignados do INSS e bancos terão que devolver dinheiro aos aposentados; entenda",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWW16d2w1T3RTWE9FVWZlSHdwcDlCcWU0N2FWeC13cm9GQ2w1Mlpub2JWQjFoM3IxR3dVT1RQQmo1Mlg5MFRKTjFZOUpRTGVCeDZ2eXI5cmVmeEt3SXRyVXRpd1VCNVBVbDF1cGcyVURmUUJHbUJWXzlYTnU1LVVQbTFHdlBPVEpFMmpvMjJRbzdEODlaUm16dmdtbGF4ZlAwNkNnQjdERGZyelItMUtFeUhvOFd1MUVadzZ3TEs3LUpFZFFUTUR5dHNYenpVbHZyYkEybkFEaENCT2ktYVo2eG9rc0p2YkYySWhObF84X2lSWmc?oc=5",
+   "fonte": "Google Notícias · cível (São Joaquim Online)",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 11:01",
+   "primeiro_ts": 1798898468.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · cível (São Joaquim Online)": "02/01 11:01"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWW16d2w1T3RTWE9FVWZlSHdwcDlCcWU0N2FWeC13cm9GQ2w1Mlpub2JWQjFoM3IxR3dVT1RQQmo1Mlg5MFRKTjFZOUpRTGVCeDZ2eXI5cmVmeEt3SXRyVXRpd1VCNVBVbDF1cGcyVURmUUJHbUJWXzlYTnU1LVVQbTFHdlBPVEpFMmpvMjJRbzdEODlaUm16dmdtbGF4ZlAwNkNnQjdERGZyelItMUtFeUhvOFd1MUVadzZ3TEs3LUpFZFFUTUR5dHNYenpVbHZyYkEybkFEaENCT2ktYVo2eG9rc0p2YkYySWhObF84X2lSWmc?oc=5"
+   ]
+  },
+  {
+   "titulo": "Homem é morto a pauladas em RO",
+   "link": "https://g1.globo.com/ro/rondonia/noticia/2027/01/02/homem-e-morto-a-pauladas-em-ro.ghtml",
+   "fonte": "G1",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 10:52",
+   "primeiro_ts": 1798897956.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "G1": "02/01 10:52"
+   },
+   "links": [
+    "https://g1.globo.com/ro/rondonia/noticia/2027/01/02/homem-e-morto-a-pauladas-em-ro.ghtml"
+   ]
+  },
+  {
+   "titulo": "Ministro das Relações Exteriores do Irã diz à CNN que está confiante de que o líder supremo está “bem”",
+   "link": "https://www.cnnbrasil.com.br/internacional/ministro-das-relacoes-exteriores-do-ira-diz-a-cnn-que-esta-confiante-de-que-o-lider-supremo-esta-bem/",
+   "fonte": "CNN Brasil",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 10:31",
+   "primeiro_ts": 1798896675.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "CNN Brasil": "02/01 10:31"
+   },
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/ministro-das-relacoes-exteriores-do-ira-diz-a-cnn-que-esta-confiante-de-que-o-lider-supremo-esta-bem/"
+   ]
+  },
+  {
+   "titulo": "Condenado a mais de 27 anos por estupro de vulnerável em Paraguaçu Paulista tem pedido negado pelo STJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkhzVlNuWkVsWFMyUDY2bFpuenk5LXltUDZOM0tzU0pWZG55MWxSR01TWUMwbmxDUm1Jcm8yRDdkbUo1ZzBTU2o5R0cybk01enduMzk2NEVubFZicXpta3NyY3BRaXJ4RjZWdWlQTlhUU3hfYXFkMUJzUGlqU1FPLTlFN3Mzek1RMkFvYTNnY09GVzFENnhhRg?oc=5",
+   "fonte": "Google Notícias · STJ (Assiscity)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 10:33",
+   "primeiro_ts": 1798896810.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Assiscity)": "02/01 10:33"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkhzVlNuWkVsWFMyUDY2bFpuenk5LXltUDZOM0tzU0pWZG55MWxSR01TWUMwbmxDUm1Jcm8yRDdkbUo1ZzBTU2o5R0cybk01enduMzk2NEVubFZicXpta3NyY3BRaXJ4RjZWdWlQTlhUU3hfYXFkMUJzUGlqU1FPLTlFN3Mzek1RMkFvYTNnY09GVzFENnhhRg?oc=5"
+   ]
+  },
+  {
+   "titulo": "Juiz dá 48 horas para retomada de abastecimento de água em Atibaia (SP)",
+   "link": "https://conjur.com.br/2027-jan-01/juiz-da-48-horas-para-retomada-de-abastecimento-de-agua-em-atibaia-sp/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [],
+   "nota": 4,
+   "primeiro": "01/01 17:50",
+   "primeiro_ts": 1798836654.0,
+   "visto_coleta": "01/01 18:25",
+   "fontes": {
+    "Conjur": "01/01 17:50"
+   },
+   "links": [
+    "https://conjur.com.br/2027-jan-01/juiz-da-48-horas-para-retomada-de-abastecimento-de-agua-em-atibaia-sp/"
+   ]
+  },
+  {
+   "titulo": "Particular também responde por improbidade em fraude no INSS",
+   "link": "https://conjur.com.br/2027-jan-01/particular-tambem-responde-por-improbidade-em-fraude-no-inss/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 4,
+   "primeiro": "01/01 14:33",
+   "primeiro_ts": 1798824821.0,
+   "visto_coleta": "01/01 15:03",
+   "fontes": {
+    "Conjur": "01/01 14:33"
+   },
+   "links": [
+    "https://conjur.com.br/2027-jan-01/particular-tambem-responde-por-improbidade-em-fraude-no-inss/"
+   ]
+  },
+  {
+   "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
+   "link": "https://conexaoto.com.br/2026/12/30/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+   "fonte": "Conexão Tocantins",
+   "oficial": false,
+   "areas": [
+    "stf",
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "01/01 14:03",
+   "primeiro_ts": 1798823001.4007041,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "Conexão Tocantins": "01/01 14:03"
+   },
+   "links": [
+    "https://conexaoto.com.br/2026/12/30/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro"
+   ]
+  },
+  {
+   "titulo": "A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária",
+   "link": "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/",
+   "fonte": "Conjur",
+   "oficial": false,
+   "areas": [
+    "stf"
+   ],
+   "nota": 4,
+   "primeiro": "01/01 11:13",
+   "primeiro_ts": 1798812811.0,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "Conjur": "01/01 11:13"
+   },
+   "links": [
+    "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/"
+   ]
+  },
+  {
+   "titulo": "Lula veta proteção contra cortes em verbas de universidades federais",
+   "link": "https://www.metropoles.com/brasil/lula-veta-protecao-contra-cortes-em-verbas-de-universidades-federais",
+   "fonte": "Metrópoles",
+   "oficial": false,
+   "areas": [
+    "congresso"
+   ],
+   "nota": 4,
+   "primeiro": "01/01 13:13",
+   "primeiro_ts": 1798820015.0,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "Metrópoles": "01/01 13:13",
+    "Jovem Pan": "01/01 21:53"
+   },
+   "links": [
+    "https://www.metropoles.com/brasil/lula-veta-protecao-contra-cortes-em-verbas-de-universidades-federais",
+    "https://www.metropoles.com/minas-gerais/duda-salabert-critica-veto-de-lula-sobre-verbas-de-universidades-federais",
+    "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/"
+   ]
+  },
+  {
+   "titulo": "Um regime nacional de indenizações para frear os supersalários",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/um-regime-nacional-de-indenizacoes-para-frear-os-supersalarios",
+   "fonte": "JOTA",
+   "oficial": false,
+   "areas": [
+    "civel"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 05:20",
+   "primeiro_ts": 1798878010.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "JOTA": "02/01 05:20"
+   },
+   "links": [
+    "https://www.jota.info/opiniao-e-analise/artigos/um-regime-nacional-de-indenizacoes-para-frear-os-supersalarios"
+   ]
+  },
+  {
+   "titulo": "Como provar o lugar do réu na hierarquia da facção?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/como-provar-o-lugar-do-reu-na-hierarquia-da-faccao",
+   "fonte": "JOTA",
+   "oficial": false,
+   "areas": [
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 05:00",
+   "primeiro_ts": 1798876839.0,
+   "visto_coleta": "02/01 12:57",
+   "fontes": {
+    "JOTA": "02/01 05:00"
+   },
+   "links": [
+    "https://www.jota.info/opiniao-e-analise/artigos/como-provar-o-lugar-do-reu-na-hierarquia-da-faccao"
+   ]
+  },
+  {
+   "titulo": "STJ julgará incidência de imposto e contribuições sobre HRA",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHNqN0VYbGxPMWU4akVRV1JYaFZ2Nkp5NUs5MG5xMXJyNFl1N211dVpFT2ZNbGhwX3N6TzhZdkd4QnVJUUVxc1BXemE2RUgzaGFjelFtQnFSVlkzV1hGTGVIU09qOE14MGpSRlNfX2VNU0dPUnZPZXBJMmdyWmEtTkpQQW9hWWlpZldTTi1LMDM0NjZ3akFWVkFYbW5ZdkJ5bDVjbEV5a2tRQWs?oc=5",
+   "fonte": "Google Notícias · STJ (Jornal Impresso Brasil)",
+   "oficial": false,
+   "areas": [
+    "stj"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 09:32",
+   "primeiro_ts": 1798893120.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Jornal Impresso Brasil)": "02/01 09:32"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHNqN0VYbGxPMWU4akVRV1JYaFZ2Nkp5NUs5MG5xMXJyNFl1N211dVpFT2ZNbGhwX3N6TzhZdkd4QnVJUUVxc1BXemE2RUgzaGFjelFtQnFSVlkzV1hGTGVIU09qOE14MGpSRlNfX2VNU0dPUnZPZXBJMmdyWmEtTkpQQW9hWWlpZldTTi1LMDM0NjZ3akFWVkFYbW5ZdkJ5bDVjbEV5a2tRQWs?oc=5"
+   ]
+  },
+  {
+   "titulo": "STJ rejeita pedido de condenada por tráfico em Cândido Mota para suspender mandado de prisão",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcU1TR2h5UlJpS0I5Tks4emNRTEJCZjRvaE5ZU0hJMGVsN2V1MUFyMll2ZXpFUDdaenpnRUNBWDdwbTRGOUFXVUl5b2NLdjgxQW5VbWVqWmQ3WjdvVnhRcVBpbUJKSHpUWTBGMXdWM2RNN2FFWlU4X29zVExGZUdBRENKbjJSelh0eE1fLTJsVUk4eDcxbUE?oc=5",
+   "fonte": "Google Notícias · STJ (Assiscity)",
+   "oficial": false,
+   "areas": [
+    "stj",
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 10:00",
+   "primeiro_ts": 1798894818.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · STJ (Assiscity)": "02/01 10:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcU1TR2h5UlJpS0I5Tks4emNRTEJCZjRvaE5ZU0hJMGVsN2V1MUFyMll2ZXpFUDdaenpnRUNBWDdwbTRGOUFXVUl5b2NLdjgxQW5VbWVqWmQ3WjdvVnhRcVBpbUJKSHpUWTBGMXdWM2RNN2FFWlU4X29zVExGZUdBRENKbjJSelh0eE1fLTJsVUk4eDcxbUE?oc=5"
+   ]
+  },
+  {
+   "titulo": "Visita policial por engano gera indenização mesmo sem prisão",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVERJV2FGNWthaTlPQWdVUFlCenRQSi1Xd3VySnJwN1hkRjBSdy1oUUZZaTlpbGp3X0cwdUtoVTVDUXpja2ZFa1JGVXN4V3hRN0lqcXZOLUhadVpUTDdUX1M0VWhUcDlkMnZlSzJaSUNlLXhXLXFLV3pPUGltMHlOUm5Cd3JxZ19odjJ2dkhVOFp2aVdISHVtblZlVQ?oc=5",
+   "fonte": "Google Notícias · cível (Consultor Jurídico)",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "penal"
+   ],
+   "nota": 4,
+   "primeiro": "02/01 07:29",
+   "primeiro_ts": 1798885759.0,
+   "visto_coleta": "02/01 13:07",
+   "fontes": {
+    "Google Notícias · cível (Consultor Jurídico)": "02/01 07:29"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVERJV2FGNWthaTlPQWdVUFlCenRQSi1Xd3VySnJwN1hkRjBSdy1oUUZZaTlpbGp3X0cwdUtoVTVDUXpja2ZFa1JGVXN4V3hRN0lqcXZOLUhadVpUTDdUX1M0VWhUcDlkMnZlSzJaSUNlLXhXLXFLV3pPUGltMHlOUm5Cd3JxZ19odjJ2dkhVOFp2aVdISHVtblZlVQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "1.jan.2027 TJ/SP obriga operadora a oferecer plano de saúde após recusa sem justificativa Corte entendeu que negativa após apresentação de declaração clínica poderia configurar seleção de riscos, prática vedada pela legislação.",
+   "link": "https://www.migalhas.com.br/quentes/470940/tj-sp-obriga-operadora-a-oferecer-plano-apos-recusa-sem-justificativa",
+   "fonte": "Migalhas",
+   "oficial": false,
+   "areas": [
+    "civel",
+    "congresso"
+   ],
+   "nota": 4,
+   "primeiro": "01/01 14:03",
+   "primeiro_ts": 1798823001.4007041,
+   "visto_coleta": "01/01 14:03",
+   "fontes": {
+    "Migalhas": "01/01 14:03",
+    "Conjur": "02/01 13:45"
+   },
+   "links": [
+    "https://www.migalhas.com.br/quentes/470940/tj-sp-obriga-operadora-a-oferecer-plano-apos-recusa-sem-justificativa",
+    "https://conjur.com.br/2027-jan-02/operadora-de-plano-de-saude-deve-comprovar-tecnicamente-criterios-para-reajuste/"
+   ]
+  },
+  {
+   "titulo": "Justiça impede Santander de retomar fazendas de grupo com R$ 252 milhões em dívidas",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnlkZ241MkhtRFdNLW52azFBSW1rbXVYMmVkVERRQ1ZycDBDWEJTcFA1MWtVYmtmeXA2VnZHdENTN1FDaGR2TU55NEM4enJ6Sm1IYnpfUkRKRnNtSTRoUmpjcDJKX3IwUzhWd2JPYnl2bGNVckFmRWI1Qzlnb0ZZdnhNQkJrQk5PNkR4b01pX3pUYmpUZnJ4VFNqN19wSldQeUdSY0ZTTFhaMjBreFFlSHYtM09HMTM2T0U2MU9heDNtQQ?oc=5",
+   "fonte": "Google Notícias · cível (Midia Jur)",
+   "oficial": false,
+   "areas": [],
+   "nota": 4,
+   "primeiro": "02/01 13:55",
+   "primeiro_ts": 1798908900.0,
+   "visto_coleta": "02/01 14:08",
+   "fontes": {
+    "Google Notícias · cível (Midia Jur)": "02/01 13:55"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnlkZ241MkhtRFdNLW52azFBSW1rbXVYMmVkVERRQ1ZycDBDWEJTcFA1MWtVYmtmeXA2VnZHdENTN1FDaGR2TU55NEM4enJ6Sm1IYnpfUkRKRnNtSTRoUmpjcDJKX3IwUzhWd2JPYnl2bGNVckFmRWI1Qzlnb0ZZdnhNQkJrQk5PNkR4b01pX3pUYmpUZnJ4VFNqN19wSldQeUdSY0ZTTFhaMjBreFFlSHYtM09HMTM2T0U2MU9heDNtQQ?oc=5"
+   ]
+  },
+  {
+   "titulo": "Servidor perde cargo comissionado e tenta reduzir parcelas de empréstimos; juíza atribui dívidas às próprias escolhas",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYlh2QkhZTGxER241V0hfdUlPZE5fWF9MVFJ4TnRCaEtFTm9tbkFDVnA3cFNfS2w4aVpVMExPeHpYcXVseGU4My1ZVU5OU3RReGMzbWJBNmVpQVBTdWkxY2Z3c1djZllNZTRqamdORkZJMzAxaU5LY29NbnJ4WTNnb3czbDRtd201S2Nhb2kzcDVLLXJHQWpCMW1oQTR1X2VHc1NKYU5CazdrWWlZaTBaUmcxcjlhUDNjVUZHRk0wNzgzVktQVW5fTjZ1S0N0RGltRENXa3Y0cHVzaTYweDNQUjVTRW5EeG5OelFCSA?oc=5",
+   "fonte": "Google Notícias · cível (Diário de Justiça)",
+   "oficial": false,
+   "areas": [],
+   "nota": 4,
+   "primeiro": "02/01 14:00",
+   "primeiro_ts": 1798909200.0,
+   "visto_coleta": "02/01 14:08",
+   "fontes": {
+    "Google Notícias · cível (Diário de Justiça)": "02/01 14:00"
+   },
+   "links": [
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYlh2QkhZTGxER241V0hfdUlPZE5fWF9MVFJ4TnRCaEtFTm9tbkFDVnA3cFNfS2w4aVpVMExPeHpYcXVseGU4My1ZVU5OU3RReGMzbWJBNmVpQVBTdWkxY2Z3c1djZllNZTRqamdORkZJMzAxaU5LY29NbnJ4WTNnb3czbDRtd201S2Nhb2kzcDVLLXJHQWpCMW1oQTR1X2VHc1NKYU5CazdrWWlZaTBaUmcxcjlhUDNjVUZHRk0wNzgzVktQVW5fTjZ1S0N0RGltRENXa3Y0cHVzaTYweDNQUjVTRW5EeG5OelFCSA?oc=5"
+   ]
+  }
+ ]
+}
